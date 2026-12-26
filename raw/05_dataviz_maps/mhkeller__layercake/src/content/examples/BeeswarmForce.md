@@ -1,0 +1,1 @@
+A beeswarm chart laid out by a [d3-force](https://github.com/d3/d3-force) simulation that runs to completion before the circles are drawn. For a beeswarm without a force layout, [see this example](/example/Beeswarm). For another force layout, see the [circle pack force example](/example/CirclePackForce).

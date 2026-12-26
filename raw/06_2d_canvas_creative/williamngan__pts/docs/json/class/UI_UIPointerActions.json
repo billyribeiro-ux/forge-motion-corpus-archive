@@ -1,0 +1,329 @@
+{
+  "name": "UIPointerActions",
+  "source": [
+    [
+      "src/UI.ts",
+      76,
+      13
+    ]
+  ],
+  "kind": "Objectliteral",
+  "comment": "**[Experimental]** A set of string constants to represent different UI event types.",
+  "constructor": [],
+  "accessors": [],
+  "methods": [],
+  "variables": [
+    {
+      "name": "all",
+      "source": [
+        [
+          "src/UI.ts",
+          94,
+          2
+        ]
+      ],
+      "flags": {
+        "isReadonly": true
+      },
+      "type": "all",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "click",
+      "source": [
+        [
+          "src/UI.ts",
+          88,
+          2
+        ]
+      ],
+      "flags": {
+        "isReadonly": true
+      },
+      "type": "click",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "contextmenu",
+      "source": [
+        [
+          "src/UI.ts",
+          93,
+          2
+        ]
+      ],
+      "flags": {
+        "isReadonly": true
+      },
+      "type": "contextmenu",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "down",
+      "source": [
+        [
+          "src/UI.ts",
+          78,
+          2
+        ]
+      ],
+      "flags": {
+        "isReadonly": true
+      },
+      "type": "down",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "drag",
+      "source": [
+        [
+          "src/UI.ts",
+          80,
+          2
+        ]
+      ],
+      "flags": {
+        "isReadonly": true
+      },
+      "type": "drag",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "drop",
+      "source": [
+        [
+          "src/UI.ts",
+          82,
+          2
+        ]
+      ],
+      "flags": {
+        "isReadonly": true
+      },
+      "type": "drop",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "enter",
+      "source": [
+        [
+          "src/UI.ts",
+          86,
+          2
+        ]
+      ],
+      "flags": {
+        "isReadonly": true
+      },
+      "type": "enter",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "keydown",
+      "source": [
+        [
+          "src/UI.ts",
+          89,
+          2
+        ]
+      ],
+      "flags": {
+        "isReadonly": true
+      },
+      "type": "keydown",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "keyup",
+      "source": [
+        [
+          "src/UI.ts",
+          90,
+          2
+        ]
+      ],
+      "flags": {
+        "isReadonly": true
+      },
+      "type": "keyup",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "leave",
+      "source": [
+        [
+          "src/UI.ts",
+          87,
+          2
+        ]
+      ],
+      "flags": {
+        "isReadonly": true
+      },
+      "type": "leave",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "move",
+      "source": [
+        [
+          "src/UI.ts",
+          79,
+          2
+        ]
+      ],
+      "flags": {
+        "isReadonly": true
+      },
+      "type": "move",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "out",
+      "source": [
+        [
+          "src/UI.ts",
+          85,
+          2
+        ]
+      ],
+      "flags": {
+        "isReadonly": true
+      },
+      "type": "out",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "over",
+      "source": [
+        [
+          "src/UI.ts",
+          84,
+          2
+        ]
+      ],
+      "flags": {
+        "isReadonly": true
+      },
+      "type": "over",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "pointerdown",
+      "source": [
+        [
+          "src/UI.ts",
+          91,
+          2
+        ]
+      ],
+      "flags": {
+        "isReadonly": true
+      },
+      "type": "pointerdown",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "pointerup",
+      "source": [
+        [
+          "src/UI.ts",
+          92,
+          2
+        ]
+      ],
+      "flags": {
+        "isReadonly": true
+      },
+      "type": "pointerup",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "uidrag",
+      "source": [
+        [
+          "src/UI.ts",
+          81,
+          2
+        ]
+      ],
+      "flags": {
+        "isReadonly": true
+      },
+      "type": "uidrag",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "uidrop",
+      "source": [
+        [
+          "src/UI.ts",
+          83,
+          2
+        ]
+      ],
+      "flags": {
+        "isReadonly": true
+      },
+      "type": "uidrop",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "up",
+      "source": [
+        [
+          "src/UI.ts",
+          77,
+          2
+        ]
+      ],
+      "flags": {
+        "isReadonly": true
+      },
+      "type": "up",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    }
+  ],
+  "properties": [],
+  "flags": {
+    "isConst": true
+  },
+  "extends": [],
+  "implements": []
+}

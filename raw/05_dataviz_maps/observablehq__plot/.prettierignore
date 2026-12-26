@@ -1,0 +1,8 @@
+test/output
+test/data
+.rollup.cache
+dist/
+docs/
+*.md
+*.yaml
+*.json

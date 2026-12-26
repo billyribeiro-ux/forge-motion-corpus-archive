@@ -1,0 +1,392 @@
+{
+  "name": "Triangle",
+  "source": [
+    [
+      "src/Op.ts",
+      967,
+      13
+    ]
+  ],
+  "kind": "Class",
+  "comment": "Triangle class provides static functions to create and operate on trianges. A triange is a polygon represented as a Group of 3 Pts.\nYou can use the static functions as-is, or apply the [`Group.op`](#link) or [`Pt.op`](#link) to enable functional programming.\nSee [Op guide](../guide/Op-0400.html) for details.",
+  "constructor": [],
+  "accessors": [],
+  "methods": [
+    {
+      "name": "altitude",
+      "source": [
+        [
+          "src/Op.ts",
+          1033,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Get a triangle's altitude, which is a line from a triangle's point to its opposite side, and perpendicular to its opposite side.",
+          "returns": "Group",
+          "returns_comment": "a Group that represents the altitude line",
+          "parameters": [
+            {
+              "name": "tri",
+              "comment": "a Group or an Iterable<Pt> representing a triangle",
+              "type": "PtIterable",
+              "default": false
+            },
+            {
+              "name": "index",
+              "comment": "a Pt on the triangle group",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "circumcenter",
+      "source": [
+        [
+          "src/Op.ts",
+          1095,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Get circumcenter, which is the intersection point of its 3 perpendicular bisectors lines ( each of which divides a side in half and is perpendicular to the side).",
+          "returns": "Pt | undefined",
+          "returns_comment": "the circumcenter as a Pt",
+          "parameters": [
+            {
+              "name": "tri",
+              "comment": "a Group or an Iterable<Pt> representing a triangle",
+              "type": "PtIterable",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "circumcircle",
+      "source": [
+        [
+          "src/Op.ts",
+          1114,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Get circumcenter, which is the intersection point of its 3 perpendicular bisectors lines ( each of which divides a side in half and is perpendicular to the side).",
+          "returns": "Group | undefined",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "tri",
+              "comment": "a Group or an Iterable<Pt> representing a triangle",
+              "type": "PtIterable",
+              "default": false
+            },
+            {
+              "name": "center",
+              "comment": "Optional parameter if the circumcenter is already known. Otherwise, leave it empty and the circumcenter will be calculated",
+              "type": "Pt",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "fromCenter",
+      "source": [
+        [
+          "src/Op.ts",
+          994,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create an equilateral triangle based on a center point and a size.",
+          "returns": "Group",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "pt",
+              "comment": "the center point",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "size",
+              "comment": "size is the magnitude of lines from center to the triangle's vertices, like a \"radius\".",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "fromCircle",
+      "source": [
+        [
+          "src/Op.ts",
+          985,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create a triangle that fits within a circle.",
+          "returns": "Group",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "circle",
+              "comment": "a Group or an Iterable<Pt> with 2 Pt representing a circle",
+              "type": "PtIterable",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "fromRect",
+      "source": [
+        [
+          "src/Op.ts",
+          972,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create a triangle from a rectangle. The triangle will be isosceles, with the bottom of the rectangle as its base.",
+          "returns": "Group",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "rect",
+              "comment": "a Group or an Iterable<Pt> with 2 Pt representing a rectangle",
+              "type": "PtIterable",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "incenter",
+      "source": [
+        [
+          "src/Op.ts",
+          1064,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Get incenter, which is the center point of its inner circle, and also the intersection point of its 3 angle bisector lines (each of which cuts one of the 3 angles in half).",
+          "returns": "Pt | undefined",
+          "returns_comment": "the incenter as a Pt",
+          "parameters": [
+            {
+              "name": "tri",
+              "comment": "a Group or an Iterable<Pt> representing a triangle",
+              "type": "PtIterable",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "incircle",
+      "source": [
+        [
+          "src/Op.ts",
+          1077,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Get an interior circle, which is the largest circle completed enclosed by this triangle.",
+          "returns": "Group | undefined",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "tri",
+              "comment": "a Group or an Iterable<Pt> representing a triangle",
+              "type": "PtIterable",
+              "default": false
+            },
+            {
+              "name": "center",
+              "comment": "Optional parameter if the incenter is already known. Otherwise, leave it empty and the incenter will be calculated",
+              "type": "Pt",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "medial",
+      "source": [
+        [
+          "src/Op.ts",
+          1003,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Get the medial, which is an inner triangle formed by connecting the midpoints of this triangle's sides.",
+          "returns": "Group",
+          "returns_comment": "a Group representing a medial triangle",
+          "parameters": [
+            {
+              "name": "tri",
+              "comment": "a Group or an Iterable<Pt> representing a triangle",
+              "type": "PtIterable",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "oppositeSide",
+      "source": [
+        [
+          "src/Op.ts",
+          1015,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Given a point of the triangle, the opposite side is the side which the point doesn't touch.",
+          "returns": "Group",
+          "returns_comment": "a Group that represents a line of the opposite side",
+          "parameters": [
+            {
+              "name": "tri",
+              "comment": "a Group or an Iterable<Pt> representing a triangle",
+              "type": "PtIterable",
+              "default": false
+            },
+            {
+              "name": "index",
+              "comment": "a Pt on the triangle group",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "orthocenter",
+      "source": [
+        [
+          "src/Op.ts",
+          1051,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Get orthocenter, which is the intersection point of a triangle's 3 altitudes (the 3 lines that are perpendicular to its 3 opposite sides).",
+          "returns": "Pt | undefined",
+          "returns_comment": "the orthocenter as a Pt",
+          "parameters": [
+            {
+              "name": "tri",
+              "comment": "a Group or an Iterable<Pt> representing a triangle",
+              "type": "PtIterable",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "variables": [],
+  "properties": [],
+  "flags": {},
+  "extends": [],
+  "implements": []
+}

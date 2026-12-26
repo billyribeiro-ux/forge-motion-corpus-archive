@@ -1,0 +1,418 @@
+{
+  "name": "Create",
+  "source": [
+    [
+      "src/Create.ts",
+      23,
+      13
+    ]
+  ],
+  "kind": "Class",
+  "comment": "The `Create` class helps you create structures from sets of points.",
+  "constructor": [],
+  "accessors": [],
+  "methods": [
+    {
+      "name": "delaunay",
+      "source": [
+        [
+          "src/Create.ts",
+          170,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create a Delaunay Group. Use the [`Delaunay.delaunay()`](#link) and [`Delaunay.voronoi()`](#link) functions in the returned group to generate tessellations.",
+          "returns": "Delaunay",
+          "returns_comment": "an instance of the Delaunay class",
+          "parameters": [
+            {
+              "name": "pts",
+              "comment": "a Group or an array of Pts",
+              "type": "GroupLike",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "distributeLinear",
+      "source": [
+        [
+          "src/Create.ts",
+          50,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create a set of points that distribute evenly on a line. Similar to [`Line.subpoints`](#link) but includes the end points.",
+          "returns": "Group",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "line",
+              "comment": "a Group or an Iterable<Pt> representing a line",
+              "type": "PtIterable",
+              "default": false
+            },
+            {
+              "name": "count",
+              "comment": "number of points to create",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "distributeRandom",
+      "source": [
+        [
+          "src/Create.ts",
+          30,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create a set of random points inside a bounday.",
+          "returns": "Group",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "bound",
+              "comment": "the rectangular boundary",
+              "type": "Bound",
+              "default": false
+            },
+            {
+              "name": "count",
+              "comment": "number of random points to create",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "dimensions",
+              "comment": "number of dimensions in each point",
+              "type": "number",
+              "default": "2"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "flock",
+      "source": [
+        [
+          "src/Create.ts",
+          188,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create a [`Flock`](#link) of [`Boid`](#link) agents that simulate flocking (also known as \"boids\"),\nwhere each agent steers by three local rules: separation, alignment, and cohesion.\nAdvance the simulation by calling [`Flock.step`](#link) with the elapsed time.\nSee a [flocking demo here](https://ptsjs.org/demo/?name=create.flock).\n\nEach agent starts with a random heading, drawn from [`Num.random`](#link), so seeding with\n[`Num.seed`](#link) makes a flock reproducible.",
+          "returns": "Flock",
+          "returns_comment": "an instance of the Flock class, which is a Group of Boids",
+          "parameters": [
+            {
+              "name": "pts",
+              "comment": "a Group or an Iterable<Pt> of starting positions",
+              "type": "PtLikeIterable",
+              "default": false
+            },
+            {
+              "name": "options",
+              "comment": "optional [`FlockOptions`](#link) to tune the behavior",
+              "type": "FlockOptions",
+              "default": "{}"
+            }
+          ],
+          "tags": [
+            {
+              "tag": "example",
+              "text": "`Create.flock( Create.distributeRandom( space.innerBound, 200 ), { bound: space.innerBound } )`"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "gridCells",
+      "source": [
+        [
+          "src/Create.ts",
+          94,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create a grid of cells inside a boundary, where each cell is defined by a group of 2 Pt.",
+          "returns": "Group[]",
+          "returns_comment": "an array of Groups, where each group represents a rectangular cell",
+          "parameters": [
+            {
+              "name": "bound",
+              "comment": "the rectangular boundary",
+              "type": "Bound",
+              "default": false
+            },
+            {
+              "name": "columns",
+              "comment": "number of columns",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "rows",
+              "comment": "number of rows",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "gridPts",
+      "source": [
+        [
+          "src/Create.ts",
+          68,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create an evenly distributed set of points (like a grid of points) inside a boundary.",
+          "returns": "Group",
+          "returns_comment": "a Group of Pts",
+          "parameters": [
+            {
+              "name": "bound",
+              "comment": "the rectangular boundary",
+              "type": "Bound",
+              "default": false
+            },
+            {
+              "name": "columns",
+              "comment": "number of columns",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "rows",
+              "comment": "number of rows",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "orientation",
+              "comment": "a Pt or number array to specify where the point should be inside a cell. Default is [0.5, 0.5] which places the point in the middle.",
+              "type": "PtLike",
+              "default": "..."
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "noisePts",
+      "source": [
+        [
+          "src/Create.ts",
+          141,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Given a group of Pts, return a new group of `Noise` Pts.",
+          "returns": "Group",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "pts",
+              "comment": "a Group or an Iterable<Pt>, in row-major order when treated as a grid",
+              "type": "PtIterable",
+              "default": false
+            },
+            {
+              "name": "dx",
+              "comment": "small increment value in x dimension",
+              "type": "number",
+              "default": "0.01"
+            },
+            {
+              "name": "dy",
+              "comment": "small increment value in y dimension",
+              "type": "number",
+              "default": "0.01"
+            },
+            {
+              "name": "rows",
+              "comment": "Optional row count to generate 2D noise",
+              "type": "number",
+              "default": "0"
+            },
+            {
+              "name": "columns",
+              "comment": "Optional column count (points per row) to generate 2D noise. When provided, each point's noise offset is (dx·column, dy·row) with row = floor(i/columns); when only `rows` is provided it is used as the points-per-row divisor instead.",
+              "type": "number",
+              "default": "0"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "radialPts",
+      "source": [
+        [
+          "src/Create.ts",
+          119,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create a set of Pts around a circular path.",
+          "returns": "Group",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "center",
+              "comment": "circle center",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "radius",
+              "comment": "circle radius",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "count",
+              "comment": "number of Pts to create",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "angleOffset",
+              "comment": "offset starting angle",
+              "type": "number",
+              "default": "-Const.half_pi"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "sampling",
+      "source": [
+        [
+          "src/Create.ts",
+          212,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create a set of Pts that are randomly placed but never closer than `radius` to each other,\nusing Poisson-disk sampling (also called blue noise).\nCompared with [`Create.distributeRandom`](#link), the points avoid clumping.\nSampling uses a finite candidate budget, so gaps can remain when it finishes.\nThe returned [`PoissonDisk`](#link) is a complete Group; to grow a set gradually instead,\nconstruct a `PoissonDisk` and call its [`PoissonDisk.step`](#link) or [`PoissonDisk.sample`](#link).\nSee a [demo here](https://ptsjs.org/demo/?name=create.sampling).\n\nRandomness comes from [`Num.random`](#link), so seeding with [`Num.seed`](#link) makes the set reproducible.",
+          "returns": "PoissonDisk",
+          "returns_comment": "an instance of the PoissonDisk class, which is a Group of Pts",
+          "parameters": [
+            {
+              "name": "bound",
+              "comment": "the rectangular boundary",
+              "type": "Bound",
+              "default": false
+            },
+            {
+              "name": "radius",
+              "comment": "minimum distance between any two points",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "options",
+              "comment": "optional [`PoissonDiskOptions`](#link)",
+              "type": "PoissonDiskOptions",
+              "default": "{}"
+            }
+          ],
+          "tags": [
+            {
+              "tag": "example",
+              "text": "`Create.sampling( space.innerBound, 10 )`"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": [],
+  "properties": [],
+  "flags": {},
+  "extends": [],
+  "implements": []
+}

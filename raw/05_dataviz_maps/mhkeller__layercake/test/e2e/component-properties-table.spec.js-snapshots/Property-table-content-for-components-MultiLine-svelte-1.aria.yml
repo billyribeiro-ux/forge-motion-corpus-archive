@@ -1,0 +1,22 @@
+- table:
+  - rowgroup:
+    - row "Param Default Required Description":
+      - columnheader "Param"
+      - columnheader "Default"
+      - columnheader "Required"
+      - columnheader "Description"
+  - rowgroup:
+    - row "curve CurveFactory curveLinear no A D3 curve factory such as curveCardinal, passed uncalled. See d3-shape for the options.":
+      - cell "curve CurveFactory":
+        - strong: curve
+        - code: CurveFactory
+      - cell "curveLinear":
+        - code: curveLinear
+      - cell "no"
+      - cell "A D3 curve factory such as curveCardinal, passed uncalled. See d3-shape for the options.":
+        - text: ""
+        - code: curveCardinal
+        - text: ""
+        - link "d3-shape":
+          - /url: https://github.com/d3/d3-shape#curves
+        - text: ""

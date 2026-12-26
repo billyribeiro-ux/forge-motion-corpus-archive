@@ -1,0 +1,25 @@
+{
+  "name": "TouchPointsKey",
+  "source": [
+    [
+      "src/Types.ts",
+      102,
+      12
+    ]
+  ],
+  "kind": "Typealias",
+  "comment": "Typescript type: TouchPointsKey represents a set of acceptable string keys for defining touch action.",
+  "constructor": [],
+  "accessors": [],
+  "methods": [],
+  "variables": [],
+  "properties": [],
+  "flags": {},
+  "extends": [],
+  "implements": [],
+  "type_alias": [
+    "touches",
+    "changedTouches",
+    "targetTouches"
+  ]
+}

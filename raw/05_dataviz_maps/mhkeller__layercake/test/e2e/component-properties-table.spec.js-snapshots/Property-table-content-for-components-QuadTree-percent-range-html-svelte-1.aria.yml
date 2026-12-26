@@ -1,0 +1,76 @@
+- table:
+  - rowgroup:
+    - row "Param Default Required Description":
+      - columnheader "Param"
+      - columnheader "Default"
+      - columnheader "Required"
+      - columnheader "Description"
+  - rowgroup:
+    - row "x ('x' | 'y') 'x' no The dimension a left-right mouse move searches. Set x and y to the same dimension to search one only.":
+      - cell "x ('x' | 'y')":
+        - strong: x
+        - text: ""
+        - code: "'x'"
+        - text: ""
+        - code: "'y'"
+        - text: ""
+      - cell "'x'":
+        - code: "'x'"
+      - cell "no"
+      - cell "The dimension a left-right mouse move searches. Set x and y to the same dimension to search one only.":
+        - text: ""
+        - code: x
+        - text: ""
+        - code: "y"
+        - text: ""
+    - row "y ('x' | 'y') 'y' no The dimension an up-down mouse move searches.":
+      - cell "y ('x' | 'y')":
+        - strong: "y"
+        - text: ""
+        - code: "'x'"
+        - text: ""
+        - code: "'y'"
+        - text: ""
+      - cell "'y'":
+        - code: "'y'"
+      - cell "no"
+      - cell "The dimension an up-down mouse move searches."
+    - row "searchRadius (number | undefined) None no How many pixels around the mouse to search. Unlimited by default. Passed to quadtree.find.":
+      - cell "searchRadius (number | undefined)":
+        - strong: searchRadius
+        - text: ""
+        - code: number
+        - text: ""
+        - code: undefined
+        - text: ""
+      - cell "None"
+      - cell "no"
+      - cell "How many pixels around the mouse to search. Unlimited by default. Passed to quadtree.find.":
+        - text: ""
+        - link "quadtree.find":
+          - /url: https://github.com/d3/d3-quadtree#quadtree_find
+        - text: ""
+    - row "dataset (Array<Object> | undefined) None no Rows to search, defaulting to k.data. Pass your own list when the chart data is nested or reshaped.":
+      - cell "dataset (Array<Object> | undefined)":
+        - strong: dataset
+        - text: ""
+        - code: Array<Object>
+        - text: ""
+        - code: undefined
+        - text: ""
+      - cell "None"
+      - cell "no"
+      - cell "Rows to search, defaulting to k.data. Pass your own list when the chart data is nested or reshaped.":
+        - text: ""
+        - code: k.data
+        - text: ""
+    - row "children import('svelte').Snippet<[Nearest]> None no Renders with the nearest point. See the Nearest typedef above for what it gets.":
+      - cell "children import('svelte').Snippet<[Nearest]>":
+        - strong: children
+        - code: import('svelte').Snippet<[Nearest]>
+      - cell "None"
+      - cell "no"
+      - cell "Renders with the nearest point. See the Nearest typedef above for what it gets.":
+        - text: ""
+        - code: Nearest
+        - text: ""

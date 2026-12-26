@@ -1,0 +1,938 @@
+{
+  "name": "UIButton",
+  "source": [
+    [
+      "src/UI.ts",
+      504,
+      13
+    ]
+  ],
+  "kind": "Class",
+  "comment": "**[Experimental]** A simple button that extends [`UI`](#link) to track clicks and hovers.",
+  "constructor": [
+    {
+      "name": "constructor",
+      "source": [
+        [
+          "src/UI.ts",
+          514,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": "UI.__constructor",
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create an UIButton. A button has 2 states, \"clicks\" (number) and \"hover\" (boolean), which you can access through [`UI.state`](#link) function. You may also create a new UIButton using one of the static helper like [`UI.fromRectangle`](#link) or [`UI.fromCircle`](#link).",
+          "returns": "UIButton",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "group",
+              "comment": "a Group or an Iterable<PtLike> that defines the UI's appearance",
+              "type": "PtLikeIterable",
+              "default": false
+            },
+            {
+              "name": "shape",
+              "comment": "specifies the shape of the Group",
+              "type": "string",
+              "default": false
+            },
+            {
+              "name": "states",
+              "comment": "Optional default state object",
+              "type": "",
+              "default": "{}"
+            },
+            {
+              "name": "id",
+              "comment": "Optional id string",
+              "type": "string",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "accessors": [
+    {
+      "name": "group",
+      "source": [
+        [
+          "src/UI.ts",
+          224,
+          6
+        ],
+        [
+          "src/UI.ts",
+          227,
+          6
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": "UI.group",
+      "comment": "A group of Pts that defines this UI's shape.",
+      "getter": {
+        "type": "Group"
+      },
+      "setter": {
+        "type": "void",
+        "parameters": {
+          "name": "d",
+          "comment": "",
+          "type": "Group",
+          "default": false
+        }
+      }
+    },
+    {
+      "name": "id",
+      "source": [
+        [
+          "src/UI.ts",
+          214,
+          6
+        ],
+        [
+          "src/UI.ts",
+          217,
+          6
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": "UI.id",
+      "comment": "An unique id of the UI.",
+      "getter": {
+        "type": "string"
+      },
+      "setter": {
+        "type": "void",
+        "parameters": {
+          "name": "d",
+          "comment": "",
+          "type": "string",
+          "default": false
+        }
+      }
+    },
+    {
+      "name": "shape",
+      "source": [
+        [
+          "src/UI.ts",
+          234,
+          6
+        ],
+        [
+          "src/UI.ts",
+          237,
+          6
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": "UI.shape",
+      "comment": "A string that describes this UI's shape.",
+      "getter": {
+        "type": "string"
+      },
+      "setter": {
+        "type": "void",
+        "parameters": {
+          "name": "d",
+          "comment": "",
+          "type": "string",
+          "default": false
+        }
+      }
+    }
+  ],
+  "methods": [
+    {
+      "name": "getState",
+      "source": [
+        [
+          "src/UI.ts",
+          260,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": "UI.getState",
+      "signatures": [
+        {
+          "comment": "Get a specific UI state. Unlike [`UI.state`](#link), this is a plain typed getter.",
+          "returns": "T",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "key",
+              "comment": "state's name",
+              "type": "string",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "hold",
+      "source": [
+        [
+          "src/UI.ts",
+          391,
+          12
+        ]
+      ],
+      "flags": {
+        "isProtected": true
+      },
+      "overrides": false,
+      "inherits": "UI.hold",
+      "signatures": [
+        {
+          "comment": "Continue to keep track of an actions even if it's not within this UI. Useful for hover-leave and drag-outside.",
+          "returns": "number",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "type",
+              "comment": "a string defined in [`UIPointerActions`](#link)",
+              "type": "string",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "listen",
+      "source": [
+        [
+          "src/UI.ts",
+          336,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": "UI.listen",
+      "signatures": [
+        {
+          "comment": "Listen for UI events and trigger action handlers.",
+          "returns": "boolean",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "type",
+              "comment": "an action type. Can be one of UIPointerActions or a custom one.",
+              "type": "UIPointerAction | string & ",
+              "default": false
+            },
+            {
+              "name": "p",
+              "comment": "a point to check",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "evt",
+              "comment": "a MouseEvent emitted by the browser (See [MDN docs](https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent))",
+              "type": "UIActionEvent",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "off",
+      "source": [
+        [
+          "src/UI.ts",
+          316,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": "UI.off",
+      "signatures": [
+        {
+          "comment": "Remove an event handler.",
+          "returns": "boolean",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "type",
+              "comment": "event type",
+              "type": "UIPointerAction | string & ",
+              "default": false
+            },
+            {
+              "name": "which",
+              "comment": "an ID number returned by [`UI.on`](#link). If this is not defined, all handlers in this type will be removed (built-in machinery like UIButton's click counting is unaffected). Note that after removal an id is stale — removing it twice may affect a handler that has since reused the slot.",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "offClick",
+      "source": [
+        [
+          "src/UI.ts",
+          578,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Remove an existing click handler",
+          "returns": "boolean",
+          "returns_comment": "a boolean indicating whether the handler was removed successfully",
+          "parameters": [
+            {
+              "name": "id",
+              "comment": "an ID number returned by [`UIButton.onClick`](#link). If this is not defined, all handlers in this type will be removed.",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "offContextMenu",
+      "source": [
+        [
+          "src/UI.ts",
+          596,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Remove an existing contextmenu handler",
+          "returns": "boolean",
+          "returns_comment": "a boolean indicating whether the handler was removed successfully",
+          "parameters": [
+            {
+              "name": "id",
+              "comment": "an ID number returned by [`UIButton.onContextMenu`](#link). If this is not defined, all handlers in this type will be removed.",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "offHover",
+      "source": [
+        [
+          "src/UI.ts",
+          619,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Remove handlers for hover events.",
+          "returns": "boolean[]",
+          "returns_comment": "an array of booleans indicating whether the handlers were removed successfully",
+          "parameters": [
+            {
+              "name": "enterID",
+              "comment": "an ID number returned by [`UI.onClick`](#link), or -1 to skip. If this is not defined, all handlers in this type will be removed.",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "leaveID",
+              "comment": "an ID number returned by [`UI.onClick`](#link), or -1 to skip. If this is not defined, all handlers in this type will be removed.",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "on",
+      "source": [
+        [
+          "src/UI.ts",
+          281,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": "UI.on",
+      "signatures": [
+        {
+          "comment": "Add an event handler. Remember this UI will also need to be tracked for events, via `UI.track` or [`MultiTouchSpace.track`](#link).",
+          "returns": "number",
+          "returns_comment": "an id number that reference to this handler, for use in [`UI.off`](#link), or -1 if nothing was registered",
+          "parameters": [
+            {
+              "name": "type",
+              "comment": "event type, either one of [`UIPointerActions`](#link) or a custom type",
+              "type": "UIPointerAction | string & ",
+              "default": false
+            },
+            {
+              "name": "fn",
+              "comment": "a [`UIHandler`](#link) callback function: `fn( target:UI, pt:Pt, type:string, evt:MouseEvent )`",
+              "type": "UIHandler",
+              "default": false
+            },
+            {
+              "name": "options",
+              "comment": "optionally `{ once }` to remove the handler after its first call, and/or `{ signal }` with an [`AbortSignal`](https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal) that removes it on abort (an already-aborted signal registers nothing)",
+              "type": "{ once:`boolean`, signal:`AbortSignal` }",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "onClick",
+      "source": [
+        [
+          "src/UI.ts",
+          569,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Add a new click handler. Remember this button will also need to be tracked for events via `UI.track`. If you want to track right clicks, you may also consider [`UIButton.onContextMenu`](#link).",
+          "returns": "number",
+          "returns_comment": "an id number that refers to this handler, for use in [`UIButton.offClick`](#link) or [`UI.off`](#link).",
+          "parameters": [
+            {
+              "name": "fn",
+              "comment": "a [`UIHandler`](#link) callback function: `fn( target:UI, pt:Pt, type:string, evt:MouseEvent )`",
+              "type": "UIHandler",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "onContextMenu",
+      "source": [
+        [
+          "src/UI.ts",
+          587,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Add a new contextmenu handler. `contextmenu` is similar to right click, see the [MDN docs](https://developer.mozilla.org/en-US/docs/Web/API/Element/contextmenu_event). Remember this button will also need to be tracked for events via `UI.track`. Also note that you may need to use `event.preventDefault()` in the callback function to prevent other events from triggering.",
+          "returns": "number",
+          "returns_comment": "an id number that refers to this handler, for use in [`UIButton.offContextMenu`](#link) or [`UI.off`](#link).",
+          "parameters": [
+            {
+              "name": "fn",
+              "comment": "a [`UIHandler`](#link) callback function: `fn( target:UI, pt:Pt, type:string, evt:MouseEvent )`",
+              "type": "UIHandler",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "onHover",
+      "source": [
+        [
+          "src/UI.ts",
+          606,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Add handlers for hover events. Remember this button will also need to be tracked for events via `UI.track`.",
+          "returns": "(number | undefined)[]",
+          "returns_comment": "id numbers that refer to enter/leave handlers, for use in [`UIButton.offHover`](#link) or [`UI.off`](#link).",
+          "parameters": [
+            {
+              "name": "enter",
+              "comment": "an optional [`UIHandler`](#link) function to handle when pointer enters hover. Eg, `fn( target:UI, pt:Pt, type:string, evt:MouseEvent )`",
+              "type": "UIHandler",
+              "default": false
+            },
+            {
+              "name": "leave",
+              "comment": "an optional [`UIHandler`](#link) function to handle when pointer exits hover. Eg, `fn( target:UI, pt:Pt, type:string, evt:MouseEvent )`",
+              "type": "UIHandler",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "render",
+      "source": [
+        [
+          "src/UI.ts",
+          426,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": "UI.render",
+      "signatures": [
+        {
+          "comment": "Take a custom render function to render this UI.",
+          "returns": "void",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "fn",
+              "comment": "a render function",
+              "type": " Fn(group:Group, states:)",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "setState",
+      "source": [
+        [
+          "src/UI.ts",
+          269,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": "UI.setState",
+      "signatures": [
+        {
+          "comment": "Set a specific UI state. Unlike [`UI.state`](#link), this can also store `undefined`.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "key",
+              "comment": "state's name",
+              "type": "string",
+              "default": false
+            },
+            {
+              "name": "value",
+              "comment": "the value to set",
+              "type": "any",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "state",
+      "source": [
+        [
+          "src/UI.ts",
+          247,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": "UI.state",
+      "signatures": [
+        {
+          "comment": "Get and/or set a specific UI state.",
+          "returns": "any",
+          "returns_comment": "If `value` is changed, return this instance. Otherwise, return the value of the specific key.",
+          "parameters": [
+            {
+              "name": "key",
+              "comment": "state's name",
+              "type": "string",
+              "default": false
+            },
+            {
+              "name": "value",
+              "comment": "optionally set a new value for this state.key",
+              "type": "any",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "toString",
+      "source": [
+        [
+          "src/UI.ts",
+          433,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": "UI.toString",
+      "signatures": [
+        {
+          "comment": "Returns a string representation of this UI",
+          "returns": "string",
+          "returns_comment": false,
+          "parameters": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "unhold",
+      "source": [
+        [
+          "src/UI.ts",
+          401,
+          12
+        ]
+      ],
+      "flags": {
+        "isProtected": true
+      },
+      "overrides": false,
+      "inherits": "UI.unhold",
+      "signatures": [
+        {
+          "comment": "Stop keeping track of this action",
+          "returns": "void",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "key",
+              "comment": "an id returned by the [`UI.hold`](#link) function",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "fromCircle",
+      "source": [
+        [
+          "src/UI.ts",
+          187,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": "UI.fromCircle",
+      "signatures": [
+        {
+          "comment": "A static helper function to create a Circle UI.",
+          "returns": "UI",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "group",
+              "comment": "a Group or an Iterable<PtLike> with 2 Pt representing a circle",
+              "type": "PtLikeIterable",
+              "default": false
+            },
+            {
+              "name": "states",
+              "comment": "optional a state object keep track of custom states for this UI",
+              "type": "",
+              "default": false
+            },
+            {
+              "name": "id",
+              "comment": "optional id string",
+              "type": "string",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "fromPolygon",
+      "source": [
+        [
+          "src/UI.ts",
+          197,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": "UI.fromPolygon",
+      "signatures": [
+        {
+          "comment": "A static helper function to create a Polygon UI.",
+          "returns": "UI",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "group",
+              "comment": "a Group or an Iterable<PtLike> representing a polygon",
+              "type": "PtLikeIterable",
+              "default": false
+            },
+            {
+              "name": "states",
+              "comment": "optional a state object keep track of custom states for this UI",
+              "type": "",
+              "default": false
+            },
+            {
+              "name": "id",
+              "comment": "optional id string",
+              "type": "string",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "fromRectangle",
+      "source": [
+        [
+          "src/UI.ts",
+          177,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": "UI.fromRectangle",
+      "signatures": [
+        {
+          "comment": "A static helper function to create a Rectangle UI.",
+          "returns": "UI",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "group",
+              "comment": "a Group or an Iterable<PtLike> with 2 Pt representing a rectangle",
+              "type": "PtLikeIterable",
+              "default": false
+            },
+            {
+              "name": "states",
+              "comment": "optional a state object keep track of custom states for this UI",
+              "type": "",
+              "default": false
+            },
+            {
+              "name": "id",
+              "comment": "optional id string",
+              "type": "string",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "fromUI",
+      "source": [
+        [
+          "src/UI.ts",
+          206,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": "UI.fromUI",
+      "signatures": [
+        {
+          "comment": "A static helper function to create a new UI based on another UI.",
+          "returns": "UI",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "ui",
+              "comment": "base UI",
+              "type": "UI",
+              "default": false
+            },
+            {
+              "name": "states",
+              "comment": "optional a state object keep track of custom states for this UI",
+              "type": "object",
+              "default": false
+            },
+            {
+              "name": "id",
+              "comment": "",
+              "type": "string",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "registerShape",
+      "source": [
+        [
+          "src/UI.ts",
+          167,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": "UI.registerShape",
+      "signatures": [
+        {
+          "comment": "Register a custom shape hit test, or override a built-in one. The shape\nname can then be used when constructing a UI.",
+          "returns": "void",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "shape",
+              "comment": "shape name",
+              "type": "string",
+              "default": false
+            },
+            {
+              "name": "fn",
+              "comment": "a function `(group, pt, states) => boolean` that returns whether the point hits the shape",
+              "type": "UIShapeTest",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "track",
+      "source": [
+        [
+          "src/UI.ts",
+          416,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": "UI.track",
+      "signatures": [
+        {
+          "comment": "A static function to listen for a list of UIs. See also [`UI.listen`](#link).",
+          "returns": "void",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "uis",
+              "comment": "an array of UI",
+              "type": "UI[]",
+              "default": false
+            },
+            {
+              "name": "type",
+              "comment": "an action type. Can be one of `UIPointerActions` or a custom one.",
+              "type": "string",
+              "default": false
+            },
+            {
+              "name": "p",
+              "comment": "a point to check",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "evt",
+              "comment": "a MouseEvent emitted by the browser (See [MDN docs](https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent))",
+              "type": "UIActionEvent",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "variables": [],
+  "properties": [],
+  "flags": {},
+  "extends": [
+    "UI"
+  ],
+  "implements": []
+}

@@ -1,0 +1,21 @@
+.DS_Store
+node_modules
+/build
+/.svelte-kit
+/package
+/dist
+/docs
+.env
+.env.*
+.vercel
+.output
+stashed
+/.claude
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/test/tmp/**/*/
+/notes/*

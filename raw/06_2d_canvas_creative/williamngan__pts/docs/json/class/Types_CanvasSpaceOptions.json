@@ -1,0 +1,23 @@
+{
+  "name": "CanvasSpaceOptions",
+  "source": [
+    [
+      "src/Types.ts",
+      121,
+      12
+    ]
+  ],
+  "kind": "Typealias",
+  "comment": "Typescript type: Setup options for CanvasSpace. See [`CanvasSpace.setup()`](#link) function.",
+  "constructor": [],
+  "accessors": [],
+  "methods": [],
+  "variables": [],
+  "properties": [],
+  "flags": {},
+  "extends": [],
+  "implements": [],
+  "type_alias": [
+    "{ bgcolor:`string`, offscreen:`boolean`, pixelDensity:`number`, resize:`boolean`, retina:`boolean` }"
+  ]
+}

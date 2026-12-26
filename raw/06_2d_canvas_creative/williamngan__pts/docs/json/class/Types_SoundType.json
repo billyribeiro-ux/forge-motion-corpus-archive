@@ -1,0 +1,25 @@
+{
+  "name": "SoundType",
+  "source": [
+    [
+      "src/Types.ts",
+      297,
+      12
+    ]
+  ],
+  "kind": "Typealias",
+  "comment": "Typescript type: SoundType represents a type of sound input. It corresponds to Sound.type property.",
+  "constructor": [],
+  "accessors": [],
+  "methods": [],
+  "variables": [],
+  "properties": [],
+  "flags": {},
+  "extends": [],
+  "implements": [],
+  "type_alias": [
+    "file",
+    "gen",
+    "input"
+  ]
+}

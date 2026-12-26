@@ -1,0 +1,986 @@
+{
+  "name": "Sound",
+  "source": [
+    [
+      "src/Play.ts",
+      224,
+      13
+    ]
+  ],
+  "kind": "Class",
+  "comment": "Sound class simplifies common tasks like audio inputs and visualizations using a subset of Web Audio API. It can be used with other audio libraries like tone.js, and extended to support additional web audio functions. See [the guide](../guide/Sound-0800.html) to get started.",
+  "constructor": [
+    {
+      "name": "constructor",
+      "source": [
+        [
+          "src/Play.ts",
+          282,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Construct a `Sound` instance. Usually, it's more convenient to use one of the static methods like [`Sound.load`](#function_load) or [`Sound.from`](#function_from).\nBy default, all instances share a single `AudioContext` (browsers limit how many can be live at once).",
+          "returns": "Sound",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "type",
+              "comment": "a `SoundType` string: \"file\", \"input\", or \"gen\"",
+              "type": "SoundType",
+              "default": false
+            },
+            {
+              "name": "ctx",
+              "comment": "Optionally provide your own AudioContext instead of the shared one",
+              "type": "AudioContext",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "accessors": [
+    {
+      "name": "binSize",
+      "source": [
+        [
+          "src/Play.ts",
+          561,
+          6
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "comment": "If an analyzer is added (see [`analyze`](#function_analyze) function), get the number of frequency bins in the analyzer. Returns 0 if no analyzer is added.",
+      "getter": {
+        "type": "number"
+      },
+      "setter": false
+    },
+    {
+      "name": "buffer",
+      "source": [
+        [
+          "src/Play.ts",
+          504,
+          6
+        ],
+        [
+          "src/Play.ts",
+          507,
+          6
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "comment": "Get this Sound's AudioBuffer (if any) instance for advanced use-cases. See [`Sound.loadAsBuffer`](#link).",
+      "getter": {
+        "type": "AudioBuffer"
+      },
+      "setter": {
+        "type": "void",
+        "parameters": {
+          "name": "b",
+          "comment": "",
+          "type": "AudioBuffer",
+          "default": false
+        }
+      }
+    },
+    {
+      "name": "ctx",
+      "source": [
+        [
+          "src/Play.ts",
+          469,
+          6
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "comment": "Get this Sound's AudioContext instance for advanced use-cases.",
+      "getter": {
+        "type": "AudioContext"
+      },
+      "setter": false
+    },
+    {
+      "name": "frequency",
+      "source": [
+        [
+          "src/Play.ts",
+          575,
+          6
+        ],
+        [
+          "src/Play.ts",
+          581,
+          6
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "comment": "If the sound is generated, this sets and gets the frequency of the tone.",
+      "getter": {
+        "type": "number"
+      },
+      "setter": {
+        "type": "void",
+        "parameters": {
+          "name": "f",
+          "comment": "",
+          "type": "number",
+          "default": false
+        }
+      }
+    },
+    {
+      "name": "node",
+      "source": [
+        [
+          "src/Play.ts",
+          476,
+          6
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "comment": "Get this Sound's AudioNode subclass instance for advanced use-cases.",
+      "getter": {
+        "type": "AudioNode"
+      },
+      "setter": false
+    },
+    {
+      "name": "outputNode",
+      "source": [
+        [
+          "src/Play.ts",
+          483,
+          6
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "comment": "Get this Sound's Output node AudioNode instance for advanced use-cases.",
+      "getter": {
+        "type": "AudioNode"
+      },
+      "setter": false
+    },
+    {
+      "name": "playable",
+      "source": [
+        [
+          "src/Play.ts",
+          549,
+          6
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "comment": "Indicate whether the sound is ready to play. When loading from a file, this corresponds to a [\"canplaythrough\"](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/readyState) event.\nYou can also use `this.source.addEventListener( 'canplaythrough', ...)` if needed. See also [MDN documentation](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/canplaythrough_event).",
+      "getter": {
+        "type": "boolean"
+      },
+      "setter": false
+    },
+    {
+      "name": "playing",
+      "source": [
+        [
+          "src/Play.ts",
+          521,
+          6
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "comment": "Indicate whether the sound is currently playing.",
+      "getter": {
+        "type": "boolean"
+      },
+      "setter": false
+    },
+    {
+      "name": "progress",
+      "source": [
+        [
+          "src/Play.ts",
+          528,
+          6
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "comment": "A value between 0 to 1 to indicate playback progress. Returns 0 if the sound has no duration (eg, generated or input sounds).",
+      "getter": {
+        "type": "number"
+      },
+      "setter": false
+    },
+    {
+      "name": "sampleRate",
+      "source": [
+        [
+          "src/Play.ts",
+          568,
+          6
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "comment": "Get the sample rate of the audio, for example, at 44100 hz.",
+      "getter": {
+        "type": "number"
+      },
+      "setter": false
+    },
+    {
+      "name": "source",
+      "source": [
+        [
+          "src/Play.ts",
+          497,
+          6
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "comment": "Get this Sound's Audio element (if used) instance for advanced use-cases. See [`Sound.load`](#link).",
+      "getter": {
+        "type": "HTMLMediaElement"
+      },
+      "setter": false
+    },
+    {
+      "name": "stream",
+      "source": [
+        [
+          "src/Play.ts",
+          490,
+          6
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "comment": "Get this Sound's MediaStream (eg, from microphone, if in use) instance for advanced use-cases. See [`Sound.input`](#link)",
+      "getter": {
+        "type": "MediaStream"
+      },
+      "setter": false
+    },
+    {
+      "name": "type",
+      "source": [
+        [
+          "src/Play.ts",
+          514,
+          6
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "comment": "Get the type of input for this Sound instance. Either \"file\", \"input\", or \"gen\"",
+      "getter": {
+        "type": "SoundType"
+      },
+      "setter": false
+    },
+    {
+      "name": "volume",
+      "source": [
+        [
+          "src/Play.ts",
+          589,
+          6
+        ],
+        [
+          "src/Play.ts",
+          592,
+          6
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "comment": "Get and set the volume of this sound. Default is 1. Values above 1 amplify the sound. Can be set before or during playback. Changes during playback ramp over 10 ms to avoid clicks.",
+      "getter": {
+        "type": "number"
+      },
+      "setter": {
+        "type": "void",
+        "parameters": {
+          "name": "v",
+          "comment": "",
+          "type": "number",
+          "default": false
+        }
+      }
+    }
+  ],
+  "methods": [
+    {
+      "name": "analyze",
+      "source": [
+        [
+          "src/Play.ts",
+          638,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Add an analyzer to this `Sound`. Calling it again replaces the existing analyzer.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "size",
+              "comment": "the number of frequency bins. Should be a power of 2.",
+              "type": "number",
+              "default": "256"
+            },
+            {
+              "name": "minDb",
+              "comment": "Optional minimum decibels (corresponds to `AnalyserNode.minDecibels`)",
+              "type": "number",
+              "default": "-100"
+            },
+            {
+              "name": "maxDb",
+              "comment": "Optional maximum decibels (corresponds to `AnalyserNode.maxDecibels`)",
+              "type": "number",
+              "default": "-30"
+            },
+            {
+              "name": "smooth",
+              "comment": "Optional smoothing value (corresponds to `AnalyserNode.smoothingTimeConstant`)",
+              "type": "number",
+              "default": "0.8"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "connect",
+      "source": [
+        [
+          "src/Play.ts",
+          605,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Connect another AudioNode to this `Sound` instance's AudioNode. Using this function, you can extend the capabilities of this `Sound` instance for advanced use cases such as filtering. The connection is restored if a generated sound is restarted.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "node",
+              "comment": "another AudioNode",
+              "type": "AudioNode",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "createBuffer",
+      "source": [
+        [
+          "src/Play.ts",
+          398,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create or re-use an AudioBuffer. Only needed if you are using `Sound.loadAsBuffer` and want to prepare a replay manually — [`start`](#link) re-creates a used buffer automatically.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "buf",
+              "comment": "an AudioBuffer. Optionally, you can call this without parameters to re-use existing buffer.",
+              "type": "AudioBuffer",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "dispose",
+      "source": [
+        [
+          "src/Play.ts",
+          994,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Stop playing and disconnect all nodes (including analyzer and volume), and release stream, source, and buffer references.\nThe instance should not be used after calling this. Note that this never closes an `AudioContext`: the shared context lives for the page, and a context you provided is yours to close.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "freqDomain",
+      "source": [
+        [
+          "src/Play.ts",
+          741,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Get the raw frequency-domain data from analyzer as unsigned 8-bit integers. An analyzer must be added before calling this function (See [analyze](#function_analyze) function).",
+          "returns": "Uint8Array",
+          "returns_comment": false,
+          "parameters": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "freqDomainTo",
+      "source": [
+        [
+          "src/Play.ts",
+          754,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Map the frequency-domain data from analyzer to a range. An analyzer must be added before calling this function (See [analyze](#function_analyze) function).",
+          "returns": "Group",
+          "returns_comment": "a Group containing the mapped values",
+          "parameters": [
+            {
+              "name": "size",
+              "comment": "map each data point `[index, value]` to `[width, height]`",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "position",
+              "comment": "Optionally, set a starting `[x, y]` position. Default is `[0, 0]`",
+              "type": "PtLike",
+              "default": "..."
+            },
+            {
+              "name": "trim",
+              "comment": "Optionally, trim the start and end values by `[startTrim, data.length-endTrim]`",
+              "type": "number[]",
+              "default": "..."
+            },
+            {
+              "name": "out",
+              "comment": "Optionally, provide a `Group` (usually one returned by a previous call) whose Pts will be reused instead of allocating new ones — recommended when calling once per frame",
+              "type": "Group",
+              "default": false
+            }
+          ],
+          "tags": [
+            {
+              "tag": "example",
+              "text": "`form.point( s.freqDomainTo( space.size ) )`"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "removeOutputNode",
+      "source": [
+        [
+          "src/Play.ts",
+          626,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Removes the 'output' node added from setOutputNode\nNote: if you start the Sound after calling this, it will play via the default node",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "reset",
+      "source": [
+        [
+          "src/Play.ts",
+          766,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Stop playing and disconnect the AudioNode.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "setOutputNode",
+      "source": [
+        [
+          "src/Play.ts",
+          617,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Sets the 'output' node for this Sound\nThis would typically be used after Sound.connect, if you are adding nodes\nin your chain for filtering purposes.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "outputNode",
+              "comment": "The AudioNode that should connect to the AudioContext",
+              "type": "AudioNode",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "start",
+      "source": [
+        [
+          "src/Play.ts",
+          854,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Start playing. Internally this connects the `AudioNode` to `AudioContext`'s destination.\nCalling `start( timeAt )` while a file or buffer sound is playing seeks to that time; a generated sound that is already playing is unaffected.\nAn input whose microphone tracks were stopped cannot restart. This warns and\nleaves `playing` false; acquire a new stream with `Sound.input()` instead.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "timeAt",
+              "comment": "optional parameter to play from a specific time, in seconds",
+              "type": "number",
+              "default": "0"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "stop",
+      "source": [
+        [
+          "src/Play.ts",
+          939,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Stop playing with a 10 ms fade, then stop/disconnect the source. `playing` becomes\nfalse immediately. Restarting during the fade restores volume; replacement one-shot\nsources start at the fade boundary. Calling `stop` while idle has no effect.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "timeDomain",
+      "source": [
+        [
+          "src/Play.ts",
+          716,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Get the raw time-domain data from analyzer as unsigned 8-bit integers. An analyzer must be added before calling this function (See [analyze](#function_analyze) function).",
+          "returns": "Uint8Array",
+          "returns_comment": false,
+          "parameters": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "timeDomainTo",
+      "source": [
+        [
+          "src/Play.ts",
+          729,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Map the time-domain data from analyzer to a range. An analyzer must be added before calling this function (See [analyze](#function_analyze) function).",
+          "returns": "Group",
+          "returns_comment": "a Group containing the mapped values",
+          "parameters": [
+            {
+              "name": "size",
+              "comment": "map each data point `[index, value]` to `[width, height]`",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "position",
+              "comment": "Optionally, set a starting `[x, y]` position. Default is `[0, 0]`",
+              "type": "PtLike",
+              "default": "..."
+            },
+            {
+              "name": "trim",
+              "comment": "Optionally, trim the start and end values by `[startTrim, data.length-endTrim]`",
+              "type": "number[]",
+              "default": "..."
+            },
+            {
+              "name": "out",
+              "comment": "Optionally, provide a `Group` (usually one returned by a previous call) whose Pts will be reused instead of allocating new ones — recommended when calling once per frame",
+              "type": "Group",
+              "default": false
+            }
+          ],
+          "tags": [
+            {
+              "tag": "example",
+              "text": "form.point( s.timeDomainTo( space.size ) )"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "toggle",
+      "source": [
+        [
+          "src/Play.ts",
+          981,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Toggle between `start` and `stop`.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "from",
+      "source": [
+        [
+          "src/Play.ts",
+          311,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create a `Sound` given an [AudioNode](https://developer.mozilla.org/en-US/docs/Web/API/AudioNode) and an [AudioContext](https://developer.mozilla.org/en-US/docs/Web/API/AudioContext) from Web Audio API. See also [this example](../guide/js/examples/tone.html) using tone.js in the [guide](../guide/Sound-0800.html).",
+          "returns": "Sound",
+          "returns_comment": "a `Sound` instance",
+          "parameters": [
+            {
+              "name": "node",
+              "comment": "an AudioNode instance",
+              "type": "AudioNode",
+              "default": false
+            },
+            {
+              "name": "ctx",
+              "comment": "an AudioContext instance",
+              "type": "AudioContext",
+              "default": false
+            },
+            {
+              "name": "type",
+              "comment": "a string representing a type of input source: either \"file\", \"input\", or \"gen\".",
+              "type": "SoundType",
+              "default": "\"gen\""
+            },
+            {
+              "name": "stream",
+              "comment": "Optionally include a MediaStream, if the type is \"input\"",
+              "type": "MediaStream",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "generate",
+      "source": [
+        [
+          "src/Play.ts",
+          427,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create a `Sound` by generating a waveform using [OscillatorNode](https://developer.mozilla.org/en-US/docs/Web/API/OscillatorNode).",
+          "returns": "Sound",
+          "returns_comment": "a `Sound` instance",
+          "parameters": [
+            {
+              "name": "type",
+              "comment": "a string representing the waveform type: \"sine\", \"square\", \"sawtooth\", \"triangle\", \"custom\"",
+              "type": "OscillatorType",
+              "default": false
+            },
+            {
+              "name": "val",
+              "comment": "the frequency value in Hz to play, or a PeriodicWave instance if type is \"custom\".",
+              "type": "number | PeriodicWave",
+              "default": false
+            }
+          ],
+          "tags": [
+            {
+              "tag": "example",
+              "text": "`Sound.generate( 'sine', 120 )`"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "input",
+      "source": [
+        [
+          "src/Play.ts",
+          458,
+          15
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create a `Sound` by streaming from an input device like microphone. Note that this function returns a Promise which resolves to a Sound instance, and rejects if the input device is unavailable or permission is denied.",
+          "returns": "Promise",
+          "returns_comment": "a `Promise` which resolves to `Sound` instance",
+          "parameters": [
+            {
+              "name": "constraint",
+              "comment": "Optional constraints which can be used to select a specific input device. For example, you may use [`enumerateDevices`](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/enumerateDevices) to find a specific deviceId;",
+              "type": "MediaStreamConstraints",
+              "default": false
+            }
+          ],
+          "tags": [
+            {
+              "tag": "example",
+              "text": "`Sound.input().then( s => sound = s ).catch( err => ... );`"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "load",
+      "source": [
+        [
+          "src/Play.ts",
+          330,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create a `Sound` by loading from a sound file or an audio element.",
+          "returns": "Promise",
+          "returns_comment": "a `Sound` instance",
+          "parameters": [
+            {
+              "name": "source",
+              "comment": "either an url string to load a sound file, or an audio element.",
+              "type": "string | HTMLMediaElement",
+              "default": false
+            },
+            {
+              "name": "crossOrigin",
+              "comment": "whether to support loading cross-origin. Default is \"anonymous\". When passing an audio element, set the attribute in markup before the element loads for it to take effect.",
+              "type": "string",
+              "default": "\"anonymous\""
+            }
+          ],
+          "tags": [
+            {
+              "tag": "example",
+              "text": "`Sound.load( '/path/to/file.mp3' )`"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "loadAsBuffer",
+      "source": [
+        [
+          "src/Play.ts",
+          380,
+          15
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create a `Sound` by loading and decoding a sound file URL as an `AudioBufferSourceNode`.\nUnlike [`Sound.load`](#link), this loads the complete file instead of streaming it, which can provide more consistent analysis and replay behavior across browsers.",
+          "returns": "Promise",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "url",
+              "comment": "an url to the sound file",
+              "type": "string",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "variables": [],
+  "properties": [
+    {
+      "name": "analyzer",
+      "source": [
+        [
+          "src/Play.ts",
+          250,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "ISoundAnalyzer",
+      "overrides": false,
+      "inherits": false,
+      "comment": "Analyzer if any"
+    }
+  ],
+  "flags": {},
+  "extends": [],
+  "implements": []
+}

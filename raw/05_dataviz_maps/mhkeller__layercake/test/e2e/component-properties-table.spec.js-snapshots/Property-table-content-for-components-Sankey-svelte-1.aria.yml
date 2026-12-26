@@ -1,0 +1,100 @@
+- table:
+  - rowgroup:
+    - row "Param Default Required Description":
+      - columnheader "Param"
+      - columnheader "Default"
+      - columnheader "Required"
+      - columnheader "Description"
+  - rowgroup:
+    - 'row "getLinkStroke (d: any) => string () => ''rgba(0, 0, 0, .2)'' no Returns the stroke color for a link."':
+      - 'cell "getLinkStroke (d: any) => string"':
+        - strong: getLinkStroke
+        - code: "(d: any) => string"
+      - cell "() => 'rgba(0, 0, 0, .2)'":
+        - code: () => 'rgba(0, 0, 0, .2)'
+      - cell "no"
+      - cell "Returns the stroke color for a link."
+    - 'row /getNodeFill \(d: any\) => string \(\) => ''#\d+'' no Returns the fill color for a node\./':
+      - 'cell "getNodeFill (d: any) => string"':
+        - strong: getNodeFill
+        - code: "(d: any) => string"
+      - cell /\(\) => '#\d+'/:
+        - code: /\(\) => '#\d+'/
+      - cell "no"
+      - cell "Returns the fill color for a node."
+    - 'row /getTextFill \(d: any\) => string \(\) => ''#\d+'' no Returns the fill color for a node''s label\./':
+      - 'cell "getTextFill (d: any) => string"':
+        - strong: getTextFill
+        - code: "(d: any) => string"
+      - cell /\(\) => '#\d+'/:
+        - code: /\(\) => '#\d+'/
+      - cell "no"
+      - cell "Returns the fill color for a node's label."
+    - row "nodeWidth number 5 no The width of each node in pixels, passed to sankey.nodeWidth.":
+      - cell "nodeWidth number":
+        - strong: nodeWidth
+        - code: number
+      - cell "5":
+        - code: "5"
+      - cell "no"
+      - cell "The width of each node in pixels, passed to sankey.nodeWidth.":
+        - text: ""
+        - link "sankey.nodeWidth":
+          - /url: https://github.com/d3/d3-sankey#sankey_nodeWidth
+        - text: ""
+    - row /nodePadding number \d+ no The gap between nodes in pixels, passed to sankey\.nodePadding\./:
+      - cell "nodePadding number":
+        - strong: nodePadding
+        - code: number
+      - cell /\d+/:
+        - code: /\d+/
+      - cell "no"
+      - cell "The gap between nodes in pixels, passed to sankey.nodePadding.":
+        - text: ""
+        - link "sankey.nodePadding":
+          - /url: https://github.com/d3/d3-sankey#sankey_nodePadding
+        - text: ""
+    - row "linkSort (LinkSortFunction | undefined) undefined no How to sort the links, passed to sankey.linkSort.":
+      - cell "linkSort (LinkSortFunction | undefined)":
+        - strong: linkSort
+        - text: ""
+        - code: LinkSortFunction
+        - text: ""
+        - code: undefined
+        - text: ""
+      - cell "undefined":
+        - code: undefined
+      - cell "no"
+      - cell "How to sort the links, passed to sankey.linkSort.":
+        - text: ""
+        - link "sankey.linkSort":
+          - /url: https://github.com/d3/d3-sankey#sankey_linkSort
+        - text: ""
+    - 'row "nodeId ((d: any) => number | string) d => d.id no Returns a node''s id, passed to sankey.nodeId."':
+      - 'cell "nodeId ((d: any) => number | string)"':
+        - strong: nodeId
+        - text: ""
+        - code: "(d: any) => number"
+        - text: ""
+        - code: string
+        - text: ""
+      - cell "d => d.id":
+        - code: d => d.id
+      - cell "no"
+      - cell "Returns a node's id, passed to sankey.nodeId.":
+        - text: ""
+        - link "sankey.nodeId":
+          - /url: https://github.com/d3/d3-sankey#sankey_nodeId
+        - text: ""
+    - row "nodeAlign SankeyAlignment Sankey.sankeyLeft no Where the nodes line up, passed to sankey.nodeAlign.":
+      - cell "nodeAlign SankeyAlignment":
+        - strong: nodeAlign
+        - code: SankeyAlignment
+      - cell "Sankey.sankeyLeft":
+        - code: Sankey.sankeyLeft
+      - cell "no"
+      - cell "Where the nodes line up, passed to sankey.nodeAlign.":
+        - text: ""
+        - link "sankey.nodeAlign":
+          - /url: https://github.com/d3/d3-sankey#alignments
+        - text: ""

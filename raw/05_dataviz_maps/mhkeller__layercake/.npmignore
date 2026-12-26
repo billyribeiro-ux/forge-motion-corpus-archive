@@ -1,0 +1,16 @@
+.editorconfig
+.vscode/
+.github/
+.prettierrc
+.prettierignore
+.travis.yml
+svelte.config.js
+jsconfig.js
+vite.config.js
+playwright.config.js
+docs/
+src/
+static/
+test/
+playwright-report/
+test-results

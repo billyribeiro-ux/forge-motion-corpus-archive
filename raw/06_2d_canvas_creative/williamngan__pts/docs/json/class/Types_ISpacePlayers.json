@@ -1,0 +1,20 @@
+{
+  "name": "ISpacePlayers",
+  "source": [
+    [
+      "src/Types.ts",
+      85,
+      17
+    ]
+  ],
+  "kind": "Interface",
+  "comment": "Typescript interface: ISpacePlayers represents a map of IPlayer instances.",
+  "constructor": [],
+  "accessors": [],
+  "methods": [],
+  "variables": [],
+  "properties": [],
+  "flags": {},
+  "extends": [],
+  "implements": []
+}

@@ -1,0 +1,91 @@
+{
+  "name": "MultiTouchElement",
+  "source": [
+    [
+      "src/Types.ts",
+      107,
+      17
+    ]
+  ],
+  "kind": "Interface",
+  "comment": "Typescript interface: MultiTouchElement represents an element that can handle touch events.",
+  "constructor": [],
+  "accessors": [],
+  "methods": [
+    {
+      "name": "addEventListener",
+      "source": [
+        [
+          "src/Types.ts",
+          108,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "",
+          "returns": "void",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "evt",
+              "comment": "",
+              "type": "string",
+              "default": false
+            },
+            {
+              "name": "callback",
+              "comment": "",
+              "type": "EventListenerOrEventListenerObject",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "removeEventListener",
+      "source": [
+        [
+          "src/Types.ts",
+          112,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "",
+          "returns": "void",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "evt",
+              "comment": "",
+              "type": "string",
+              "default": false
+            },
+            {
+              "name": "callback",
+              "comment": "",
+              "type": "EventListenerOrEventListenerObject",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "variables": [],
+  "properties": [],
+  "flags": {},
+  "extends": [],
+  "implements": []
+}

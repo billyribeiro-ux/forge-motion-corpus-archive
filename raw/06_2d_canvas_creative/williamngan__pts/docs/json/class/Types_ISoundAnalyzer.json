@@ -1,0 +1,23 @@
+{
+  "name": "ISoundAnalyzer",
+  "source": [
+    [
+      "src/Types.ts",
+      288,
+      12
+    ]
+  ],
+  "kind": "Typealias",
+  "comment": "Typescript type: ISoundAnalyzer represents an object that stores the AnalyzerNode properties",
+  "constructor": [],
+  "accessors": [],
+  "methods": [],
+  "variables": [],
+  "properties": [],
+  "flags": {},
+  "extends": [],
+  "implements": [],
+  "type_alias": [
+    "{ data:`Uint8Array`, node:`AnalyserNode`, size:`number` }"
+  ]
+}

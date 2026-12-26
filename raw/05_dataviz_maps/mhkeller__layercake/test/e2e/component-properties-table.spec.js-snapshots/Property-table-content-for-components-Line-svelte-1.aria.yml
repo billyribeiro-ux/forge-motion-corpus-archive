@@ -1,0 +1,16 @@
+- table:
+  - rowgroup:
+    - row "Param Default Required Description":
+      - columnheader "Param"
+      - columnheader "Default"
+      - columnheader "Required"
+      - columnheader "Description"
+  - rowgroup:
+    - row "stroke string '#ab00d6' no The line's stroke color.":
+      - cell "stroke string":
+        - strong: stroke
+        - code: string
+      - cell "'#ab00d6'":
+        - code: "'#ab00d6'"
+      - cell "no"
+      - cell "The line's stroke color."

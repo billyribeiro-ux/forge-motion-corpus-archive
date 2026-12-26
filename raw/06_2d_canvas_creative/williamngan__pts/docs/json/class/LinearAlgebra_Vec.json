@@ -1,0 +1,602 @@
+{
+  "name": "Vec",
+  "source": [
+    [
+      "src/LinearAlgebra.ts",
+      9,
+      13
+    ]
+  ],
+  "kind": "Class",
+  "comment": "Vec provides various static functions for vector operations. It's not fully optimized but good enough to use.",
+  "constructor": [],
+  "accessors": [],
+  "methods": [
+    {
+      "name": "abs",
+      "source": [
+        [
+          "src/LinearAlgebra.ts",
+          123,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Set `a` to its absolute value in each dimension.",
+          "returns": "PtLike",
+          "returns_comment": "vector `a`",
+          "parameters": [
+            {
+              "name": "a",
+              "comment": "",
+              "type": "PtLike",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "add",
+      "source": [
+        [
+          "src/LinearAlgebra.ts",
+          14,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Add `b` to vector `a`. Unlike `multiply`/`divide`, a shorter `b` is tolerated: missing (or NaN) dimensions are treated as 0.",
+          "returns": "PtLike",
+          "returns_comment": "vector `a`",
+          "parameters": [
+            {
+              "name": "a",
+              "comment": "",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "b",
+              "comment": "",
+              "type": "number | PtLike",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "ceil",
+      "source": [
+        [
+          "src/LinearAlgebra.ts",
+          139,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Set `a` to its ceiling value in each dimension.",
+          "returns": "PtLike",
+          "returns_comment": "vector `a`",
+          "parameters": [
+            {
+              "name": "a",
+              "comment": "",
+              "type": "PtLike",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "cross",
+      "source": [
+        [
+          "src/LinearAlgebra.ts",
+          95,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "3D Cross product of `a` and `b`.",
+          "returns": "Pt",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "a",
+              "comment": "",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "b",
+              "comment": "",
+              "type": "PtLike",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "cross2D",
+      "source": [
+        [
+          "src/LinearAlgebra.ts",
+          88,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "2D cross product of `a` and `b`.",
+          "returns": "number",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "a",
+              "comment": "",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "b",
+              "comment": "",
+              "type": "PtLike",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "divide",
+      "source": [
+        [
+          "src/LinearAlgebra.ts",
+          58,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Divide `a` over `b`.",
+          "returns": "PtLike",
+          "returns_comment": "vector `a`",
+          "parameters": [
+            {
+              "name": "a",
+              "comment": "",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "b",
+              "comment": "",
+              "type": "number | PtLike",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "dot",
+      "source": [
+        [
+          "src/LinearAlgebra.ts",
+          76,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Dot product of `a` and `b`.",
+          "returns": "number",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "a",
+              "comment": "",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "b",
+              "comment": "",
+              "type": "PtLike",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "floor",
+      "source": [
+        [
+          "src/LinearAlgebra.ts",
+          131,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Set `a` to its floor value in each dimension.",
+          "returns": "PtLike",
+          "returns_comment": "vector `a`",
+          "parameters": [
+            {
+              "name": "a",
+              "comment": "",
+              "type": "PtLike",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "magnitude",
+      "source": [
+        [
+          "src/LinearAlgebra.ts",
+          106,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Magnitude of `a`.",
+          "returns": "number",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "a",
+              "comment": "",
+              "type": "PtLike",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "map",
+      "source": [
+        [
+          "src/LinearAlgebra.ts",
+          198,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Given a mapping function, update `a`'s value in each dimension.",
+          "returns": "PtLike",
+          "returns_comment": "vector `a`",
+          "parameters": [
+            {
+              "name": "a",
+              "comment": "",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "fn",
+              "comment": "",
+              "type": " Fn(n:number, index:number, arr:PtLike)",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "max",
+      "source": [
+        [
+          "src/LinearAlgebra.ts",
+          155,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Find the max value within a vector's dimensions.",
+          "returns": "{ index:`number`, value:`number` }",
+          "returns_comment": "an object with `value` and `index` that specifies the max value and its corresponding dimension.",
+          "parameters": [
+            {
+              "name": "a",
+              "comment": "",
+              "type": "PtLike",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "min",
+      "source": [
+        [
+          "src/LinearAlgebra.ts",
+          173,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Find the min value within a vector's dimensions.",
+          "returns": "{ index:`number`, value:`number` }",
+          "returns_comment": "an object with `value` and `index` that specifies the min value and its corresponding dimension.",
+          "parameters": [
+            {
+              "name": "a",
+              "comment": "",
+              "type": "PtLike",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "multiply",
+      "source": [
+        [
+          "src/LinearAlgebra.ts",
+          40,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Multiply `b` with vector `a`.",
+          "returns": "PtLike",
+          "returns_comment": "vector `a`",
+          "parameters": [
+            {
+              "name": "a",
+              "comment": "",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "b",
+              "comment": "",
+              "type": "number | PtLike",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "round",
+      "source": [
+        [
+          "src/LinearAlgebra.ts",
+          147,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Set `a` to its rounded value in each dimension.",
+          "returns": "PtLike",
+          "returns_comment": "vector `a`",
+          "parameters": [
+            {
+              "name": "a",
+              "comment": "",
+              "type": "PtLike",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "subtract",
+      "source": [
+        [
+          "src/LinearAlgebra.ts",
+          27,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Subtract `b` from vector `a`. Unlike `multiply`/`divide`, a shorter `b` is tolerated: missing (or NaN) dimensions are treated as 0.",
+          "returns": "PtLike",
+          "returns_comment": "vector `a`",
+          "parameters": [
+            {
+              "name": "a",
+              "comment": "",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "b",
+              "comment": "",
+              "type": "number | PtLike",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "sum",
+      "source": [
+        [
+          "src/LinearAlgebra.ts",
+          188,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Add up all the dimensions' values and returns a scalar of the sum.",
+          "returns": "number",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "a",
+              "comment": "",
+              "type": "PtLike",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "unit",
+      "source": [
+        [
+          "src/LinearAlgebra.ts",
+          113,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Unit vector of `a`. If magnitude of `a` is already known, pass it in the second paramter to optimize calculation.",
+          "returns": "PtLike",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "a",
+              "comment": "",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "magnitude",
+              "comment": "",
+              "type": "number | undefined",
+              "default": "undefined"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "variables": [],
+  "properties": [],
+  "flags": {},
+  "extends": [],
+  "implements": []
+}

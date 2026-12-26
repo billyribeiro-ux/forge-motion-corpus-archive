@@ -1,0 +1,98 @@
+{
+  "name": "UIShape",
+  "source": [
+    [
+      "src/UI.ts",
+      65,
+      13
+    ]
+  ],
+  "kind": "Objectliteral",
+  "comment": "**[Experimental]** A set of string constatns to represent different UI types, for use in [`UI`](#link) instances.",
+  "constructor": [],
+  "accessors": [],
+  "methods": [],
+  "variables": [
+    {
+      "name": "circle",
+      "source": [
+        [
+          "src/UI.ts",
+          67,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "circle",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "line",
+      "source": [
+        [
+          "src/UI.ts",
+          70,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "line",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "polygon",
+      "source": [
+        [
+          "src/UI.ts",
+          68,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "polygon",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "polyline",
+      "source": [
+        [
+          "src/UI.ts",
+          69,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "polyline",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "rectangle",
+      "source": [
+        [
+          "src/UI.ts",
+          66,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "rectangle",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    }
+  ],
+  "properties": [],
+  "flags": {
+    "isConst": true
+  },
+  "extends": [],
+  "implements": []
+}

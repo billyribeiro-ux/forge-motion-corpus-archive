@@ -1,0 +1,49 @@
+<script>
+	import { LayerCake, Svg, flatten, uniques } from 'layercake';
+	import { stack } from 'd3-shape';
+	import { scaleBand, scaleOrdinal } from 'd3-scale';
+
+	import ColumnStacked from '../../_components/ColumnStacked.svelte';
+
+	// The CSV rows are parsed, and their numbers typed, by @rollup/plugin-dsv. See vite.config.js
+	import data from '../../_data/fruitOrdinal.csv';
+
+	const xKey = 'year';
+	const yKey = [0, 1];
+	const cKey = 'key';
+
+	const seriesNames = Object.keys(data[0]).filter(d => d !== xKey);
+	const seriesColors = ['#00e047', '#7ceb68', '#b7f486', '#ecfda5'];
+
+	const stackData = stack().keys(seriesNames);
+
+	const series = stackData(data);
+</script>
+
+<div class="chart-container">
+	<LayerCake
+		padding={{ top: 10 }}
+		x={d => d.data[xKey]}
+		y={yKey}
+		c={cKey}
+		xScale={scaleBand().paddingInner(0.02).round(true)}
+		xDomain={uniques(data, xKey) ?? []}
+		cScale={scaleOrdinal()}
+		cDomain={seriesNames}
+		cRange={seriesColors}
+		flatData={flatten(series)}
+		data={series}
+	>
+		<Svg>
+			<ColumnStacked />
+		</Svg>
+	</LayerCake>
+</div>
+
+<style>
+	/* Give the wrapper a width and height. LayerCake fills it. */
+	.chart-container {
+		width: 100%;
+		height: 250px;
+	}
+</style>

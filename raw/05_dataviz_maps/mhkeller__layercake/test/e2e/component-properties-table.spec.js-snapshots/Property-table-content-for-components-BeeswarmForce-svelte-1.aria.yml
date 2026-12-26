@@ -1,0 +1,66 @@
+- table:
+  - rowgroup:
+    - row "Param Default Required Description":
+      - columnheader "Param"
+      - columnheader "Default"
+      - columnheader "Required"
+      - columnheader "Description"
+  - rowgroup:
+    - row "r number 4 no The circle radius in pixels.":
+      - cell "r number":
+        - strong: r
+        - code: number
+      - cell "4":
+        - code: "4"
+      - cell "no"
+      - cell "The circle radius in pixels."
+    - row "strokeWidth number 1 no The circle's stroke width in pixels.":
+      - cell "strokeWidth number":
+        - strong: strokeWidth
+        - code: number
+      - cell "1":
+        - code: "1"
+      - cell "no"
+      - cell "The circle's stroke width in pixels."
+    - row "stroke string '#fff' no The circle's stroke color.":
+      - cell "stroke string":
+        - strong: stroke
+        - code: string
+      - cell "'#fff'":
+        - code: "'#fff'"
+      - cell "no"
+      - cell "The circle's stroke color."
+    - row /xStrength number \d+\.\d+ no How hard each circle is pulled toward its x value\. See forceX\.strength\./:
+      - cell "xStrength number":
+        - strong: xStrength
+        - code: number
+      - cell /\d+\.\d+/:
+        - code: /\d+\.\d+/
+      - cell "no"
+      - cell "How hard each circle is pulled toward its x value. See forceX.strength.":
+        - text: ""
+        - link "forceX.strength":
+          - /url: https://github.com/d3/d3-force#x_strength
+        - text: ""
+    - row /yStrength number \d+\.\d+ no How hard each circle is pulled toward the vertical middle of the chart\. See forceY\.strength\./:
+      - cell "yStrength number":
+        - strong: yStrength
+        - code: number
+      - cell /\d+\.\d+/:
+        - code: /\d+\.\d+/
+      - cell "no"
+      - cell "How hard each circle is pulled toward the vertical middle of the chart. See forceY.strength.":
+        - text: ""
+        - link "forceY.strength":
+          - /url: https://github.com/d3/d3-force#y_strength
+        - text: ""
+    - 'row "getTitle (d: any) => string None no Returns hover text for a row, shown in a <title> tag."':
+      - 'cell "getTitle (d: any) => string"':
+        - strong: getTitle
+        - code: "(d: any) => string"
+      - cell "None"
+      - cell "no"
+      - cell "Returns hover text for a row, shown in a <title> tag.":
+        - text: ""
+        - code: <title>
+        - text: ""

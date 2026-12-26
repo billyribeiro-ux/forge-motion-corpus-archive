@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <title>Line Paths</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="stylesheet" href="../dist/uPlot.min.css">
+  <style>
+    body {
+      margin: 0;
+      background: #141619;
+      color: #c7d0d9;
+    }
+
+    .uplot {
+      margin-top: 30px;
+    }
+
+    .u-select {
+      background: rgba(255, 255, 255, 0.07);
+    }
+  </style>
+</head>
+
+<body>
+  <script type="module">
+    import { renderDemo } from './renderDemo.js';
+
+    await import("../dist/uPlot.esm.js").then(m => { window.uPlot = m.default; });
+    await import('./line-paths.js').then(({ default: groups }) => renderDemo(groups));
+  </script>
+</body>
+
+</html>
