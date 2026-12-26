@@ -1,0 +1,262 @@
+{
+  "spargo": {
+    "http": 200,
+    "title": "Spargo",
+    "visible": "SPARGO\nGPU dithering\nDrop or click to upload\nimage · video · .glb\nGAMMA\n1\nGRANULARITY\n1\nOP"
+  },
+  "aniso": {
+    "http": 200,
+    "title": "Aniso - ASCII Tool",
+    "visible": "ANISO_ASCII_TOOL\nCHARACTERS\nGRANULARITY\nCHARLIMIT\nFONT SIZE\nGREYSCALE\nINVERT\nFILL PIXELS\nF"
+  },
+  "satus": {
+    "http": 200,
+    "title": "Satus: start here",
+    "visible": "Skip to main content\nSATUS\n/\n›\nHOME\n›\nGITHUB↗\n\nSTART HERE\n\nSATUS\n\nA starter, not a product"
+  },
+  "drei": {
+    "http": 200,
+    "title": "Staging / AccumulativeShadows - Docs ⋅ Storybook",
+    "visible": "Skip to canvas\nSearch for components\n⌘\nK\nSTAGING\nAccumulativeShadows\nDocs\nSkip to canvas\nD"
+  },
+  "svelte": {
+    "http": 200,
+    "title": "Hello world • Playground • Svelte",
+    "visible": "Skip to main content\nDocs\nSvelte\nSvelteKit\nCLI\nAI\nPlayground\nCreate new app\nYour saved app"
+  },
+  "mojs": {
+    "http": 200,
+    "title": "mo.js",
+    "visible": "mo.js\nHomeTutorialsApiToolsGithub \n(opens new window)\n1x\n\nGet Started →\n\nFast\n\nSilky smoot"
+  },
+  "astro-shop-view-transitions": {
+    "http": 200,
+    "title": "Shop - Astro Transitions Shop",
+    "visible": "Astro Shop\nAn example shop using View Transitions with Astro.\nAll demos·Read the tutorial·"
+  },
+  "theatre": {
+    "http": 200,
+    "title": "Theatre.js - animation toolbox for the web",
+    "visible": "Theatre.js\nDocs\nBlog\nGithub\nDiscord\nPowerful motion design\nin the browser\n\nTheatre.js is a"
+  },
+  "transition.css": {
+    "http": 200,
+    "title": "Transition.css - easy transitions with clip-path",
+    "visible": "transition\n.\ncss\n\nDrop-in CSS transitions\n\ntransition\n.\ncss\n\nDrop-in CSS transitions\n\nGet "
+  },
+  "taxi": {
+    "http": 200,
+    "title": "Taxi.js - Home Page",
+    "visible": "Toggle menu\nv2.0.0\n643\nToggle dark mode\nTaxi.js\nTaxi is a 🤏 small and 🐊 snappy js librar"
+  },
+  "locomotive-scroll": {
+    "http": 200,
+    "title": "Examples | Locomotive Scroll Documentation",
+    "visible": "Skip to main content\nLocomotive Scroll\nLanding\nGitHub\n⌘\nK\nIntroduction\nGetting Started\nDoc"
+  },
+  "swup": {
+    "http": 200,
+    "title": "swup — Versatile and extensible page transition library for server-rendered websites",
+    "visible": "swup\nMenu\nv4\nswup on GitHub\nswup\nVersatile and extensible page transition library for serv"
+  },
+  "threejs-nanites": {
+    "http": 200,
+    "title": "Nanite Forest",
+    "visible": "NANITE FOREST\n◆\n\ncluster LOD · WebGPU · three.js\n\nFOREST\n38B triangles\n1M trees\n1.5M bushe"
+  },
+  "Babylon.js": {
+    "http": 200,
+    "title": "Babylon.js Playground",
+    "visible": "9.40.0\nRUN\nSAVE\nINSPECTOR\nDOWNLOAD\nCREATE NEW\nCLEAR CODE\nFORMAT CODE\nMETADATA\nEXAMPLES\nWEB"
+  },
+  "room": {
+    "http": 200,
+    "title": "my room",
+    "visible": "Login"
+  },
+  "engine": {
+    "http": 200,
+    "title": "PlayCanvas Examples",
+    "visible": "Examples\n280 examples\nANIMATION\nBlend Trees 1D\nBlend Trees 2D Cartesian\nBlend Trees 2D Dir"
+  },
+  "shader-park-core": {
+    "http": 200,
+    "title": "Shader Park",
+    "visible": "ExploreDocsDiscordNewAboutSign In\n\n\nshader-park-core\nA JavaScript library for creating int"
+  },
+  "threlte": {
+    "http": 200,
+    "title": "Threlte — Rapidly build 3D apps for the web with Svelte",
+    "visible": "Documentation\nBlog\nThe Mission:\nRapidly build interactive \n3D apps for the web.\n>npm i @th"
+  },
+  "THREE-CustomShaderMaterial": {
+    "http": 200,
+    "title": "Vite + React + TS",
+    "visible": "Preset\nVertex\nFragment\n\nExamples\n\nDefault\nVanilla\nInstances\n\nTech Demos\n\nWaves\nCaustics\nPo"
+  },
+  "orb": {
+    "http": 200,
+    "title": "Liquid Orb Editor",
+    "visible": "Presets\n\nSiri Wave\nVoice Membrane\nParticle Ribbons\nCrystal Drop\nViolet Ember\nRefractive Ge"
+  },
+  "three-gpu-pathtracer": {
+    "http": 200,
+    "title": "Basic Path Tracing Example",
+    "visible": "Model by \"nyancube\" on Sketchfab\nSimple path tracing example scene setup with background b"
+  },
+  "shaders": {
+    "http": 200,
+    "title": "Paper Shaders – Ultra-fast zero-dependency shaders",
+    "visible": "paper shaders\n\nultra fast zero-dependency shaders for your designs\n\nnpm i @paper-design/sh"
+  },
+  "gl-react": {
+    "http": 200,
+    "title": "gl-react cookbook",
+    "visible": "gl-react\nAPIExamplesGithub\n❯\ngl-react is a React library to write and compose WebGL shader"
+  },
+  "math": {
+    "http": 200,
+    "title": "math examples",
+    "visible": "math\n\nnpm i math\n\ngeometry\nconvex hull 3d\nconvex hull 2d\npolygon2 decomposition\npolygon2 t"
+  },
+  "three-geospatial": {
+    "http": 200,
+    "title": "atmosphere / README - Docs ⋅ Storybook",
+    "visible": "Storybook\nSkip to content\n@takram/three-geospatial/webgpu\nSearch for components\n⌘\nK\nStorie"
+  },
+  "troika": {
+    "http": 200,
+    "title": "Troika Examples",
+    "visible": "Troika Examples\nCity\nAnimated Shaders\nArcs\nGlobe\nGlobe Connections\nHTML Overlays\n3D Text\n3"
+  },
+  "Chart.js": {
+    "http": 200,
+    "title": "Chart.js Samples | Chart.js",
+    "visible": "Chart.js\nLatest (4.6.4) \nHomeAPISamples\nEcosystem \n GitHub \n(opens new window)\nChart.js Sa"
+  },
+  "d3": {
+    "http": 200,
+    "title": "D3 by Observable | The JavaScript library for bespoke data visualization",
+    "visible": "Skip to content\nD3\nSearch\nK\n7.9.2\nGitHub️ 114.0k\nThe JavaScript library for bespoke\n data "
+  },
+  "d3-geo": {
+    "http": 200,
+    "title": "d3-geo | D3 by Observable",
+    "visible": "Skip to content\nD3\nSearch\nK\n7.9.2\nGitHub️ 114.0k\nSidebar Navigation\nIntroduction\n\nWhat is "
+  },
+  "d3-transition": {
+    "http": 200,
+    "title": "d3-transition | D3 by Observable",
+    "visible": "Skip to content\nD3\nSearch\nK\n7.9.2\nGitHub️ 114.0k\nSidebar Navigation\nIntroduction\n\nWhat is "
+  },
+  "sigma.js": {
+    "http": 200,
+    "title": "Sigma.js | Render large graphs in the browser",
+    "visible": "Skip to content\nsigma.js\nSearch\n⌘\nK\nv4.1.4\nDocs\nExamples\nGitHub\n12.3K\nRender large graphs "
+  },
+  "layercake": {
+    "http": 200,
+    "title": "Layer Cake",
+    "visible": "Layer Cake\nAll\nClient-side\nBar\nBeeswarm\nBeeswarm, force layout\nBrush\nCalendar\nCircle pack\n"
+  },
+  "GeoLibre": {
+    "http": 200,
+    "title": "GeoLibre",
+    "visible": "GeoLibre\nProject\nEdit\nView\nAdd data\nProcessing\nControls\nPlugins\nSettings\nHelp\nBROWSER\nLAYE"
+  },
+  "deck.gl": {
+    "http": 200,
+    "title": "deck.gl",
+    "visible": "Skip to main content\ndeck.gl\nExamples\nDocs\nShowcase\nBlog\nGitHub\nSearch\n⌘\nK\nOverview\nLayers"
+  },
+  "pintr": {
+    "http": 200,
+    "title": "PINTR - Create plotter-like line drawings from your images",
+    "visible": "Skip to content\nPINTR\nNEW IMAGE\nSource\nLines\nContrast\nDefinition\nSingle Line\nStroke width\n"
+  },
+  "two.js": {
+    "http": 200,
+    "title": "Two.js Examples | Two.js",
+    "visible": "DocsExamplesChangelog\nExamples\n\nVarious examples of how to use different features of Two.j"
+  },
+  "pixijs": {
+    "http": 200,
+    "title": "Examples | PixiJS",
+    "visible": "Skip to main content\nDocs\nExamples\nPlayground\nShowcase\nBlog\nGitHub\nv8\nSearch 2D docs\n⌘K\nPA"
+  },
+  "filters": {
+    "http": 200,
+    "title": "PixiJS Filters Demo",
+    "visible": "Controls\n• Rendering\n• Animating\nAdjustmentFilter\nAdvancedBloomFilter\nAlphaFilter (pixi.js"
+  },
+  "tsparticles": {
+    "http": 200,
+    "title": "tsParticles",
+    "visible": "Skip to content\ntsParticles\nSearch\nK\nMain Navigation\nStart\nPlayground\nDemos\nDocs\nMore\nSpon"
+  },
+  "pts": {
+    "http": 200,
+    "title": "Pts.js",
+    "visible": "Pts.\ndemos guides docs github\nConnecting the dots\n\nLike seeing the Big Dipper in a sky ful"
+  },
+  "d3-ease": {
+    "http": 200,
+    "title": "d3-ease | D3 by Observable",
+    "visible": "Skip to content\nD3\nSearch\nK\n7.9.2\nGitHub️ 114.0k\nOn this page\nSidebar Navigation\nIntroduct"
+  },
+  "elastica": {
+    "http": 200,
+    "title": "Elastica",
+    "visible": "ELASTICA\nELASTICA\nELASTICA\nELASTICA\nELASTICA\nELASTICA\nELASTICA\nELASTICA\nELASTICA\nELASTICA\n"
+  },
+  "crashcat": {
+    "http": 200,
+    "title": "crashcat examples",
+    "visible": "crashcat\n\nnpm i crashcat\n\nshapes\nshapes\ntriangle mesh\nstatic compound shapes\nvoxel triangl"
+  },
+  "rapier.js": {
+    "http": 200,
+    "title": "Rapier3D JS bindings demo",
+    "visible": "Rapier JS demos\ndemo\ncollision groups\ncharacter controller\nconvex polyhedron\nCCD\ndamping\nf"
+  },
+  "simplex-noise.js": {
+    "http": 200,
+    "title": "Simplex Noise Synth Wave Demo",
+    "visible": "simplex-noise.js\nMusic \"Voxel Revolution\" Kevin MacLeod (incompetech.com) Licensed under C"
+  },
+  "react-three-rapier": {
+    "http": 200,
+    "title": "@react-three/rapier",
+    "visible": "@react-three/rapier\n@react-three/rapier\n\n📣 @react-three/rapier v2 has been released, whic"
+  },
+  "myphysicslab": {
+    "http": 200,
+    "title": "myPhysicsLab Home Page",
+    "visible": "Physics Simulations\nEnglish\nGerman\n previous next\n\nClick on one of the physics simulations"
+  },
+  "Blotter": {
+    "http": 200,
+    "title": "Blotter.js",
+    "visible": "A JavaScript API for drawing unconventional text effects on the web.\n\nBlotter.js requires "
+  },
+  "Tone.js": {
+    "http": 200,
+    "title": "Tone.js Examples",
+    "visible": "Choose an example from the side panel."
+  },
+  "howler.js": {
+    "http": 200,
+    "title": "howler.js - JavaScript audio library for the modern web",
+    "visible": "Audio library for the modern web.\nhowler.js makes working with audio in JavaScript easy an"
+  },
+  "butterchurn": {
+    "http": 200,
+    "title": "Butterchurn Visualizer",
+    "visible": "0"
+  },
+  "reactronica": {
+    "http": 200,
+    "title": "Home - Reactronica",
+    "visible": "REACTRONICA\nDocumentation\n\nMAKE MUSIC WITH REACT\n\nREACTRONICA\nGET STARTED\nREACT COMPONENTS"
+  }
+}

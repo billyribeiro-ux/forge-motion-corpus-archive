@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forge / Motion index</title>
+<style>
+*{box-sizing:border-box}body{background:#111211;color:#f4f5ec;margin:0;font:15px -apple-system,BlinkMacSystemFont,Arial,sans-serif;--green:#cbff60;--line:#363734}button,input,select,a{font:inherit;color:inherit}a{text-decoration:none}button,select,a{cursor:pointer}button,input,select,.btn{border:1px solid var(--line);background:#1b1d1a;border-radius:7px;padding:11px 14px}button:hover,a:hover{color:var(--green);border-color:var(--green)}header,nav,.line,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{border-bottom:1px solid var(--line);padding:19px 4%;justify-content:space-between}b.logo{font-size:21px;letter-spacing:-1px}.logo i{color:var(--green);font-style:normal;letter-spacing:-3px;margin-right:10px}small,.meta{font:11px ui-monospace,monospace;text-transform:uppercase;letter-spacing:1px;color:#aaafa4}.green{color:var(--green)}main{padding:0 4% 5%}h1{font-size:clamp(46px,6vw,96px);font-weight:540;letter-spacing:-.065em;margin:4vw 0 24px}.line{justify-content:space-between}nav{margin:12px 0 24px}input{flex:1;min-width:170px}#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(305px,100%),1fr));gap:24px 18px;margin-top:15px}article{min-width:0;border-top:1px solid var(--line);padding-top:10px}.shot{display:block;width:100%;aspect-ratio:1.65;border:0;padding:0;overflow:hidden;background:#22241f;text-align:left;position:relative}.shot img{width:100%;height:100%;object-fit:cover;transition:.3s}.shot:hover img{transform:scale(1.04)}.type{position:absolute;bottom:10px;left:10px;background:#10120fec;padding:6px 9px;color:var(--green);border-radius:4px;font:11px monospace}.poster{padding:20px;height:100%;background:linear-gradient(120deg,#232522,#171916);display:flex;align-items:center;color:#c2c7ba;font-size:24px;letter-spacing:-1px;overflow-wrap:anywhere}h3{font-size:18px;letter-spacing:-.55px;margin:9px 0;overflow-wrap:anywhere}footer{justify-content:space-between;margin-top:12px}footer button{padding:6px 10px;font-size:12px}#viewer{position:fixed;inset:0;background:#111211;z-index:2;display:flex;flex-direction:column}#viewer[hidden]{display:none}#viewer nav{padding:10px 14px;margin:0;gap:7px}#viewer select{flex:1;min-width:120px;max-width:400px}#viewer b{overflow-wrap:anywhere;margin-right:auto}#viewer nav>*{font-size:13px;padding:8px}#screen{flex:1;min-height:0;overflow:auto;display:grid;place-items:center;background:#090909}iframe{width:100%;height:100%;border:0;background:white}#evidence{padding:9px 16px;color:#b0b6a9;font:12px monospace;max-height:80px;overflow:auto}#screen section{max-width:620px;padding:30px;line-height:1.6}p{color:#acb1a7;line-height:1.5}.warn{color:#ffbb7f}#viewer .primary{background:var(--green);color:#151515}#grid small{letter-spacing:.4px}select{max-width:100%}
+</style>
+<header><b class="logo"><i>///</i> FORGE</b><small class="green">● Local preview server</small><a href="/catalog.json" class="meta">Inventory ↗</a></header>
+<main><h1>Motion index<span class="green">.</span></h1>
+<nav><input id="q" placeholder="Search projects, authors or HTML paths" type="search"><select id="category" aria-label="Category"><option value="">All categories</option></select><select id="kind" aria-label="Preview type"><option value="">All previews</option><option>Local</option><option>Adapted</option><option>External</option><option>Needs review</option></select><select id="scope" aria-label="Collection"><option value="">Full collection</option><option value="curated">Curated</option><option value="low_depth">Low depth</option><option value="license_violation">License quarantine</option></select></nav>
+<div class="line"><small id="count"></small><small><a href="/routes.json">HTTP ↗</a>　<a href="/variants.json">Variants ↗</a>　<a href="/external.json">Upstream ↗</a>　<a href="/results.json">Local checks ↗</a></small></div>
+<div id="grid"></div></main>
+<div id="viewer" hidden><nav><button id="back">← Index</button><button id="prev">‹</button><button id="next">›</button><b id="title"></b><select id="pages" aria-label="HTML entry"></select><a id="source" target="_blank" rel="noopener">Source ↗</a><a id="site" target="_blank" rel="noopener">Upstream ↗</a><a id="open" class="btn primary" target="_blank" rel="noopener">Open full page ↗</a></nav><div id="screen"></div><div id="evidence"></div></div>
+<script type=module>
+const $=id=>document.getElementById(id), rows=await (await fetch('/catalog')).json(), checks=await (await fetch('/results.json')).json(), labels=['Studio showcases','Motion engines','Scroll & transitions','3D / WebGL / WebGPU','Shaders & post FX','Data & maps','Canvas & creative coding','Physics & math','Vector & typography','Audio reactive']
+const escape=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')
+const remote=await (await fetch('/external.json')).json()
+const variants=new Map((await (await fetch('/variants.json')).json()).map(v=>[v.name+'/'+v.path,v]))
+const blocked=new Set((await (await fetch('/routes.json')).json()).filter(x=>x.http!==200).map(x=>x.name+'/'+x.path))
+let list=[],current
+labels.forEach((l,i)=>$('category').add(new Option('0'+i+'  '+l,'0'+i)))
+for(const r of rows){
+ const t=checks[r.name]
+ r.check=t
+ r.issue=r.main&&(!t||t.errors.length||t.missing.some(x=>!/(favicon|vite.svg)/.test(x))||t.external.some(Boolean)||/LINK FAILED|WebGPU is not available/.test(t.dom?.[0]))
+ r.kind=r.main?(r.adapter?'Adapted':'Local'):'External'
+}
+function render(){
+ const term=$('q').value.toLowerCase(),kind=$('kind').value
+ list=rows.filter(r=>r.bucket.startsWith($('category').value)&&(!$('scope').value||r.group===$('scope').value)&&(!kind||(kind==='Needs review'?r.issue:r.kind===kind))&&[r.name,r.owner,r.note,...r.pages].join(' ').toLowerCase().includes(term))
+ $('count').textContent=list.length+' projects  /  '+list.reduce((a,b)=>a+b.pages.length,0).toLocaleString()+' HTML files  /  '+list.filter(r=>r.main).length+' local starts'
+ $('grid').innerHTML=list.map(r=>`<article><button class="shot" data-id="${r.id}" aria-label="View ${r.name}">${(r.check?.dom||(!r.main&&remote[r.name]?.http===200))?'<img loading="lazy" src="thumbs/'+r.id+'.jpg" alt="">':'<div class="poster">'+escape(r.note)+'</div>'}<span class="type ${r.issue?'warn':''}">${r.kind} ${r.issue?'· Review':r.main?'▶':'↗'}</span></button><footer><small>${r.owner} · ${r.bucket.slice(0,2)}</small><button data-id="${r.id}">${r.pages.length?r.pages.length+' HTML':'Details'} →</button></footer><h3><a href="#${r.id}">${r.name}</a></h3><small>${labels[+r.bucket.slice(0,2)]} ${r.group==='curated'?'':' · Quarantine'}</small></article>`).join('')||'<p>No matching projects.</p>'
+}
+for(let id of ['scope','category','q','kind'])$(id).oninput=render
+$('grid').onclick=e=>{let b=e.target.closest('button');if(b){
+ const r=rows[b.dataset.id],q=$('q').value.trim().toLowerCase()
+ const i=q&&!r.name.toLowerCase().includes(q)?r.pages.findIndex(x=>x.toLowerCase().includes(q)):-1
+ location.hash=r.id+(i>=0?'/'+i:'')
+}}
+function show(){
+ const [id,page]=location.hash.slice(1).split('/'),r=rows[id]
+ $('screen').replaceChildren();$('viewer').hidden=!r;document.body.style.overflow=r?'hidden':''
+ if(!r)return
+ current=r;$('title').textContent=r.name
+ $('source').href='https://github.com/'+r.owner+'/'+r.name+'/tree/'+r.commit
+ $('site').hidden=!r.site||r.http!=='200';$('site').href=r.site
+ const pages=$('pages');pages.replaceChildren(new Option(r.main?'Start · '+r.main:'Project overview',''))
+ r.pages.forEach((p,i)=>{
+ const key=r.name+'/'+p,v=variants.get(key),unavailable=blocked.has(key)
+ const opt=new Option((unavailable?'Unavailable · ':v?.errors?.length?'Review · ':v?.nodes?'Checked · ':'')+p,i)
+ opt.disabled=unavailable;pages.add(opt)
+})
+ if(r.extra)pages.add(new Option('Adapted · '+r.extra,'extra'));pages.value=page??'';pages.hidden=!r.pages.length
+ let file=page==='extra'&&r.extra?r.extra:r.pages[page]||r.main
+ const t=r.check,checked=file===r.main&&t,variant=variants.get(r.name+'/'+file)
+ if(blocked.has(r.name+'/'+file)){location.hash=r.id;return}
+ $('evidence').textContent=[r.path,r.commit.slice(0,9),r.mode,r.name==='soundcloud-visualizer'?'Three original stream pages unavailable · move the pointer in the adapted preview':'',r.name==='anime'&&file?.includes('scramble-tl')?'Missing upstream editor omitted':'',r.name==='transition.css'?'Click to cycle transitions':'',r.adapter&&file===r.main?'Adapted example · '+(r.name==='soundcloud-visualizer'?'silent visual input':'preview runtime'):'',file?(checked?['Chrome HTTP '+t.status,...t.errors,...t.missing,...t.external,r.issue?'Review required':''].join(' '):variant?.errors?'Chrome · '+(variant.errors.join(' ')||'initial load checked'):'HTTP only · may require build or dependencies'):'Upstream HTTP '+r.http+' · may differ from checkout'].filter(Boolean).join('  /  ')
+ $('open').hidden=!file
+ if(file){
+ const url=r.origin+'/'+file.split('/').map(encodeURIComponent).join('/')
+ $('open').href=url
+ const frame=document.createElement('iframe');frame.title=r.name;frame.allow='fullscreen; gamepad; accelerometer; gyroscope';frame.src=url;$('screen').append(frame)
+ }else $('screen').innerHTML='<section><small>External project</small><h2>'+r.name+'</h2><a target="_blank" rel="noopener" href="'+r.site+'"><img style="width:100%;max-height:36vh;object-fit:contain" src="/thumbs/'+r.id+'.jpg" alt="Upstream screenshot"></a><p>'+escape(remote[r.name]?.title||r.note)+'</p><p>No local start configured. The upstream site may contain examples, documentation or a playground. Local HTML files, where available, are listed above.</p><br><a class="btn primary" target="_blank" rel="noopener" href="'+r.site+'">Visit upstream ↗</a></section>'
+}
+$('pages').onchange=()=>location.hash=current.id+($('pages').value?'/'+$('pages').value:'')
+$('back').onclick=()=>location.hash=''
+for(const [id,d] of [['next',1],['prev',-1]])$(id).onclick=()=>{if(list.length)location.hash=list[(list.indexOf(current)+d+list.length)%list.length].id}
+window.onhashchange=show
+window.onkeydown=e=>{if(e.key==='Escape'&&current)location.hash=''}
+render();show()
+</script></html>

@@ -1,0 +1,1090 @@
+{
+  "DistortedPixels": {
+    "at": "2026-12-24T21:52:08.905Z",
+    "url": "http://127.0.0.1:4761/index.html",
+    "document": "http://127.0.0.1:4761/index.html",
+    "graphics": 2,
+    "children": 3,
+    "text": 110
+  },
+  "videoTransitions": {
+    "at": "2026-12-24T21:52:08.909Z",
+    "url": "http://127.0.0.1:4762/index.html",
+    "document": "http://127.0.0.1:4762/index.html",
+    "graphics": 5,
+    "children": 4,
+    "text": 157
+  },
+  "folio-2019": {
+    "at": "2026-12-24T21:52:10.487Z",
+    "url": "http://127.0.0.1:4763/src/index.html",
+    "document": "http://127.0.0.1:4763/src/index.html",
+    "graphics": 1,
+    "children": 5,
+    "text": 0
+  },
+  "LineTextHoverAnimations": {
+    "at": "2026-12-24T21:52:10.488Z",
+    "url": "http://127.0.0.1:4764/index.html",
+    "document": "http://127.0.0.1:4764/index.html",
+    "graphics": 0,
+    "children": 4,
+    "text": 654
+  },
+  "Scroll3DGrid": {
+    "at": "2026-12-24T21:52:11.220Z",
+    "url": "http://127.0.0.1:4765/index.html",
+    "document": "http://127.0.0.1:4765/index.html",
+    "graphics": 0,
+    "children": 6,
+    "text": 460
+  },
+  "ScrollAnimationsGrid": {
+    "at": "2026-12-24T21:52:11.233Z",
+    "url": "http://127.0.0.1:4766/index.html",
+    "document": "http://127.0.0.1:4766/index.html",
+    "graphics": 0,
+    "children": 5,
+    "text": 373
+  },
+  "ScrollBasedLayoutAnimations": {
+    "at": "2026-12-24T21:52:11.952Z",
+    "url": "http://127.0.0.1:4767/index.html",
+    "document": "http://127.0.0.1:4767/index.html",
+    "graphics": 0,
+    "children": 6,
+    "text": 4964
+  },
+  "SlideshowAnimations": {
+    "at": "2026-12-24T21:52:11.966Z",
+    "url": "http://127.0.0.1:4768/index.html",
+    "document": "http://127.0.0.1:4768/index.html",
+    "graphics": 0,
+    "children": 4,
+    "text": 287
+  },
+  "codrops-sketches": {
+    "at": "2026-12-24T21:52:12.704Z",
+    "url": "http://127.0.0.1:4769/001-repetition-hover-effect-round/index.html",
+    "document": "http://127.0.0.1:4769/001-repetition-hover-effect-round/index.html",
+    "graphics": 0,
+    "children": 3,
+    "text": 57
+  },
+  "aniso": {
+    "at": "2026-12-24T21:52:12.720Z",
+    "url": "http://127.0.0.1:4770/preview.html",
+    "document": "http://127.0.0.1:4770/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "hamo": {
+    "at": "2026-12-24T21:52:13.433Z",
+    "url": "http://127.0.0.1:4771/preview.html",
+    "document": "http://127.0.0.1:4771/preview.html",
+    "graphics": 0,
+    "children": 1,
+    "text": 1244
+  },
+  "satus": {
+    "at": "2026-12-24T21:52:13.462Z",
+    "url": "http://127.0.0.1:4772/preview.html",
+    "document": "http://127.0.0.1:4772/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "WebGL-Scroll-Sync": {
+    "at": "2026-12-24T21:52:14.193Z",
+    "url": "http://127.0.0.1:4774/src/index.html",
+    "document": "http://127.0.0.1:4774/src/index.html",
+    "graphics": 1,
+    "children": 6,
+    "text": 494
+  },
+  "spargo": {
+    "at": "2026-12-24T21:52:14.169Z",
+    "url": "http://127.0.0.1:4773/preview.html",
+    "document": "http://127.0.0.1:4773/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "drei": {
+    "at": "2026-12-24T21:52:15.019Z",
+    "url": "http://127.0.0.1:4775/preview.html",
+    "document": "http://127.0.0.1:4775/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "react-three-fiber": {
+    "at": "2026-12-24T21:52:15.019Z",
+    "url": "http://127.0.0.1:4776/preview.html",
+    "document": "http://127.0.0.1:4776/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "uikit": {
+    "at": "2026-12-24T21:54:15.056Z",
+    "url": "http://127.0.0.1:4777/examples/card/index.html",
+    "document": "http://127.0.0.1:4777/examples/card/index.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "popmotion": {
+    "at": "2026-12-24T21:52:15.759Z",
+    "url": "http://127.0.0.1:4778/preview.html",
+    "document": "http://127.0.0.1:4778/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "KineticTypePageTransition": {
+    "at": "2026-12-24T21:52:16.492Z",
+    "url": "http://127.0.0.1:4779/dist/index.html",
+    "document": "http://127.0.0.1:4779/dist/index.html",
+    "graphics": 5,
+    "children": 2,
+    "text": 2417
+  },
+  "auto-animate": {
+    "at": "2026-12-24T21:52:16.509Z",
+    "url": "http://127.0.0.1:4780/docs/src/examples/disable/disable.html",
+    "document": "http://127.0.0.1:4780/docs/src/examples/disable/disable.html",
+    "graphics": 0,
+    "children": 3,
+    "text": 36
+  },
+  "anime": {
+    "at": "2026-12-24T21:52:17.256Z",
+    "url": "http://127.0.0.1:4781/examples/additive-creature/index.html",
+    "document": "http://127.0.0.1:4781/examples/additive-creature/index.html",
+    "graphics": 0,
+    "children": 2,
+    "text": 0
+  },
+  "mojs": {
+    "at": "2026-12-24T21:52:17.259Z",
+    "url": "http://127.0.0.1:4782/preview.html",
+    "document": "http://127.0.0.1:4782/preview.html",
+    "graphics": 24,
+    "children": 4,
+    "text": 0
+  },
+  "motion": {
+    "at": "2026-12-24T21:52:18.011Z",
+    "url": "http://127.0.0.1:4783/preview.html",
+    "document": "http://127.0.0.1:4783/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "react-spring": {
+    "at": "2026-12-24T21:52:18.012Z",
+    "url": "http://127.0.0.1:4784/preview.html",
+    "document": "http://127.0.0.1:4784/preview.html",
+    "graphics": 0,
+    "children": 2,
+    "text": 0
+  },
+  "svelte": {
+    "at": "2026-12-24T21:52:18.742Z",
+    "url": "http://127.0.0.1:4785/svelte/",
+    "document": "http://127.0.0.1:4785/svelte/",
+    "graphics": 0,
+    "children": 1,
+    "text": 64
+  },
+  "theatre": {
+    "at": "2026-12-24T21:52:18.746Z",
+    "url": "http://127.0.0.1:4786/preview.html",
+    "document": "http://127.0.0.1:4786/preview.html",
+    "graphics": 0,
+    "children": 2,
+    "text": 0
+  },
+  "transition.css": {
+    "at": "2026-12-24T21:52:19.494Z",
+    "url": "http://127.0.0.1:4787/preview.html",
+    "document": "http://127.0.0.1:4787/preview.html",
+    "graphics": 0,
+    "children": 2,
+    "text": 16
+  },
+  "barba": {
+    "at": "2026-12-24T21:52:19.496Z",
+    "url": "http://127.0.0.1:4788/packages/core/__web__/index.html",
+    "document": "http://127.0.0.1:4788/packages/core/__web__/index.html",
+    "graphics": 0,
+    "children": 3,
+    "text": 152
+  },
+  "view-transitions-demos": {
+    "at": "2026-12-24T21:52:20.234Z",
+    "url": "http://127.0.0.1:4790/src/cards/spa/index.html",
+    "document": "http://127.0.0.1:4790/src/cards/spa/index.html",
+    "graphics": 0,
+    "children": 4,
+    "text": 31
+  },
+  "sda-utilities": {
+    "at": "2026-12-24T21:52:20.227Z",
+    "url": "http://127.0.0.1:4789/demo/track-progress.html",
+    "document": "http://127.0.0.1:4789/demo/track-progress.html",
+    "graphics": 0,
+    "children": 3,
+    "text": 35
+  },
+  "taxi": {
+    "at": "2026-12-24T21:52:20.970Z",
+    "url": "http://127.0.0.1:4792/preview.html",
+    "document": "http://127.0.0.1:4792/preview.html",
+    "graphics": 0,
+    "children": 2,
+    "text": 6
+  },
+  "astro-shop-view-transitions": {
+    "at": "2026-12-24T21:52:20.970Z",
+    "url": "https://astro-shop-ten.vercel.app",
+    "document": "https://astro-shop-ten.vercel.app/",
+    "graphics": 4,
+    "children": 1,
+    "text": 585
+  },
+  "lenis": {
+    "at": "2026-12-24T21:52:21.713Z",
+    "url": "http://127.0.0.1:4793/playground/core/static.html",
+    "document": "http://127.0.0.1:4793/playground/core/static.html",
+    "graphics": 0,
+    "children": 0,
+    "text": 232
+  },
+  "tempus": {
+    "at": "2026-12-24T21:52:21.714Z",
+    "url": "http://127.0.0.1:4794/preview.html",
+    "document": "http://127.0.0.1:4794/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "scroll-timeline": {
+    "at": "2026-12-24T21:52:22.471Z",
+    "url": "http://127.0.0.1:4795/demo/parallax/index.html",
+    "document": "http://127.0.0.1:4795/demo/parallax/index.html",
+    "graphics": 0,
+    "children": 4,
+    "text": 3281
+  },
+  "locomotive-scroll": {
+    "at": "2026-12-24T21:52:22.473Z",
+    "url": "http://127.0.0.1:4796/preview.html",
+    "document": "http://127.0.0.1:4796/preview.html",
+    "graphics": 0,
+    "children": 2,
+    "text": 41
+  },
+  "Babylon.js": {
+    "at": "2026-12-24T21:52:23.339Z",
+    "url": "http://127.0.0.1:4798/preview.html",
+    "document": "http://127.0.0.1:4798/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "swup": {
+    "at": "2026-12-24T21:52:23.337Z",
+    "url": "http://127.0.0.1:4797/preview.html",
+    "document": "http://127.0.0.1:4797/preview.html",
+    "graphics": 0,
+    "children": 2,
+    "text": 6
+  },
+  "threejs-conference": {
+    "at": "2026-12-24T21:52:24.177Z",
+    "url": "http://127.0.0.1:4800/index.html",
+    "document": "http://127.0.0.1:4800/index.html",
+    "graphics": 10,
+    "children": 12,
+    "text": 22
+  },
+  "threejs-nanites": {
+    "at": "2026-12-24T21:52:24.144Z",
+    "url": "http://127.0.0.1:4799/index.html",
+    "document": "http://127.0.0.1:4799/index.html",
+    "graphics": 4,
+    "children": 8,
+    "text": 1547
+  },
+  "room": {
+    "at": "2026-12-24T21:52:25.122Z",
+    "url": "https://flo-bit.dev/room",
+    "document": "https://flo-bit.dev/room/",
+    "graphics": 6,
+    "children": 1,
+    "text": 5
+  },
+  "twgl.js": {
+    "at": "2026-12-24T21:52:26.154Z",
+    "url": "http://127.0.0.1:4802/examples/twgl-cube.html",
+    "document": "http://127.0.0.1:4802/examples/twgl-cube.html",
+    "graphics": 1,
+    "children": 5,
+    "text": 19
+  },
+  "curtainsjs": {
+    "at": "2026-12-24T21:52:26.816Z",
+    "url": "http://127.0.0.1:4803/examples/basic-plane/index.html",
+    "document": "http://127.0.0.1:4803/examples/basic-plane/index.html",
+    "graphics": 2,
+    "children": 7,
+    "text": 32
+  },
+  "three-stylized-water": {
+    "at": "2026-12-24T21:52:27.747Z",
+    "url": "http://127.0.0.1:4805/index.html",
+    "document": "http://127.0.0.1:4805/index.html",
+    "graphics": 1,
+    "children": 3,
+    "text": 253
+  },
+  "poseidon": {
+    "at": "2026-12-24T21:52:28.499Z",
+    "url": "http://127.0.0.1:4806/index.html",
+    "document": "http://127.0.0.1:4806/index.html",
+    "graphics": 1,
+    "children": 7,
+    "text": 576
+  },
+  "three.js": {
+    "at": "2026-12-24T21:52:27.319Z",
+    "url": "http://127.0.0.1:4804/examples/webgl_points_waves.html",
+    "document": "http://127.0.0.1:4804/examples/webgl_points_waves.html",
+    "graphics": 4,
+    "children": 6,
+    "text": 40
+  },
+  "engine": {
+    "at": "2026-12-24T21:52:29.358Z",
+    "url": "http://127.0.0.1:4807/preview.html",
+    "document": "http://127.0.0.1:4807/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "shader-park-core": {
+    "at": "2026-12-24T21:52:30.101Z",
+    "url": "http://127.0.0.1:4809/preview.html",
+    "document": "http://127.0.0.1:4809/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "regl": {
+    "at": "2026-12-24T21:52:30.006Z",
+    "url": "http://127.0.0.1:4808/preview.html",
+    "document": "http://127.0.0.1:4808/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "r3f-spline": {
+    "at": "2026-12-24T21:52:30.922Z",
+    "url": "http://127.0.0.1:4810/example/index.html",
+    "document": "http://127.0.0.1:4810/example/index.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "react-spline": {
+    "at": "2026-12-24T21:52:30.956Z",
+    "url": "http://127.0.0.1:4811/example/index.html",
+    "document": "http://127.0.0.1:4811/example/index.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 44
+  },
+  "threlte": {
+    "at": "2026-12-24T21:52:31.668Z",
+    "url": "http://127.0.0.1:4812/threlte/",
+    "document": "http://127.0.0.1:4812/threlte/",
+    "graphics": 1,
+    "children": 1,
+    "text": 0
+  },
+  "webgpu-samples": {
+    "at": "2026-12-24T21:52:31.801Z",
+    "url": "http://127.0.0.1:4813/sample/rotatingCube/index.html",
+    "document": "http://127.0.0.1:4813/sample/rotatingCube/index.html",
+    "graphics": 1,
+    "children": 1,
+    "text": 0
+  },
+  "THREE-CustomShaderMaterial": {
+    "at": "2026-12-24T21:52:32.440Z",
+    "url": "http://127.0.0.1:4814/preview.html",
+    "document": "http://127.0.0.1:4814/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "webgl-outlines": {
+    "at": "2026-12-24T21:52:33.178Z",
+    "url": "http://127.0.0.1:4816/threejs/index.html",
+    "document": "http://127.0.0.1:4816/threejs/index.html",
+    "graphics": 1,
+    "children": 3,
+    "text": 218
+  },
+  "WebGL-Fluid-Simulation": {
+    "at": "2026-12-24T21:52:33.913Z",
+    "url": "http://127.0.0.1:4817/index.html",
+    "document": "http://127.0.0.1:4817/index.html",
+    "graphics": 3,
+    "children": 4,
+    "text": 337
+  },
+  "orb": {
+    "at": "2026-12-24T21:52:32.569Z",
+    "url": "https://lersent001.github.io/orb/",
+    "document": "https://lersent001.github.io/orb/#effect=orb-glass-liquid&style=siri&glass=1&state=thinking&activation=0.22&transition=0.65&preview=orb&text=Thinking...&speed=0.82&idleSpeed=0.24599999999999997&radius=0.72&contourDeform=0&idleContourDeform=0&zoom=0.36&idleZoom=0.3384&warp=3.2&idleWarp=1.6640000000000001&ridgeAmt=0.5&idleRidgeAmt=0.24&sharp=2.2&idleSharp=1.9800000000000002&bandDensity=2&idleBandDensity=2&metalDepth=0.25&idleMetalDepth=0.25&metalRoughness=0.22&idleMetalRoughness=0.22&chromaticShift=0.42&idleChromaticShift=0.42&metalScale=0.77&metalStretch=0.23&idleMetalStretch=0.23&metalAngle=65&metalOffset=0&metalPhase=0&metalEvolution=1&idleMetalEvolution=1&particleDensity=0.72&ribbonCount=5&ribbonWidth=0.42&idleRibbonWidth=0.42&ribbonTwist=1.25&idleRibbonTwist=1.25&ribbonFold=0.55&idleRibbonFold=0.55&ribbonBreath=0.3&idleRibbonBreath=0.3&particleSize=1.2&particleBloom=0.7&shade=0.12&idleShade=0.12&exposure=2&idleExposure=1.36&sheen=0.28&gloss=0.24&glassOpacity=0.44&shellMidAlpha=0.18&shellEdgeAlpha=0.18&edgeSoftness=0.005&edgeGlow=0&idleEdgeGlow=0&colorA=%23FFD86B&idleColorA=%23B5A674&colorB=%2382F4FF&idleColorB=%235E8794&colorC=%23FF7BD5&idleColorC=%239A648A&colorD=%238E6CFF&idleColorD=%23635B8A&highlightColor=%23FFFFFF&idleHighlightColor=%23B6C4D2&shellInner=%23FFFFFF&shellMid=%239BF4FF&shellEdge=%23C5A9FF&sheenColor=%23EAF4FF&specColor=%23DCEAFF&canvasColor=%23030409&glowColor=%23956CFF&idleGlowColor=%236C688F",
+    "graphics": 23,
+    "children": 1,
+    "text": 759
+  },
+  "webgl-noise": {
+    "at": "2026-12-24T21:52:35.884Z",
+    "url": "http://127.0.0.1:4819/preview.html",
+    "document": "http://127.0.0.1:4819/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "FluidSimulation": {
+    "at": "2026-12-24T21:52:34.645Z",
+    "url": "http://127.0.0.1:4818/dist/index.html",
+    "document": "http://127.0.0.1:4818/dist/index.html",
+    "graphics": 2,
+    "children": 8,
+    "text": 1
+  },
+  "three-gpu-pathtracer": {
+    "at": "2026-12-24T21:52:36.655Z",
+    "url": "http://127.0.0.1:4820/example/basic.html",
+    "document": "http://127.0.0.1:4820/example/basic.html",
+    "graphics": 1,
+    "children": 4,
+    "text": 94
+  },
+  "three-mesh-bvh": {
+    "at": "2026-12-24T21:52:36.989Z",
+    "url": "http://127.0.0.1:4821/example/raycast.html",
+    "document": "http://127.0.0.1:4821/example/raycast.html",
+    "graphics": 4,
+    "children": 4,
+    "text": 194
+  },
+  "gl-react": {
+    "at": "2026-12-24T21:52:37.467Z",
+    "url": "http://127.0.0.1:4822/preview.html",
+    "document": "http://127.0.0.1:4822/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "shaders": {
+    "at": "2026-12-24T21:52:37.965Z",
+    "url": "http://127.0.0.1:4823/preview.html",
+    "document": "http://127.0.0.1:4823/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "glslEditor": {
+    "at": "2026-12-24T21:52:45.066Z",
+    "url": "http://127.0.0.1:4825/index.html",
+    "document": "http://127.0.0.1:4825/index.html",
+    "graphics": 1,
+    "children": 6,
+    "text": 492
+  },
+  "lamina": {
+    "at": "2026-12-24T21:52:47.193Z",
+    "url": "http://127.0.0.1:4826/examples/complex-materials/index.html",
+    "document": "http://127.0.0.1:4826/examples/complex-materials/index.html",
+    "graphics": 2,
+    "children": 2,
+    "text": 28
+  },
+  "math": {
+    "at": "2026-12-24T21:52:49.023Z",
+    "url": "http://127.0.0.1:4827/examples/example-easing.html",
+    "document": "http://127.0.0.1:4827/examples/example-easing.html",
+    "graphics": 1,
+    "children": 1,
+    "text": 0
+  },
+  "three-stdlib": {
+    "at": "2026-12-24T21:52:49.753Z",
+    "url": "http://127.0.0.1:4828/preview.html",
+    "document": "http://127.0.0.1:4828/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "glslCanvas": {
+    "at": "2026-12-24T21:52:39.469Z",
+    "url": "http://127.0.0.1:4824/index.html",
+    "document": "http://127.0.0.1:4824/index.html",
+    "graphics": 1,
+    "children": 4,
+    "text": 0
+  },
+  "troika": {
+    "at": "2026-12-24T21:52:51.976Z",
+    "url": "http://127.0.0.1:4829/preview.html",
+    "document": "http://127.0.0.1:4829/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "camera-controls": {
+    "at": "2026-12-24T21:52:52.964Z",
+    "url": "http://127.0.0.1:4831/examples/basic.html",
+    "document": "http://127.0.0.1:4831/examples/basic.html",
+    "graphics": 1,
+    "children": 5,
+    "text": 702
+  },
+  "three-geospatial": {
+    "at": "2026-12-24T21:52:52.544Z",
+    "url": "http://127.0.0.1:4830/examples/importmap.html",
+    "document": "http://127.0.0.1:4830/examples/importmap.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "echarts": {
+    "at": "2026-12-24T21:52:54.239Z",
+    "url": "http://127.0.0.1:4832/test/bar.html",
+    "document": "http://127.0.0.1:4832/test/bar.html",
+    "graphics": 1,
+    "children": 3,
+    "text": 0
+  },
+  "Chart.js": {
+    "at": "2026-12-24T21:52:54.955Z",
+    "url": "http://127.0.0.1:4833/preview.html",
+    "document": "http://127.0.0.1:4833/preview.html",
+    "graphics": 1,
+    "children": 4,
+    "text": 9
+  },
+  "cytoscape.js": {
+    "at": "2026-12-24T21:52:54.969Z",
+    "url": "http://127.0.0.1:4834/documentation/demos/6000-elements/index.html",
+    "document": "http://127.0.0.1:4834/documentation/demos/6000-elements/index.html",
+    "graphics": 3,
+    "children": 3,
+    "text": 29
+  },
+  "d3": {
+    "at": "2026-12-24T21:52:55.701Z",
+    "url": "http://127.0.0.1:4835/preview.html",
+    "document": "http://127.0.0.1:4835/preview.html",
+    "graphics": 1,
+    "children": 3,
+    "text": 0
+  },
+  "d3-force": {
+    "at": "2026-12-24T21:52:55.716Z",
+    "url": "http://127.0.0.1:4836/preview.html",
+    "document": "http://127.0.0.1:4836/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "d3-geo": {
+    "at": "2026-12-24T21:52:56.438Z",
+    "url": "http://127.0.0.1:4837/preview.html",
+    "document": "http://127.0.0.1:4837/preview.html",
+    "graphics": 1,
+    "children": 3,
+    "text": 0
+  },
+  "d3-transition": {
+    "at": "2026-12-24T21:52:56.977Z",
+    "url": "http://127.0.0.1:4838/preview.html",
+    "document": "http://127.0.0.1:4838/preview.html",
+    "graphics": 1,
+    "children": 3,
+    "text": 0
+  },
+  "echarts-gl": {
+    "at": "2026-12-24T21:52:57.171Z",
+    "url": "http://127.0.0.1:4839/test/surface.html",
+    "document": "http://127.0.0.1:4839/test/surface.html",
+    "graphics": 1,
+    "children": 7,
+    "text": 7
+  },
+  "sigma.js": {
+    "at": "2026-12-24T21:52:57.716Z",
+    "url": "http://127.0.0.1:4840/preview.html",
+    "document": "http://127.0.0.1:4840/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "uPlot": {
+    "at": "2026-12-24T21:52:57.918Z",
+    "url": "http://127.0.0.1:4841/demos/sine-stream.html",
+    "document": "http://127.0.0.1:4841/demos/sine-stream.html",
+    "graphics": 1,
+    "children": 3,
+    "text": 77
+  },
+  "maplibre-gl-js": {
+    "at": "2026-12-24T21:52:58.455Z",
+    "url": "http://127.0.0.1:4842/test/examples/add-a-geojson-line.html",
+    "document": "http://127.0.0.1:4842/test/examples/add-a-geojson-line.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 61
+  },
+  "layercake": {
+    "at": "2026-12-24T21:52:58.653Z",
+    "url": "http://127.0.0.1:4843/layercake/",
+    "document": "http://127.0.0.1:4843/layercake/",
+    "graphics": 1,
+    "children": 1,
+    "text": 0
+  },
+  "plot": {
+    "at": "2026-12-24T21:52:59.203Z",
+    "url": "http://127.0.0.1:4844/preview.html",
+    "document": "http://127.0.0.1:4844/preview.html",
+    "graphics": 3,
+    "children": 4,
+    "text": 155
+  },
+  "GeoLibre": {
+    "at": "2026-12-24T21:52:59.388Z",
+    "url": "https://web.geolibre.app",
+    "document": "https://web.geolibre.app/",
+    "graphics": 53,
+    "children": 2,
+    "text": 676
+  },
+  "wind-layer": {
+    "at": "2026-12-24T21:52:59.947Z",
+    "url": "http://127.0.0.1:4846/examples/leaflet.html",
+    "document": "http://127.0.0.1:4846/examples/leaflet.html",
+    "graphics": 14,
+    "children": 5,
+    "text": 18
+  },
+  "3d-force-graph": {
+    "at": "2026-12-24T21:53:00.191Z",
+    "url": "http://127.0.0.1:4847/example/basic/index.html",
+    "document": "http://127.0.0.1:4847/example/basic/index.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 68
+  },
+  "force-graph": {
+    "at": "2026-12-24T21:53:00.703Z",
+    "url": "http://127.0.0.1:4848/example/basic/index.html",
+    "document": "http://127.0.0.1:4848/example/basic/index.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "globe.gl": {
+    "at": "2026-12-24T21:53:00.945Z",
+    "url": "http://127.0.0.1:4849/example/basic/index.html",
+    "document": "http://127.0.0.1:4849/example/basic/index.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "vega": {
+    "at": "2026-12-24T21:53:01.457Z",
+    "url": "http://127.0.0.1:4850/preview.html",
+    "document": "http://127.0.0.1:4850/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 26
+  },
+  "deck.gl": {
+    "at": "2026-12-24T21:53:01.705Z",
+    "url": "http://127.0.0.1:4851/preview.html",
+    "document": "http://127.0.0.1:4851/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "pintr": {
+    "at": "2026-12-24T21:53:02.202Z",
+    "url": "https://javier.xyz/pintr/",
+    "document": "https://javier.xyz/pintr",
+    "graphics": 2,
+    "children": 10,
+    "text": 556
+  },
+  "two.js": {
+    "at": "2026-12-24T21:53:02.462Z",
+    "url": "http://127.0.0.1:4853/preview.html",
+    "document": "http://127.0.0.1:4853/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "konva": {
+    "at": "2026-12-24T21:53:02.942Z",
+    "url": "http://127.0.0.1:4854/test/bunnies.html",
+    "document": "http://127.0.0.1:4854/test/bunnies.html",
+    "graphics": 4,
+    "children": 5,
+    "text": 12
+  },
+  "canvas-sketch": {
+    "at": "2026-12-24T21:53:03.278Z",
+    "url": "http://127.0.0.1:4855/preview.html",
+    "document": "http://127.0.0.1:4855/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "canvas-sketch-util": {
+    "at": "2026-12-24T21:53:03.756Z",
+    "url": "http://127.0.0.1:4856/preview.html",
+    "document": "http://127.0.0.1:4856/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "paper.js": {
+    "at": "2026-12-24T21:53:04.144Z",
+    "url": "http://127.0.0.1:4857/examples/Animated/AnimatedStar.html",
+    "document": "http://127.0.0.1:4857/examples/Animated/AnimatedStar.html",
+    "graphics": 1,
+    "children": 1,
+    "text": 0
+  },
+  "filters": {
+    "at": "2026-12-24T21:53:04.557Z",
+    "url": "http://127.0.0.1:4858/preview.html",
+    "document": "http://127.0.0.1:4858/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "pixijs": {
+    "at": "2026-12-24T21:53:04.941Z",
+    "url": "http://127.0.0.1:4859/preview.html",
+    "document": "http://127.0.0.1:4859/preview.html",
+    "graphics": 1,
+    "children": 3,
+    "text": 0
+  },
+  "rough": {
+    "at": "2026-12-24T21:53:05.376Z",
+    "url": "http://127.0.0.1:4860/visual-tests/canvas/arc.html",
+    "document": "http://127.0.0.1:4860/visual-tests/canvas/arc.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "tsparticles": {
+    "at": "2026-12-24T21:53:05.726Z",
+    "url": "http://127.0.0.1:4861/preview.html",
+    "document": "http://127.0.0.1:4861/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "pts": {
+    "at": "2026-12-24T21:53:06.156Z",
+    "url": "http://127.0.0.1:4862/demo/index.html",
+    "document": "http://127.0.0.1:4862/demo/index.html",
+    "graphics": 1,
+    "children": 5,
+    "text": 822
+  },
+  "d3-ease": {
+    "at": "2026-12-24T21:53:06.487Z",
+    "url": "http://127.0.0.1:4863/preview.html",
+    "document": "http://127.0.0.1:4863/preview.html",
+    "graphics": 1,
+    "children": 3,
+    "text": 69
+  },
+  "elastica": {
+    "at": "2026-12-24T21:53:06.897Z",
+    "url": "http://127.0.0.1:4864/preview.html",
+    "document": "http://127.0.0.1:4864/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "rapier.js": {
+    "at": "2026-12-24T21:53:07.282Z",
+    "url": "http://127.0.0.1:4865/preview.html",
+    "document": "http://127.0.0.1:4865/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "crashcat": {
+    "at": "2026-12-24T21:53:07.635Z",
+    "url": "http://127.0.0.1:4866/examples/example-shapes.html",
+    "document": "http://127.0.0.1:4866/examples/example-shapes.html",
+    "graphics": 4,
+    "children": 3,
+    "text": 652
+  },
+  "simplex-noise.js": {
+    "at": "2026-12-24T21:53:08.027Z",
+    "url": "http://127.0.0.1:4867/test/visual.html",
+    "document": "http://127.0.0.1:4867/test/visual.html",
+    "graphics": 11,
+    "children": 24,
+    "text": 201
+  },
+  "matter-js": {
+    "at": "2026-12-24T21:53:08.386Z",
+    "url": "http://127.0.0.1:4868/demo/index.html",
+    "document": "http://127.0.0.1:4868/demo/index.html#mixed",
+    "graphics": 8,
+    "children": 4,
+    "text": 1990
+  },
+  "myphysicslab": {
+    "at": "2026-12-24T21:53:08.774Z",
+    "url": "http://127.0.0.1:4869/src/sims/pendulum/DoublePendulumApp.html",
+    "document": "http://127.0.0.1:4869/src/sims/pendulum/DoublePendulumApp.html",
+    "graphics": 30,
+    "children": 17,
+    "text": 3418
+  },
+  "planck.js": {
+    "at": "2026-12-24T21:53:09.135Z",
+    "url": "http://127.0.0.1:4870/preview.html",
+    "document": "http://127.0.0.1:4870/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "cannon-es": {
+    "at": "2026-12-24T21:53:09.525Z",
+    "url": "http://127.0.0.1:4871/examples/bounce.html",
+    "document": "http://127.0.0.1:4871/examples/bounce.html",
+    "graphics": 6,
+    "children": 7,
+    "text": 274
+  },
+  "react-three-rapier": {
+    "at": "2026-12-24T21:53:09.887Z",
+    "url": "http://127.0.0.1:4872/preview.html",
+    "document": "http://127.0.0.1:4872/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "verlet-js": {
+    "at": "2026-12-24T21:53:10.278Z",
+    "url": "http://127.0.0.1:4873/examples/cloth.html",
+    "document": "http://127.0.0.1:4873/examples/cloth.html",
+    "graphics": 1,
+    "children": 5,
+    "text": 259
+  },
+  "dotlottie-web": {
+    "at": "2026-12-24T21:53:10.640Z",
+    "url": "http://127.0.0.1:4874/preview.html",
+    "document": "http://127.0.0.1:4874/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "lottie-web": {
+    "at": "2026-12-24T21:53:11.044Z",
+    "url": "http://127.0.0.1:4875/demo/adrock/index.html",
+    "document": "http://127.0.0.1:4875/demo/adrock/index.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "Blotter": {
+    "at": "2026-12-24T21:53:11.423Z",
+    "url": "http://127.0.0.1:4876/preview.html",
+    "document": "http://127.0.0.1:4876/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "CircularTextEffect": {
+    "at": "2026-12-24T21:53:11.843Z",
+    "url": "http://127.0.0.1:4877/dist/index.html",
+    "document": "http://127.0.0.1:4877/dist/index.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 301
+  },
+  "DistortedLinkEffects": {
+    "at": "2026-12-24T21:53:12.208Z",
+    "url": "http://127.0.0.1:4878/src/index.html",
+    "document": "http://127.0.0.1:4878/src/index.html",
+    "graphics": 1,
+    "children": 3,
+    "text": 619
+  },
+  "DistortedMenuLinkEffects": {
+    "at": "2026-12-24T21:53:12.642Z",
+    "url": "http://127.0.0.1:4879/src/index.html",
+    "document": "http://127.0.0.1:4879/src/index.html",
+    "graphics": 1,
+    "children": 3,
+    "text": 160
+  },
+  "GooeyTextHoverEffect": {
+    "at": "2026-12-24T21:53:12.970Z",
+    "url": "http://127.0.0.1:4880/dist/index.html",
+    "document": "http://127.0.0.1:4880/dist/index.html",
+    "graphics": 4,
+    "children": 2,
+    "text": 166
+  },
+  "OnScrollTypographyAnimations": {
+    "at": "2026-12-24T21:53:13.409Z",
+    "url": "http://127.0.0.1:4881/dist/index.html",
+    "document": "http://127.0.0.1:4881/dist/index.html",
+    "graphics": 1,
+    "children": 3,
+    "text": 6810
+  },
+  "ScrollBlurTypography": {
+    "at": "2026-12-24T21:53:13.726Z",
+    "url": "http://127.0.0.1:4882/index.html",
+    "document": "http://127.0.0.1:4882/index.html",
+    "graphics": 0,
+    "children": 7,
+    "text": 1395
+  },
+  "vivus": {
+    "at": "2026-12-24T21:53:14.171Z",
+    "url": "http://127.0.0.1:4883/index.html",
+    "document": "http://127.0.0.1:4883/index.html",
+    "graphics": 6,
+    "children": 9,
+    "text": 1752
+  },
+  "rive-by-example": {
+    "at": "2026-12-24T21:53:14.492Z",
+    "url": "http://127.0.0.1:4884/web/00_quick_start/index.html",
+    "document": "http://127.0.0.1:4884/web/00_quick_start/index.html",
+    "graphics": 1,
+    "children": 3,
+    "text": 0
+  },
+  "opentype.js": {
+    "at": "2026-12-24T21:53:14.909Z",
+    "url": "http://127.0.0.1:4885/docs/examples/creating-fonts.html",
+    "document": "http://127.0.0.1:4885/docs/examples/creating-fonts.html",
+    "graphics": 3,
+    "children": 1,
+    "text": 85
+  },
+  "rive-react": {
+    "at": "2026-12-24T21:53:15.236Z",
+    "url": "http://127.0.0.1:4886/preview.html",
+    "document": "http://127.0.0.1:4886/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "rive-wasm": {
+    "at": "2026-12-24T21:53:15.651Z",
+    "url": "http://127.0.0.1:4887/preview.html",
+    "document": "http://127.0.0.1:4887/preview.html",
+    "graphics": 1,
+    "children": 2,
+    "text": 0
+  },
+  "flubber": {
+    "at": "2026-12-24T21:53:15.973Z",
+    "url": "http://127.0.0.1:4888/demos/basic-svg.html",
+    "document": "http://127.0.0.1:4888/demos/basic-svg.html",
+    "graphics": 1,
+    "children": 4,
+    "text": 0
+  },
+  "Tone.js": {
+    "at": "2026-12-24T21:53:16.432Z",
+    "url": "http://127.0.0.1:4889/preview.html",
+    "document": "http://127.0.0.1:4889/preview.html",
+    "graphics": 0,
+    "children": 2,
+    "text": 23
+  },
+  "howler.js": {
+    "at": "2026-12-24T21:53:16.802Z",
+    "url": "http://127.0.0.1:4890/preview.html",
+    "document": "http://127.0.0.1:4890/preview.html",
+    "graphics": 0,
+    "children": 2,
+    "text": 76
+  },
+  "butterchurn": {
+    "at": "2026-12-24T21:53:17.168Z",
+    "url": "http://127.0.0.1:4891/examples/demo.html",
+    "document": "http://127.0.0.1:4891/examples/demo.html",
+    "graphics": 1,
+    "children": 1,
+    "text": 11369
+  },
+  "voice-change-o-matic": {
+    "at": "2026-12-24T21:53:17.551Z",
+    "url": "http://127.0.0.1:4892/index.html",
+    "document": "http://127.0.0.1:4892/index.html",
+    "graphics": 1,
+    "children": 6,
+    "text": 535
+  },
+  "soundcloud-visualizer": {
+    "at": "2026-12-24T21:53:17.909Z",
+    "url": "http://127.0.0.1:4893/preview.html",
+    "document": "http://127.0.0.1:4893/preview.html",
+    "graphics": 3,
+    "children": 2,
+    "text": 0
+  },
+  "audio-visualizer-wallpaper": {
+    "at": "2026-12-24T21:53:18.286Z",
+    "url": "http://127.0.0.1:4894/src/Music%20TV/index.html",
+    "document": "http://127.0.0.1:4894/src/Music%20TV/index.html",
+    "graphics": 1,
+    "children": 7,
+    "text": 0
+  },
+  "reactronica": {
+    "at": "2026-12-24T21:53:18.650Z",
+    "url": "http://127.0.0.1:4895/preview.html",
+    "document": "http://127.0.0.1:4895/preview.html",
+    "graphics": 0,
+    "children": 2,
+    "text": 539
+  },
+  "HTML5_Audio_Visualizer": {
+    "at": "2026-12-24T21:53:19.020Z",
+    "url": "http://127.0.0.1:4896/index.html",
+    "document": "http://127.0.0.1:4896/index.html",
+    "graphics": 1,
+    "children": 3,
+    "text": 101
+  }
+}

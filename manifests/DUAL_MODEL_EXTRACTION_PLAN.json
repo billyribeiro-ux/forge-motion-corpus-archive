@@ -1,0 +1,1434 @@
+{
+  "baseline_anchor": "2026-11-29",
+  "forge_27b_v1_1_authoring_bank": {
+    "zero_contamination_rule": "Zero React JSX/hooks, zero Tailwind utility classes, zero Svelte 4 legacy syntax (export let / $: / createEventDispatcher). All TRANSLATE_ONLY_REACT_OR_VUE repos are strictly shader/math/timing extraction sources.",
+    "total_source_repos": 102,
+    "lanes": [
+      {
+        "lane_id": "LANE_1_SVELTE5_THRELTE_NATIVE",
+        "target_stack": "Svelte 5 Runes ($state/$derived/$effect) + Threlte 8 + LayerCake + Native Modern CSS",
+        "extraction_rule": "Direct native reference. Strip any Tailwind classes in docs/examples to native CSS custom properties & @layer.",
+        "repo_count": 4,
+        "gold_count": 3,
+        "extract_only_count": 1,
+        "repos": [
+          {
+            "repo": "03_3d_webgl_webgpu/threlte__threlte",
+            "tier": "KEEP_GOLD",
+            "score": 96,
+            "framework_tag": "NATIVE_SVELTE5",
+            "framework_directive": "NATIVE_SVELTE5_STRIP_TAILWIND_TO_NATIVE_CSS",
+            "key_files": [
+              "apps/docs/src/examples/shaders/useFboScope/world/Island.svelte",
+              "packages/rapier/src/lib/lib/createPhysicsTasks.ts",
+              "apps/docs/src/examples/extras/use-gamepad/Scene.svelte",
+              "apps/docs/src/examples/extras/use-follow/Scene.svelte"
+            ]
+          },
+          {
+            "repo": "05_dataviz_maps/mhkeller__layercake",
+            "tier": "KEEP_GOLD",
+            "score": 88,
+            "framework_tag": "NATIVE_SVELTE5",
+            "framework_directive": "DIRECT_SVELTE5_REFERENCE",
+            "key_files": [
+              "src/_components/Scatter.webgl.svelte",
+              "src/lib/layouts/Webgl.svelte",
+              "src/routes/_examples_ssr/ScatterWebgl.svelte",
+              "src/routes/_examples/ScatterWebgl.svelte"
+            ]
+          },
+          {
+            "repo": "03_3d_webgl_webgpu/flo-bit__room",
+            "tier": "KEEP_GOLD",
+            "score": 79,
+            "framework_tag": "NATIVE_SVELTE5",
+            "framework_directive": "NATIVE_SVELTE5_STRIP_TAILWIND_TO_NATIVE_CSS",
+            "key_files": [
+              "src/lib/components/audio/audio-visualizations/analysis/audio_analysis.js",
+              "src/lib/components/extra/color-picker/shaders/library.glsl",
+              "src/lib/components/audio/waveform-audio-player/WaveformAudioPlayer.svelte",
+              "src/lib/components/3d/depth3d/Scene.svelte"
+            ]
+          },
+          {
+            "repo": "01_motion_engines/sveltejs__svelte",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 69,
+            "framework_tag": "NATIVE_SVELTE5",
+            "framework_directive": "DIRECT_SVELTE5_REFERENCE",
+            "key_files": [
+              "packages/svelte/src/transition/index.js",
+              "packages/svelte/src/transition/public.d.ts"
+            ]
+          }
+        ]
+      },
+      {
+        "lane_id": "LANE_2_DOM_TO_WEBGL_SYNC_SCROLL",
+        "target_stack": "Svelte 5 Runes + Three.js/Curtains/Raw WebGL + Cached ResizeObserver Plane Sync + Lenis",
+        "extraction_rule": "Extract plane-tracking math, scroll velocity shader uniforms, and FBO transitions; re-author React/R3F wrappers strictly in Svelte 5 runes.",
+        "repo_count": 7,
+        "gold_count": 1,
+        "extract_only_count": 6,
+        "repos": [
+          {
+            "repo": "00_studio_showcases/pmndrs__drei",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 94,
+            "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+            "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+            "key_files": [
+              "src/web/ScrollControls.tsx",
+              "src/core/CameraControls.tsx",
+              ".storybook/stories/CameraControls.stories.tsx",
+              ".storybook/stories/ScrollControls.stories.tsx"
+            ]
+          },
+          {
+            "repo": "03_3d_webgl_webgpu/martinlaxenaire__curtainsjs",
+            "tier": "KEEP_GOLD",
+            "score": 88,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "documentation/shader-pass-class.html",
+              "src/core/Scene.js",
+              "src/camera/Camera.js",
+              "examples/post-processing-scroll-effect/js/post.processing.parallax.setup.js"
+            ]
+          },
+          {
+            "repo": "00_studio_showcases/pmndrs__uikit",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 81,
+            "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+            "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+            "key_files": [
+              "packages/uikit/src/scroll.ts",
+              "packages/uikit/src/panel/material/shader.ts"
+            ]
+          },
+          {
+            "repo": "00_studio_showcases/pmndrs__react-three-fiber",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 71,
+            "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+            "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+            "key_files": [
+              "packages/test-renderer/src/WebGL2RenderingContext.ts",
+              "example/src/demos/ShaderMaterial.tsx"
+            ]
+          },
+          {
+            "repo": "00_studio_showcases/brunosimon__folio-2019",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 69,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/javascript/World/Physics.js",
+              "src/javascript/Camera.js",
+              "src/shaders/matcap/fragment.glsl",
+              "src/shaders/matcap/vertex.glsl"
+            ]
+          },
+          {
+            "repo": "00_studio_showcases/darkroomengineering__aniso",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 58,
+            "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+            "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+            "key_files": [
+              "components/ascii-effect/fragment.glsl",
+              "styles/_scroll.scss"
+            ]
+          },
+          {
+            "repo": "00_studio_showcases/darkroomengineering__spargo",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 51,
+            "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+            "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+            "key_files": [
+              "lib/webgl/utils/ordered-ditherers.ts",
+              "lib/webgl/components/postprocessing/effects/dithering/effect.ts",
+              "lib/webgl/components/content/index.tsx",
+              "lib/webgl/components/postprocessing/effects/dithering/index.tsx"
+            ]
+          }
+        ]
+      },
+      {
+        "lane_id": "LANE_3_SCROLL_TRANSITIONS_CHOREOGRAPHY",
+        "target_stack": "Svelte 5 Runes + Lenis + Tempus + GSAP ScrollTrigger/Flip/Motion + View Transitions + Native CSS",
+        "extraction_rule": "Extract timeline curves, spring math, Lenis/Tempus RAF loops, and Flip/ViewTransition state handoffs with mandatory ctx.revert() and prefers-reduced-motion.",
+        "repo_count": 18,
+        "gold_count": 8,
+        "extract_only_count": 10,
+        "repos": [
+          {
+            "repo": "00_studio_showcases/darkroomengineering__satus",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 89,
+            "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+            "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+            "key_files": [
+              "lib/webgl/utils/fluid/fluid-sim.ts",
+              "lib/webgl/store.ts",
+              "lib/webgl/components/canvas/index.tsx",
+              "lib/webgl/components/canvas/webgl.tsx"
+            ]
+          },
+          {
+            "repo": "01_motion_engines/pmndrs__react-spring",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 86,
+            "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+            "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+            "key_files": [
+              "packages/core/src/hooks/useTransition.test.tsx",
+              "packages/core/src/hooks/useTransition.tsx",
+              "packages/shared/src/fluids.ts",
+              "packages/core/src/types/transition.ts"
+            ]
+          },
+          {
+            "repo": "01_motion_engines/motiondivision__motion",
+            "tier": "KEEP_GOLD",
+            "score": 84,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "packages/framer-motion/cypress/integration/scroll.ts",
+              "packages/framer-motion/cypress/integration/drag-scroll-while-drag.ts",
+              "packages/framer-motion/cypress/integration/transition-arc.ts",
+              "packages/framer-motion/src/value/use-scroll.ts"
+            ]
+          },
+          {
+            "repo": "01_motion_engines/juliangarnier__anime",
+            "tier": "KEEP_GOLD",
+            "score": 77,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/events/scroll.js",
+              "examples/onscroll-sticky/index.html",
+              "examples/onscroll-responsive-scope/index.html",
+              "examples/draggable-mouse-scroll-snap-carousel/index.js"
+            ]
+          },
+          {
+            "repo": "02_scroll_transitions/bramus__view-transitions-demos",
+            "tier": "KEEP_GOLD",
+            "score": 75,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/scrolling/offscreen-elements/shared/styles.css"
+            ]
+          },
+          {
+            "repo": "02_scroll_transitions/locomotivemtl__locomotive-scroll",
+            "tier": "KEEP_GOLD",
+            "score": 74,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "packages/lib/core/ScrollElement.ts",
+              "packages/landing/assets/scripts/modules/Scroll.js",
+              "packages/demo/src/scripts/classes/Scroll.ts"
+            ]
+          },
+          {
+            "repo": "00_studio_showcases/codrops__ScrollAnimationsGrid",
+            "tier": "KEEP_GOLD",
+            "score": 73,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "css/base.css",
+              "index12.html",
+              "index11.html",
+              "index10.html"
+            ]
+          },
+          {
+            "repo": "00_studio_showcases/codrops__codrops-sketches",
+            "tier": "KEEP_GOLD",
+            "score": 73,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "024-infinite-loop-scrolling/css/base.css",
+              "025-infinite-loop-scrolling-horizontal/css/base.css",
+              "029-infinite-loop-scrolling-animation-4/css/base.css",
+              "027-infinite-loop-scrolling-animation-2/css/base.css"
+            ]
+          },
+          {
+            "repo": "00_studio_showcases/codrops__ScrollBasedLayoutAnimations",
+            "tier": "KEEP_GOLD",
+            "score": 70,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "css/base.css",
+              "index2.html",
+              "index.html",
+              "js/index.js"
+            ]
+          },
+          {
+            "repo": "00_studio_showcases/darkroomengineering__hamo",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 70,
+            "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+            "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+            "key_files": [
+              "playground/react/scroll-trigger-app.tsx",
+              "playground/react/scroll-trigger-style.css",
+              "packages/react/src/use-scroll-trigger/index.ts",
+              "packages/react/src/use-scroll-trigger/debugger.tsx"
+            ]
+          },
+          {
+            "repo": "01_motion_engines/Popmotion__popmotion",
+            "tier": "KEEP_GOLD",
+            "score": 70,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "packages/site/pages/pure/learn/velocity-and-physics.js",
+              "packages/site/pages/pure/learn/morph-svg.js",
+              "packages/site/pages/pure/api/physics.js",
+              "packages/site/pages/pure/blog/20170704-manually-set-scroll-while-ios-momentum-scroll-bounces.js"
+            ]
+          },
+          {
+            "repo": "01_motion_engines/formkit__auto-animate",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 68,
+            "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+            "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+            "key_files": [
+              "src/index.ts",
+              "docs/assets/main.css",
+              "docs/src/sections/SectionUsage.vue",
+              "docs/src/components/CodeExample.vue"
+            ]
+          },
+          {
+            "repo": "02_scroll_transitions/craftedbygc__taxi",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 66,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "docs/pages/view-transitions-demo/style.css",
+              "docs/js/view-transitions-demo.js",
+              "src/Transition.js"
+            ]
+          },
+          {
+            "repo": "02_scroll_transitions/flackr__scroll-timeline",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 64,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/scroll-timeline-base.js",
+              "src/scroll-timeline-css-parser.js",
+              "src/scroll-timeline-css.js",
+              "demo/basic/anonymous-scroll-timeline-animation-shorthand.html"
+            ]
+          },
+          {
+            "repo": "02_scroll_transitions/darkroomengineering__lenis",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 63,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "packages/core/src/virtual-scroll.ts",
+              "playground/www/pages/scroll-margin.astro"
+            ]
+          },
+          {
+            "repo": "02_scroll_transitions/darkroomengineering__tempus",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 63,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "packages/core/src/profiler.ts",
+              "packages/core/src/tempus.ts",
+              "playground/landing/hero.ts",
+              "playground/core/test.ts"
+            ]
+          },
+          {
+            "repo": "00_studio_showcases/codrops__SlideshowAnimations",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 61,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "js/webgl/Stage.js"
+            ]
+          },
+          {
+            "repo": "02_scroll_transitions/barbajs__barba",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 53,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "packages/core/src/modules/Transitions.ts",
+              "packages/core/__web__/scripts/transitions/hooks.js"
+            ]
+          }
+        ]
+      },
+      {
+        "lane_id": "LANE_4_HIGH_FPS_DATAVIZ_MAPS",
+        "target_stack": "Svelte 5 Runes + D3/LayerCake/Deck.gl/MapLibre/uPlot/Sigma/ECharts Canvas/WebGL",
+        "extraction_rule": "Extract high-FPS Canvas/WebGL rendering pipelines, spatial indices, wind-particle shaders, and fluid transitions; never copy React wrappers.",
+        "repo_count": 16,
+        "gold_count": 13,
+        "extract_only_count": 3,
+        "repos": [
+          {
+            "repo": "05_dataviz_maps/opengeos__GeoLibre",
+            "tier": "KEEP_GOLD",
+            "score": 100,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "packages/map/src/arcgis-engine-camera.ts",
+              "packages/map/src/cesium-camera.ts",
+              "packages/plugins/src/plugins/flight-simulator-physics.ts",
+              "apps/geolibre-desktop/src/lib/print-atlas-camera.ts"
+            ]
+          },
+          {
+            "repo": "05_dataviz_maps/maplibre__maplibre-gl-js",
+            "tier": "KEEP_GOLD",
+            "score": 99,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/ui/camera.test.ts",
+              "src/ui/camera.ts",
+              "src/camera/mercator_camera_math.test.ts",
+              "src/camera/globe_camera_math.test.ts"
+            ]
+          },
+          {
+            "repo": "05_dataviz_maps/visgl__deck.gl",
+            "tier": "KEEP_GOLD",
+            "score": 95,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "modules/core/src/shaderlib/path/path.wgsl.ts",
+              "modules/mesh-layers/src/scenegraph-layer/scenegraph-layer.ts",
+              "modules/extensions/src/path-style/shaders.glsl.ts",
+              "modules/core/src/shaderlib/project/viewport-uniforms.ts"
+            ]
+          },
+          {
+            "repo": "05_dataviz_maps/ecomfe__echarts-gl",
+            "tier": "KEEP_GOLD",
+            "score": 92,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/effect/SSR.glsl",
+              "src/chart/flowGL/VectorFieldParticleSurface.js",
+              "src/util/shader/common.glsl",
+              "src/util/shader/realistic.glsl"
+            ]
+          },
+          {
+            "repo": "05_dataviz_maps/apache__echarts",
+            "tier": "KEEP_GOLD",
+            "score": 91,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/animation/universalTransition.ts",
+              "src/animation/customGraphicTransition.ts",
+              "src/component/legend/ScrollableLegendView.ts",
+              "src/animation/basicTransition.ts"
+            ]
+          },
+          {
+            "repo": "05_dataviz_maps/leeoniya__uPlot",
+            "tier": "KEEP_GOLD",
+            "score": 91,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "scripts/investigate-g2-webgl-fill.mjs",
+              "scripts/bench-webgl.mjs",
+              "bench/dashboard/plotly-webgl.mjs",
+              "demos/scroll-sync.html"
+            ]
+          },
+          {
+            "repo": "05_dataviz_maps/cytoscape__cytoscape.js",
+            "tier": "KEEP_GOLD",
+            "score": 89,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/extensions/renderer/canvas/webgl/drawing-elements-webgl.mjs",
+              "debug/webgl/upscaler.html",
+              "src/extensions/renderer/canvas/webgl/atlas.mjs",
+              "src/extensions/renderer/canvas/webgl/drawing-redraw-webgl.mjs"
+            ]
+          },
+          {
+            "repo": "05_dataviz_maps/jacomyal__sigma.js",
+            "tier": "KEEP_GOLD",
+            "score": 88,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "packages/sigma/src/core/camera.test.ts",
+              "packages/node-piechart/src/composed-shaders.test.ts",
+              "packages/sigma/src/core/camera.ts",
+              "packages/layer-webgl/src/density-splat-program/index.ts"
+            ]
+          },
+          {
+            "repo": "05_dataviz_maps/sakitam-fdd__wind-layer",
+            "tier": "KEEP_GOLD",
+            "score": 88,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "packages/leaflet/src/layer/webgl.ts",
+              "packages/particles-poc/src/index.ts",
+              "packages/particles-poc/src/maptalks.ts",
+              "examples/wind-particles.html"
+            ]
+          },
+          {
+            "repo": "05_dataviz_maps/observablehq__plot",
+            "tier": "KEEP_GOLD",
+            "score": 83,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/marks/axis.js",
+              "src/plot.js",
+              "src/scales.d.ts",
+              "src/options.js"
+            ]
+          },
+          {
+            "repo": "05_dataviz_maps/vega__vega",
+            "tier": "KEEP_GOLD",
+            "score": 83,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "packages/vega-scenegraph/src/SVGRenderer.js",
+              "packages/vega-scenegraph/schema.js",
+              "packages/vega-scenegraph/src/SVGStringRenderer.js",
+              "packages/vega-scenegraph/src/path/render.js"
+            ]
+          },
+          {
+            "repo": "05_dataviz_maps/chartjs__Chart.js",
+            "tier": "KEEP_GOLD",
+            "score": 73,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/types/index.ts",
+              "src/core/core.scale.js",
+              "src/plugins/plugin.tooltip.js",
+              "src/core/core.controller.js"
+            ]
+          },
+          {
+            "repo": "05_dataviz_maps/vasturiano__force-graph",
+            "tier": "KEEP_GOLD",
+            "score": 70,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/force-graph.js",
+              "src/canvas-force-graph.js",
+              "src/index.d.ts",
+              "example/dagre/index.html"
+            ]
+          },
+          {
+            "repo": "05_dataviz_maps/d3__d3",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 66,
+            "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+            "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+            "key_files": [
+              "docs/.vitepress/config.ts",
+              "docs/components/PlotRender.js",
+              "docs/.vitepress/theme/custom.css",
+              "docs/.vitepress/theme/ExamplesGrid.vue"
+            ]
+          },
+          {
+            "repo": "05_dataviz_maps/vasturiano__globe.gl",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 55,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/globe.js",
+              "src/index.d.ts",
+              "example/day-night-cycle/index.html",
+              "example/satellites/index.html"
+            ]
+          },
+          {
+            "repo": "05_dataviz_maps/vasturiano__3d-force-graph",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 51,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/3d-force-graph.js",
+              "src/index.d.ts",
+              "example/highlight/index.html",
+              "example/tree/index.html"
+            ]
+          }
+        ]
+      },
+      {
+        "lane_id": "LANE_5_PHYSICS_SIMULATION_MATH",
+        "target_stack": "Svelte 5 Runes + Rapier WASM / Crashcat / Matter.js / Cannon-es / Verlet",
+        "extraction_rule": "Extract fixed-timestep physics loops, collision/joint constraints, and deterministic stepping decoupled from variable display refresh rates.",
+        "repo_count": 9,
+        "gold_count": 4,
+        "extract_only_count": 5,
+        "repos": [
+          {
+            "repo": "07_physics_math/darkroomengineering__elastica",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 95,
+            "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+            "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+            "key_files": [
+              "website/lib/webgl/utils/fluid/fluid-sim.ts",
+              "website/lib/hooks/use-scroll-trigger.ts",
+              "website/lib/webgl/utils/flowmaps/flowmap-sim.ts",
+              "website/lib/webgl/utils/noise.ts"
+            ]
+          },
+          {
+            "repo": "07_physics_math/myphysicslab__myphysicslab",
+            "tier": "KEEP_GOLD",
+            "score": 93,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/lab/engine2D/ComputeForces.ts",
+              "src/lab/engine2D/RigidBody.ts",
+              "src/lab/engine2D/ImpulseSim.ts",
+              "src/lab/engine2D/CircularEdge.ts"
+            ]
+          },
+          {
+            "repo": "07_physics_math/isaac-mason__crashcat",
+            "tier": "KEEP_GOLD",
+            "score": 88,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/character/kcc.ts",
+              "examples/src/debug/debug-renderer.ts",
+              "tst/collision/collide-shape-vs-shape.test.ts",
+              "examples/src/example-test-scenarios.ts"
+            ]
+          },
+          {
+            "repo": "07_physics_math/piqnt__planck.js",
+            "tier": "KEEP_GOLD",
+            "score": 84,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "testbed/testbed/CameraTransform.ts",
+              "testbed/gl/shaders/solidPolygon.frag",
+              "testbed/gl/shaders/solidPolygon.vert",
+              "testbed/gl/shaders/solidCapsule.vert"
+            ]
+          },
+          {
+            "repo": "07_physics_math/pmndrs__cannon-es",
+            "tier": "KEEP_GOLD",
+            "score": 79,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/world/Narrowphase.ts",
+              "docs/assets/style.css",
+              "docs/assets/icons.css",
+              "examples/js/Demo.js"
+            ]
+          },
+          {
+            "repo": "07_physics_math/pmndrs__react-three-rapier",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 70,
+            "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+            "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+            "key_files": [
+              "packages/react-three-rapier/src/components/Physics.tsx"
+            ]
+          },
+          {
+            "repo": "07_physics_math/dimforge__rapier.js",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 64,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src.ts/pipeline/physics_pipeline.ts"
+            ]
+          },
+          {
+            "repo": "07_physics_math/liabru__matter-js",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 64,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/render/Render.js",
+              "src/body/Body.js",
+              "src/body/Composite.js",
+              "src/core/Common.js"
+            ]
+          },
+          {
+            "repo": "07_physics_math/subprotocol__verlet-js",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 61,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "js/verlet-1.0.0.js",
+              "examples/spiderweb.html",
+              "lib/verlet.js",
+              "lib/vec2.js"
+            ]
+          }
+        ]
+      },
+      {
+        "lane_id": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+        "target_stack": "Svelte 5 Runes + Three.js WebGPU/TSL + GLSL/WGSL + CustomShaderMaterial + BVH/Pathtracer",
+        "extraction_rule": "Extract GLSL/WGSL/TSL shaders, FBO ping-pong solvers, BVH raycasting, SDF/noise primitives, and postprocessing passes with strict GPU .dispose() and DPR<=2 clamping.",
+        "repo_count": 26,
+        "gold_count": 15,
+        "extract_only_count": 11,
+        "repos": [
+          {
+            "repo": "03_3d_webgl_webgpu/BabylonJS__Babylon.js",
+            "tier": "KEEP_GOLD",
+            "score": 100,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "packages/dev/core/src/scene.pure.ts",
+              "packages/dev/core/src/Particles/gpuParticleSystem.pure.ts",
+              "packages/dev/core/src/Physics/v2/Plugins/havokPlugin.ts",
+              "packages/dev/core/src/Particles/thinParticleSystem.pure.ts"
+            ]
+          },
+          {
+            "repo": "03_3d_webgl_webgpu/playcanvas__engine",
+            "tier": "KEEP_GOLD",
+            "score": 100,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/platform/graphics/webgl/webgl-graphics-device.js",
+              "src/scene/materials/standard-material.js",
+              "src/framework/components/particle-system/component.js",
+              "src/scene/mesh-instance.js"
+            ]
+          },
+          {
+            "repo": "04_shaders_postfx/pmndrs__three-stdlib",
+            "tier": "KEEP_GOLD",
+            "score": 98,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/animation/MMDPhysics.js",
+              "src/shaders/FXAAShader.ts",
+              "src/controls/experimental/CameraControls.ts",
+              "src/shaders/SMAAShader.ts"
+            ]
+          },
+          {
+            "repo": "03_3d_webgl_webgpu/mrdoob__three.js",
+            "tier": "KEEP_GOLD",
+            "score": 97,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/renderers/WebGLRenderer.js",
+              "src/renderers/webgl-fallback/WebGLBackend.js",
+              "src/renderers/webgl/WebGLTextures.js",
+              "src/renderers/webgl-fallback/nodes/GLSLNodeBuilder.js"
+            ]
+          },
+          {
+            "repo": "03_3d_webgl_webgpu/VictorZakharov__threejs-nanites",
+            "tier": "KEEP_GOLD",
+            "score": 93,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/webgl/start.ts",
+              "src/webgl/forest.ts",
+              "src/webgl/near.ts",
+              "src/webgl/harness.ts"
+            ]
+          },
+          {
+            "repo": "04_shaders_postfx/protectwise__troika",
+            "tier": "KEEP_GOLD",
+            "score": 92,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "packages/troika-xr/src/facade/XRCameraFacade.js",
+              "packages/troika-3d/src/facade/Camera3DFacade.js",
+              "packages/troika-examples/shader-anim/Fireball.js",
+              "packages/troika-examples/shader-anim/ShaderAnim.jsx"
+            ]
+          },
+          {
+            "repo": "04_shaders_postfx/LerSent001__orb",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 89,
+            "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+            "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+            "key_files": [
+              "effect.wgsl",
+              "src/toolcraft/ui/components/primitives/scroll-fade-logic.ts",
+              "src/shader-source.ts",
+              "src/orb-audio.ts"
+            ]
+          },
+          {
+            "repo": "04_shaders_postfx/takram-design-engineering__three-geospatial",
+            "tier": "KEEP_GOLD",
+            "score": 89,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "packages/clouds/src/shaders/clouds.frag",
+              "packages/atmosphere/src/shaders/bruneton/precompute.glsl",
+              "packages/atmosphere/src/shaders/bruneton/runtime.glsl",
+              "packages/atmosphere/src/webgpu/AtmosphereLUTTexturesWebGL.ts"
+            ]
+          },
+          {
+            "repo": "03_3d_webgl_webgpu/webgpu__webgpu-samples",
+            "tier": "KEEP_GOLD",
+            "score": 88,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "sample/particles/main.ts",
+              "sample/cameras/camera.ts",
+              "sample/cornell/scene.ts",
+              "sample/cameras/main.ts"
+            ]
+          },
+          {
+            "repo": "04_shaders_postfx/gkjohnson__three-mesh-bvh",
+            "tier": "KEEP_GOLD",
+            "score": 87,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "example/physics.js",
+              "src/webgl/VertexAttributeTexture.js",
+              "example/objectbvh_sceneRaycast.js",
+              "src/webgl/glsl/bvh_ray_functions.glsl.js"
+            ]
+          },
+          {
+            "repo": "04_shaders_postfx/gre__gl-react",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 86,
+            "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+            "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+            "key_files": [
+              "packages/gl-react/src/Shaders.ts",
+              "packages/cookbook-expo-camera/App.tsx",
+              "packages/cookbook-expo/examples/transitions.tsx",
+              "packages/cookbook/src/examples/transitions.tsx"
+            ]
+          },
+          {
+            "repo": "03_3d_webgl_webgpu/ektogamat__threejs-conference",
+            "tier": "KEEP_GOLD",
+            "score": 85,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/ui/chrome/createAudioButton.js",
+              "src/runtime/createCameraDirector.js",
+              "src/audio/createWetFootstepAudio.js",
+              "src/ui/chrome/audioButton.css"
+            ]
+          },
+          {
+            "repo": "04_shaders_postfx/gkjohnson__three-gpu-pathtracer",
+            "tier": "KEEP_GOLD",
+            "score": 85,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "example/dynamicScene.js",
+              "src/webgpu/compute/wavefront/CameraRayKernel.js",
+              "src/webgpu/shims/PhysicalCameraShim.js",
+              "src/shader/common/util_functions.glsl.js"
+            ]
+          },
+          {
+            "repo": "03_3d_webgl_webgpu/regl-project__regl",
+            "tier": "KEEP_GOLD",
+            "score": 84,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "compare/cube/webgl_cube.html",
+              "example/stencil-transition.js",
+              "example/physics.js",
+              "bench/cube-webgl.js"
+            ]
+          },
+          {
+            "repo": "04_shaders_postfx/pmndrs__math",
+            "tier": "KEEP_GOLD",
+            "score": 84,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "examples/src/example-circle-physics.ts",
+              "benches/algorithms/physics-step.bench.ts",
+              "benches/algorithms/raycast-scene.bench.ts"
+            ]
+          },
+          {
+            "repo": "04_shaders_postfx/paper-design__shaders",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 79,
+            "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+            "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+            "key_files": [
+              "packages/shaders/src/shaders/liquid-metal.ts",
+              "packages/shaders/src/shader-mount.ts",
+              "packages/shaders/src/shaders/gem-smoke.ts",
+              "packages/shaders/src/shaders/paper-texture.ts"
+            ]
+          },
+          {
+            "repo": "03_3d_webgl_webgpu/greggman__twgl.js",
+            "tier": "KEEP_GOLD",
+            "score": 75,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "examples/webgl2-textures.html",
+              "examples/gpgpu-particles.html",
+              "examples/transform-feedback-particles.html",
+              "examples/webgl-cube.html"
+            ]
+          },
+          {
+            "repo": "04_shaders_postfx/FarazzShaikh__THREE-CustomShaderMaterial",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 75,
+            "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+            "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+            "key_files": [
+              "examples/src/Examples/MetalBunny/Scene.tsx",
+              "examples/src/Examples/Waves/Scene.tsx",
+              "examples/src/Examples/Shadows/Scene.tsx",
+              "examples/src/Examples/Instances/Scene.tsx"
+            ]
+          },
+          {
+            "repo": "03_3d_webgl_webgpu/owenyuwono__poseidon",
+            "tier": "KEEP_GOLD",
+            "score": 70,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/util/flyCamera.js"
+            ]
+          },
+          {
+            "repo": "04_shaders_postfx/yomotsu__camera-controls",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 67,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/CameraControls.ts",
+              "examples/await-transitions.html",
+              "examples/camera-up.html"
+            ]
+          },
+          {
+            "repo": "04_shaders_postfx/patriciogonzalezvivo__glslEditor",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 62,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/js/core/Shader.js",
+              "src/css/_shader.css"
+            ]
+          },
+          {
+            "repo": "04_shaders_postfx/ashima__webgl-noise",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 61,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/psrdnoise2D.glsl",
+              "src/classicnoise4D.glsl",
+              "src/cellular3D.glsl",
+              "src/classicnoise3D.glsl"
+            ]
+          },
+          {
+            "repo": "04_shaders_postfx/amandaghassaei__FluidSimulation",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 58,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/particles.ts",
+              "src/fluid.ts",
+              "src/kernels/AdvectParticlesShader.glsl",
+              "src/kernels/AdvectSVGParticlesShader.glsl"
+            ]
+          },
+          {
+            "repo": "04_shaders_postfx/patriciogonzalezvivo__glslCanvas",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 55,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "lib/GlslCanvas.js",
+              "src/GlslCanvas.js",
+              "src/gl/gl.js",
+              "src/gl/Texture.js"
+            ]
+          },
+          {
+            "repo": "04_shaders_postfx/OmarShehata__webgl-outlines",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 52,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "vertex-welder/src/VerticesWelder.js",
+              "threejs/src/CustomOutlinePass.js",
+              "vertex-welder/src/index.js",
+              "vertex-welder/src/CustomOutlinePass.js"
+            ]
+          },
+          {
+            "repo": "03_3d_webgl_webgpu/norio__three-stylized-water",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 50,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/scene/demoScene.ts",
+              "src/scene/cams.ts"
+            ]
+          }
+        ]
+      },
+      {
+        "lane_id": "LANE_7_VECTOR_RIVE_LOTTIE_KINETIC_TYPE",
+        "target_stack": "Svelte 5 Runes + Rive WASM / dotLottie / Flubber / OpenType / PixiJS v8 / Paper.js",
+        "extraction_rule": "Extract state-machine bindings, SVG path morphing, MSDF/glyph geometry, and Canvas 2D generative systems with proper unmount cleanup.",
+        "repo_count": 19,
+        "gold_count": 12,
+        "extract_only_count": 7,
+        "repos": [
+          {
+            "repo": "06_2d_canvas_creative/pixijs__pixijs",
+            "tier": "KEEP_GOLD",
+            "score": 91,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/scene/container/Container.ts",
+              "src/scene/graphics/shared/Graphics.ts",
+              "src/scene/text/TextStyle.ts",
+              "src/scene/graphics/shared/GraphicsContext.ts"
+            ]
+          },
+          {
+            "repo": "06_2d_canvas_creative/williamngan__pts",
+            "tier": "KEEP_GOLD",
+            "score": 86,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/Physics.ts",
+              "bench/suites/physics.bench.mjs",
+              "demo/physics.shapes.js",
+              "guide/audio_test.html"
+            ]
+          },
+          {
+            "repo": "06_2d_canvas_creative/paperjs__paper.js",
+            "tier": "KEEP_GOLD",
+            "score": 84,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/item/Item.js",
+              "src/path/Path.js",
+              "src/path/Curve.js",
+              "src/path/PathItem.Offset.js"
+            ]
+          },
+          {
+            "repo": "06_2d_canvas_creative/tsparticles__tsparticles",
+            "tier": "KEEP_GOLD",
+            "score": 82,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "engine/src/Core/Particle.ts",
+              "engine/src/Core/ParticlesManager.ts",
+              "bundles/pjs/src/VincentGarreau/particles.ts",
+              "engine/src/Options/Classes/Particles/ParticlesOptions.ts"
+            ]
+          },
+          {
+            "repo": "08_vector_rive_svg_type/LottieFiles__dotlottie-web",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 82,
+            "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+            "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+            "key_files": [
+              "packages/web/src/webgl/dotlottie-player.js",
+              "packages/web/src/webgl/dotlottie-player.d.ts",
+              "packages/web/src/webgl/dotlottie-player.wasm.d.ts",
+              "apps/viewer/src/hooks/use-camera.ts"
+            ]
+          },
+          {
+            "repo": "08_vector_rive_svg_type/rive-app__rive-wasm",
+            "tier": "KEEP_GOLD",
+            "score": 80,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "wasm/js/webgl2_renderer.js",
+              "wasm/js/canvas_offscreen_webgl2.js"
+            ]
+          },
+          {
+            "repo": "06_2d_canvas_creative/rough-stuff__rough",
+            "tier": "KEEP_GOLD",
+            "score": 75,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/renderer.ts",
+              "src/generator.ts",
+              "src/canvas.ts",
+              "src/svg.ts"
+            ]
+          },
+          {
+            "repo": "06_2d_canvas_creative/jonobr1__two.js",
+            "tier": "KEEP_GOLD",
+            "score": 74,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/renderers/webgl.js",
+              "src/renderers/webgl.d.ts",
+              "src/utils/shaders.js"
+            ]
+          },
+          {
+            "repo": "08_vector_rive_svg_type/opentypejs__opentype.js",
+            "tier": "KEEP_GOLD",
+            "score": 74,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/hintingtt.mjs",
+              "src/tables/cff.mjs",
+              "src/parse.mjs",
+              "src/types.mjs"
+            ]
+          },
+          {
+            "repo": "08_vector_rive_svg_type/bradley__Blotter",
+            "tier": "KEEP_GOLD",
+            "score": 73,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/assets/shaders/easing.js",
+              "src/assets/shaders/core/line_math.js",
+              "src/assets/shaders/noise4D.js",
+              "src/assets/shaders/noise3D.js"
+            ]
+          },
+          {
+            "repo": "06_2d_canvas_creative/mattdesl__canvas-sketch",
+            "tier": "KEEP_GOLD",
+            "score": 71,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "examples/experimental/webgl-2d.js",
+              "examples/shader.js",
+              "examples/experimental/webgl-2d-test.js",
+              "examples/animated-three-sphere-shader.js"
+            ]
+          },
+          {
+            "repo": "06_2d_canvas_creative/konvajs__konva",
+            "tier": "KEEP_GOLD",
+            "score": 70,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/Node.ts",
+              "src/shapes/Transformer.ts",
+              "src/Shape.ts",
+              "src/Util.ts"
+            ]
+          },
+          {
+            "repo": "08_vector_rive_svg_type/airbnb__lottie-web",
+            "tier": "KEEP_GOLD",
+            "score": 70,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "player/js/elements/htmlElements/HCameraElement.js",
+              "player/js/elements/AudioElement.js",
+              "player/js/utils/audio/AudioController.js"
+            ]
+          },
+          {
+            "repo": "08_vector_rive_svg_type/rive-app__rive-react",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 70,
+            "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+            "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+            "key_files": [
+              "examples/src/components/DataBindingTests.tsx",
+              "examples/src/components/DataBindingTests.stories.tsx",
+              "examples/src/components/Semantics.tsx",
+              "src/hooks/useRive.tsx"
+            ]
+          },
+          {
+            "repo": "06_2d_canvas_creative/pixijs__filters",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 67,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/color-gradient/color-gradient.wgsl",
+              "src/old-film/old-film.wgsl",
+              "src/color-gradient/color-gradient.frag",
+              "src/godray/perlin.wgsl"
+            ]
+          },
+          {
+            "repo": "08_vector_rive_svg_type/veltman__flubber",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 57,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/shape.js",
+              "src/multiple.js",
+              "src/svg.js",
+              "src/topology.js"
+            ]
+          },
+          {
+            "repo": "08_vector_rive_svg_type/codrops__ScrollBlurTypography",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 54,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "css/base.css",
+              "index.html",
+              "js/textSplitter.js",
+              "scripts/textSplitter.js"
+            ]
+          },
+          {
+            "repo": "08_vector_rive_svg_type/codrops__OnScrollTypographyAnimations",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 53,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/js/index.js",
+              "src/js/index2.js",
+              "src/css/base.css",
+              "src/index.html"
+            ]
+          },
+          {
+            "repo": "06_2d_canvas_creative/mattdesl__canvas-sketch-util",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 50,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "shader.js"
+            ]
+          }
+        ]
+      },
+      {
+        "lane_id": "LANE_8_AUDIO_REACTIVE_DSP_SHADERS",
+        "target_stack": "Svelte 5 Runes + Tone.js + Web Audio AnalyserNode FFT + GLSL Uniform Coupling",
+        "extraction_rule": "Extract FFT band smoothing, beat detection, Milkdrop/Butterchurn shader presets, and AudioContext resume/teardown hygiene.",
+        "repo_count": 3,
+        "gold_count": 2,
+        "extract_only_count": 1,
+        "repos": [
+          {
+            "repo": "09_audio_reactive/Tonejs__Tone.js",
+            "tier": "KEEP_GOLD",
+            "score": 85,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "Tone/core/context/ToneAudioBuffer.test.ts",
+              "Tone/core/context/ToneAudioNode.ts",
+              "Tone/core/context/ToneAudioBuffer.ts",
+              "Tone/core/context/ToneAudioNode.test.ts"
+            ]
+          },
+          {
+            "repo": "09_audio_reactive/rocksdanister__audio-visualizer-wallpaper",
+            "tier": "KEEP_GOLD",
+            "score": 76,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/Music TV/js/threejs/jsm/shaders/FilmShader.js",
+              "src/Living Room/js/threejs/jsm/shaders/FilmShader.js",
+              "src/Music TV/js/threejs/jsm/postprocessing/ShaderPass.js",
+              "src/Living Room/js/threejs/jsm/postprocessing/ShaderPass.js"
+            ]
+          },
+          {
+            "repo": "09_audio_reactive/jberg__butterchurn",
+            "tier": "KEEP_EXTRACT_ONLY",
+            "score": 68,
+            "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+            "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+            "key_files": [
+              "src/rendering/shaders/comp.js",
+              "src/rendering/shaders/warp.js",
+              "src/rendering/shaders/output.js",
+              "src/rendering/shaders/blur/blurHorizontal.js"
+            ]
+          }
+        ]
+      }
+    ],
+    "restraint_and_divpo_pairs": [
+      {
+        "pair_id": "DIVPO_01_SCROLL_RESTRAINT",
+        "chosen": "Lenis + Tempus single RAF loop with cached ResizeObserver bounds, DPR<=2, prefers-reduced-motion fallback, and subtle editorial scroll velocity skew.",
+        "rejected": "Multiple competing RAF loops, per-frame getBoundingClientRect() layout thrashing, unclamped DPR on 3x screens, and gratuitous 3D spin on every card."
+      },
+      {
+        "pair_id": "DIVPO_02_GPU_LIFECYCLE",
+        "chosen": "Svelte 5 $effect creating WebGLRenderer/Threlte scene with webglcontextlost handler and deterministic teardown calling geometry/material/renderTarget/renderer.dispose().",
+        "rejected": "Orphaned WebGLRenderer and WebGLRenderTarget allocations on route change causing silent VRAM exhaustion and browser context limit crashes."
+      },
+      {
+        "pair_id": "DIVPO_03_SHADER_HYGIENE",
+        "chosen": "Pure TSL/GLSL procedural noise & SDF shader with clamped resolution, uniform-driven easing, and accessible DOM fallback.",
+        "rejected": "40MB unoptimized .glb + commercial .woff2 font + uncleaned ScrollTrigger + zero keyboard/reduced-motion support."
+      },
+      {
+        "pair_id": "DIVPO_04_DATAVIZ_PERFORMANCE",
+        "chosen": "LayerCake / Canvas / WebGL instanced data visualization sustaining 60fps for 50k+ points with clean ResizeObserver disconnect.",
+        "rejected": "50k individual SVG DOM nodes mutated inside scroll listeners causing main-thread jank."
+      }
+    ]
+  },
+  "forge_9b_hostile_auditor_bank": {
+    "defect_bank_path": "manifests/FORGE_9B_MOTION_DEFECT_BANK.json",
+    "total_harvested_instances": 627,
+    "audit_taxonomy": [
+      {
+        "defect_type": "LEAKED_RAF_LOOP",
+        "count": 195
+      },
+      {
+        "defect_type": "MISSING_GPU_DISPOSE",
+        "count": 112
+      },
+      {
+        "defect_type": "MISSING_REDUCED_MOTION",
+        "count": 109
+      },
+      {
+        "defect_type": "UNCLEANED_RESIZE_LISTENER",
+        "count": 80
+      },
+      {
+        "defect_type": "MISSING_CONTEXT_LOSS_HANDLER",
+        "count": 78
+      },
+      {
+        "defect_type": "UNCLAMPED_DPR",
+        "count": 26
+      },
+      {
+        "defect_type": "UNKILLED_SCROLLTRIGGER",
+        "count": 17
+      },
+      {
+        "defect_type": "SCROLL_LAYOUT_THRASH",
+        "count": 10
+      }
+    ],
+    "training_objective": "Train Forge 9B to emit exact file:line hostile critiques identifying GPU memory leaks, RAF leaks, unkilled ScrollTriggers, unclamped DPR, scroll layout thrashing, missing webglcontextlost handlers, uncleaned resize listeners, and missing prefers-reduced-motion guards \u2014 plus emit minimal Svelte 5 $effect remediation patches."
+  }
+}

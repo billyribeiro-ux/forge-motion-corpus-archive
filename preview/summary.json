@@ -1,0 +1,20 @@
+{
+  "projects": 136,
+  "starts": {
+    "Local": 74,
+    "Adapted": 57,
+    "Publisher": 5
+  },
+  "loadedCards": 136,
+  "changed": 125,
+  "still": 11,
+  "review": [],
+  "network": [],
+  "html": {
+    "total": 3463,
+    "disabled": 3,
+    "failed": 363,
+    "inconclusive": 71,
+    "loaded": 3026
+  }
+}

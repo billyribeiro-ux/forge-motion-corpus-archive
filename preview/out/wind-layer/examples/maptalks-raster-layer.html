@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Map - Display a map</title>
+<link rel="stylesheet" href="/dat.gui.css">
+<link rel="stylesheet" href="https://unpkg.com/maptalks/dist/maptalks.css">
+<style type="text/css">
+  html, body {
+    margin: 0;
+    height: 100%;
+    width: 100%
+  }
+  .container {
+    width: 100%;
+    height: 100%
+  }
+</style>
+<body>
+
+<div id="map" class="container"></div>
+<script src="https://unpkg.com/maptalks/dist/maptalks.js"></script>
+<script src="https://unpkg.com/axios/dist/axios.js"></script>
+<script src="/dat.gui.js"></script>
+<script src="../packages/maptalks/dist/maptalks-wind.js"></script>
+<!--<script src="https://cdn.jsdelivr.net/npm/@sakitam-gis/maptalks-wind/dist/maptalks-wind.js"></script>-->
+<script>
+  const map = new maptalks.Map('map', {
+    zoom: 2,
+    center: [34.371, 131.287].reverse(),
+    // baseLayer: new maptalks.TileLayer('base', {
+    //   urlTemplate: 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png',
+    //   // urlTemplate: 'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png',
+    //   subdomains: ['a', 'b', 'c', 'd'],
+    //   repeatWorld: 'x',
+    // })
+  });
+
+  window.map = map;
+
+  const imageSource = new mtkWind.ImageSource('wind1', {
+    wrapX: true,
+    coordinates: [
+      [-180, 85.051129],
+      [180, 85.051129],
+      [180, -85.051129],
+      [-180, -85.051129],
+    ].map(([x, y]) => [x / 1, y / 1]),
+    url: 'https://a.basemaps.cartocdn.com/dark_all/0/0/0.png'
+  });
+
+  const source = new mtkWind.TileSource('carto', {
+    tileSize: 256,
+    minZoom: 0,
+    maxZoom: 22,
+    roundZoom: true,
+    subdomains: ['a', 'b', 'c', 'd'],
+    // coordinates: [
+    //   [-180, 85.051129],
+    //   [180, 85.051129],
+    //   [180, -85.051129],
+    //   [-180, -85.051129],
+    // ],
+    url: 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png',
+    wrapX: true,
+  });
+
+  window.source = source;
+
+  const layer = new mtkWind.Layer('carto', source, {
+    wireframe: false,
+    widthSegments: 1,
+    heightSegments: 1,
+    styleSpec: {
+      'opacity': [
+        'interpolate',
+        ['exponential', 0.5],
+        ['zoom'],
+        1,
+        1,
+        2,
+        1
+      ],
+    },
+    renderType: mtkWind.RenderType.image,
+  });
+
+  map.addLayer(layer);
+</script>
+</body>
+</html>

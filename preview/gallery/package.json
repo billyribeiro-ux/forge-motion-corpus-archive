@@ -1,0 +1,28 @@
+{
+  "name": "motion-gallery",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "vp build",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-static": "4.0.2",
+    "@sveltejs/kit": "3.7.0",
+    "@sveltejs/ts-content-mapper": "^0.2.2",
+    "@sveltejs/vite-plugin-svelte": "7.4.0",
+    "svelte": "5.63.0",
+    "svelte-check": "4.8.2",
+    "typescript": "7.1.2",
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vite-plus": "1.12.0"
+  },
+  "dependencies": {
+    "@threlte/core": "^8.7.0",
+    "@threlte/extras": "^9.25.1",
+    "@types/node": "^26.6.12",
+    "@unseenco/e": "^3.0.0",
+    "layercake": "^11.0.0",
+    "three": "^0.188.0"
+  }
+}

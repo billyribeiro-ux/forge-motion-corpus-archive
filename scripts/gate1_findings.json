@@ -1,0 +1,5964 @@
+[
+  {
+    "bucket": "00_studio_showcases",
+    "repo": "akella__DistortedPixels",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1103,
+        "snippet": "MIT License  Copyright (c) 2009 - 2021 [Codrops](https://tympanus.net/codrops)  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentati"
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "00_studio_showcases",
+    "repo": "akella__videoTransitions",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1103,
+        "snippet": "MIT License  Copyright (c) 2009 - 2020 [Codrops](https://tympanus.net/codrops)  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentati"
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 8,
+    "media_total_kb": 37508.6
+  },
+  {
+    "bucket": "00_studio_showcases",
+    "repo": "brunosimon__folio-2019",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "license.md",
+        "detected": "MIT",
+        "size": 1068,
+        "snippet": "MIT License  Copyright (c) 2019 Bruno SIMON  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal "
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 171,
+    "media_total_kb": 50055.8
+  },
+  {
+    "bucket": "00_studio_showcases",
+    "repo": "codrops__LineTextHoverAnimations",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1103,
+        "snippet": "MIT License  Copyright (c) 2009 - 2024 [Codrops](https://tympanus.net/codrops)  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentati"
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "00_studio_showcases",
+    "repo": "codrops__Scroll3DGrid",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1103,
+        "snippet": "MIT License  Copyright (c) 2009 - 2022 [Codrops](https://tympanus.net/codrops)  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentati"
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 2,
+    "header_flags_sample": [
+      {
+        "path": "js/gsap.min.js",
+        "match": "Club GreenSock",
+        "context": "//greensock.com/standard-license or for Club GreenSock members, the agreement issued with that membership.  * @aut"
+      },
+      {
+        "path": "js/ScrollTrigger.min.js",
+        "match": "Club GreenSock",
+        "context": "//greensock.com/standard-license or for Club GreenSock members, the agreement issued with that membership.  * @aut"
+      }
+    ],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "00_studio_showcases",
+    "repo": "codrops__ScrollAnimationsGrid",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1103,
+        "snippet": "MIT License  Copyright (c) 2009 - 2026 [Codrops](https://tympanus.net/codrops)  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentati"
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "00_studio_showcases",
+    "repo": "codrops__ScrollBasedLayoutAnimations",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1103,
+        "snippet": "MIT License  Copyright (c) 2009 - 2022 [Codrops](https://tympanus.net/codrops)  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentati"
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "00_studio_showcases",
+    "repo": "codrops__SlideshowAnimations",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1094,
+        "snippet": "MIT License  Copyright (c) 2009 - 2026 [Codrops](https://codrops.com)  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files "
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "00_studio_showcases",
+    "repo": "codrops__codrops-sketches",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1064,
+        "snippet": "MIT License  Copyright (c) 2022 Codrops  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in t"
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "00_studio_showcases",
+    "repo": "darkroomengineering__aniso",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1080,
+        "snippet": "The MIT License  Copyright (c) 2024 darkroom.engineering  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \u201cSoftwar"
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 4,
+    "fonts_sample": [
+      {
+        "path": "public/fonts/Non-Natural-Mono-Light/NONNaturalMono-Light.woff2",
+        "size_kb": 26.2
+      },
+      {
+        "path": "public/fonts/Mondwest-Regular/Mondwest-Regular.woff2",
+        "size_kb": 21.7
+      },
+      {
+        "path": "public/fonts/Non-Natural-Grotesk-Bold/NONNaturalGrotesk-Bold.woff2",
+        "size_kb": 20.4
+      },
+      {
+        "path": "public/fonts/Non-Natural-Grotesk-Regular/NONNaturalGrotesk-Regular.woff2",
+        "size_kb": 20.3
+      }
+    ],
+    "media_count": 3,
+    "media_total_kb": 1542.0
+  },
+  {
+    "bucket": "00_studio_showcases",
+    "repo": "darkroomengineering__hamo",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1080,
+        "snippet": "The MIT License  Copyright (c) 2024 darkroom.engineering  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \u201cSoftwar"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "00_studio_showcases",
+    "repo": "darkroomengineering__satus",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1080,
+        "snippet": "The MIT License  Copyright (c) 2024 darkroom.engineering  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \u201cSoftwar"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "00_studio_showcases",
+    "repo": "darkroomengineering__spargo",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1080,
+        "snippet": "The MIT License  Copyright (c) 2024 darkroom.engineering  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \u201cSoftwar"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "00_studio_showcases",
+    "repo": "lusionltd__WebGL-Scroll-Sync",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1067,
+        "snippet": "MIT License  Copyright (c) 2025 Lusion Ltd  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal i"
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 1,
+    "fonts_sample": [
+      {
+        "path": "public/fonts/Boldonse-Regular.woff2",
+        "size_kb": 30.3
+      }
+    ],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "00_studio_showcases",
+    "repo": "pmndrs__drei",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 react-spring  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 12,
+    "media_total_kb": 9527.1
+  },
+  {
+    "bucket": "00_studio_showcases",
+    "repo": "pmndrs__react-three-fiber",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1072,
+        "snippet": "MIT License  Copyright (c) 2019-2025 Poimandres  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to d"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/test-renderer/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/fiber/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/eslint-plugin/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 7,
+    "media_total_kb": 821.4
+  },
+  {
+    "bucket": "00_studio_showcases",
+    "repo": "pmndrs__uikit",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 2110,
+        "snippet": "Copyright 2024 Bela Bohlender  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Softwar"
+      },
+      {
+        "path": "packages/uikit/LICENSE",
+        "detected": "MIT",
+        "size": 2110,
+        "snippet": "Copyright 2024 Bela Bohlender  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Softwar"
+      },
+      {
+        "path": "packages/msdfonts/LICENSE",
+        "detected": "MIT",
+        "size": 7045,
+        "snippet": "This package redistributes fonts from Google Fonts in MSDF format.  =============================================================================== FONTS LICENSED UNDER APACHE LICENSE 2.0: ==========="
+      },
+      {
+        "path": "packages/react/LICENSE",
+        "detected": "MIT",
+        "size": 2110,
+        "snippet": "Copyright 2024 Bela Bohlender  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Softwar"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "packages/uikit/package.json",
+        "license": "SEE LICENSE IN LICENSE"
+      },
+      {
+        "path": "packages/msdfonts/package.json",
+        "license": "SEE LICENSE IN LICENSE"
+      },
+      {
+        "path": "packages/pub-sub/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/react/package.json",
+        "license": "SEE LICENSE IN LICENSE"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 2,
+    "fonts_sample": [
+      {
+        "path": "examples/ttf-vanilla/BitcountPropSingle-Regular.ttf",
+        "size_kb": 323.3
+      },
+      {
+        "path": "examples/ttf-react/BitcountPropSingle-Regular.ttf",
+        "size_kb": 323.3
+      }
+    ],
+    "media_count": 9,
+    "media_total_kb": 68963.2
+  },
+  {
+    "bucket": "01_motion_engines",
+    "repo": "Popmotion__popmotion",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "packages/framesync/LICENSE.md",
+        "detected": "MIT",
+        "size": 1064,
+        "snippet": "MIT License  Copyright \u00a9 2019 Framer BV  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in t"
+      },
+      {
+        "path": "packages/style-value-types/LICENSE.md",
+        "detected": "MIT",
+        "size": 1074,
+        "snippet": "The MIT License (MIT) Copyright (c) 2018 Popmotion  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), t"
+      },
+      {
+        "path": "packages/popmotion/LICENSE.md",
+        "detected": "MIT",
+        "size": 1073,
+        "snippet": "The MIT License (MIT)  Copyright \u00a9 2019 Framer BV  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to"
+      },
+      {
+        "path": "packages/projection/LICENSE.md",
+        "detected": "MIT",
+        "size": 1074,
+        "snippet": "The MIT License (MIT)  Copyright \u00a9 2020 Matt Perry  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), t"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "packages/framesync/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/style-value-types/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/popmotion/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/projection/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 4,
+    "fonts_sample": [
+      {
+        "path": "packages/site/public/fonts/GT-Walsheim-Regular.woff",
+        "size_kb": 15.4
+      },
+      {
+        "path": "packages/site/public/fonts/GT-Walsheim-Bold.woff",
+        "size_kb": 15.6
+      },
+      {
+        "path": "packages/site/public/fonts/GT-Walsheim-Regular.woff2",
+        "size_kb": 11.3
+      },
+      {
+        "path": "packages/site/public/fonts/GT-Walsheim-Bold.woff2",
+        "size_kb": 11.4
+      }
+    ],
+    "media_count": 15,
+    "media_total_kb": 1988.3
+  },
+  {
+    "bucket": "01_motion_engines",
+    "repo": "codrops__KineticTypePageTransition",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1103,
+        "snippet": "MIT License  Copyright (c) 2009 - 2021 [Codrops](https://tympanus.net/codrops)  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentati"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 1,
+    "header_flags_sample": [
+      {
+        "path": "dist/index.e8e8a74c.js",
+        "match": "Club GreenSock",
+        "context": "reensock.com/standard-license or for  * Club GreenSock members, the agreement issued with that membership.  * @aut"
+      }
+    ],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "01_motion_engines",
+    "repo": "formkit__auto-animate",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1052,
+        "snippet": "Copyright 2022 FormKit Inc.  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software "
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 12,
+    "fonts_sample": [
+      {
+        "path": "docs/assets/fonts/silka/silka-regular-webfont.woff2",
+        "size_kb": 25.9
+      },
+      {
+        "path": "docs/assets/fonts/silka/silka-medium-webfont.eot",
+        "size_kb": 78.9
+      },
+      {
+        "path": "docs/assets/fonts/silka/silka-regular-webfont.eot",
+        "size_kb": 29.6
+      },
+      {
+        "path": "docs/assets/fonts/silka/silka-semibold-webfont.woff2",
+        "size_kb": 27.4
+      },
+      {
+        "path": "docs/assets/fonts/silka/silka-semibold-webfont.ttf",
+        "size_kb": 79.4
+      },
+      {
+        "path": "docs/assets/fonts/silka/silka-medium-webfont.ttf",
+        "size_kb": 78.6
+      },
+      {
+        "path": "docs/assets/fonts/silka/silka-semibold-webfont.eot",
+        "size_kb": 31.5
+      },
+      {
+        "path": "docs/assets/fonts/silka/silka-regular-webfont.ttf",
+        "size_kb": 77.7
+      },
+      {
+        "path": "docs/assets/fonts/silka/silka-medium-webfont.woff2",
+        "size_kb": 27.2
+      },
+      {
+        "path": "docs/assets/fonts/silka/silka-regular-webfont.woff",
+        "size_kb": 37.0
+      }
+    ],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "01_motion_engines",
+    "repo": "juliangarnier__anime",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE.md",
+        "detected": "MIT",
+        "size": 1075,
+        "snippet": "The MIT License  Copyright (c) 2025 Julian Garnier  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), t"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 3,
+    "fonts_sample": [
+      {
+        "path": "tests/assets/Altinn-DINExp.woff2",
+        "size_kb": 17.7
+      },
+      {
+        "path": "examples/assets/fonts/IoskeleyMono-Regular.woff2",
+        "size_kb": 467.2
+      },
+      {
+        "path": "examples/assets/fonts/IoskeleyMono-Bold.woff2",
+        "size_kb": 464.0
+      }
+    ],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "01_motion_engines",
+    "repo": "mojs__mojs",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE.md",
+        "detected": "MIT",
+        "size": 1103,
+        "snippet": "MIT License  Copyright (c) 2026 Oleg Solomka, Xavier Foucrier, Jonas Sandstedt  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentati"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "01_motion_engines",
+    "repo": "motiondivision__motion",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE.md",
+        "detected": "MIT",
+        "size": 1100,
+        "snippet": "The MIT License (MIT)  Copyright (c) 2024 [Motion](https://motion.dev) B.V.  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation "
+      },
+      {
+        "path": "packages/motion-utils/LICENSE.md",
+        "detected": "MIT",
+        "size": 1100,
+        "snippet": "The MIT License (MIT)  Copyright (c) 2024 [Motion](https://motion.dev) B.V.  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation "
+      },
+      {
+        "path": "packages/motion/LICENSE.md",
+        "detected": "MIT",
+        "size": 1100,
+        "snippet": "The MIT License (MIT)  Copyright (c) 2024 [Motion](https://motion.dev) B.V.  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation "
+      },
+      {
+        "path": "packages/motion-dom/LICENSE.md",
+        "detected": "MIT",
+        "size": 1100,
+        "snippet": "The MIT License (MIT)  Copyright (c) 2024 [Motion](https://motion.dev) B.V.  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation "
+      },
+      {
+        "path": "packages/framer-motion/LICENSE.md",
+        "detected": "MIT",
+        "size": 1078,
+        "snippet": "The MIT License (MIT)  Copyright (c) 2018 Framer B.V.  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\")"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/motion-utils/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/config/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/motion/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/motion-dom/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/framer-motion/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "01_motion_engines",
+    "repo": "pmndrs__react-spring",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1110,
+        "snippet": "MIT License  Copyright (c) 2018-present Paul Henschel, react-spring, all contributors  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated docu"
+      },
+      {
+        "path": "packages/types/LICENSE",
+        "detected": "MIT",
+        "size": 1110,
+        "snippet": "MIT License  Copyright (c) 2018-present Paul Henschel, react-spring, all contributors  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated docu"
+      },
+      {
+        "path": "packages/core/LICENSE",
+        "detected": "MIT",
+        "size": 1110,
+        "snippet": "MIT License  Copyright (c) 2018-present Paul Henschel, react-spring, all contributors  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated docu"
+      },
+      {
+        "path": "packages/mock-raf/LICENSE",
+        "detected": "MIT",
+        "size": 1164,
+        "snippet": "The MIT License (MIT)  Copyright (c) 2019-present Alec Larson Copyright (c) 2015-2016 Formidable Labs Copyright (c) 2015 Benjamin San Souci  Permission is hereby granted, free of charge, to any person"
+      },
+      {
+        "path": "packages/shared/LICENSE",
+        "detected": "MIT",
+        "size": 1110,
+        "snippet": "MIT License  Copyright (c) 2018-present Paul Henschel, react-spring, all contributors  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated docu"
+      },
+      {
+        "path": "packages/parallax/LICENSE",
+        "detected": "MIT",
+        "size": 1110,
+        "snippet": "MIT License  Copyright (c) 2018-present Paul Henschel, react-spring, all contributors  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated docu"
+      },
+      {
+        "path": "packages/rafz/LICENSE",
+        "detected": "MIT",
+        "size": 1110,
+        "snippet": "MIT License  Copyright (c) 2018-present Paul Henschel, react-spring, all contributors  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated docu"
+      },
+      {
+        "path": "packages/animated/LICENSE",
+        "detected": "MIT",
+        "size": 1110,
+        "snippet": "MIT License  Copyright (c) 2018-present Paul Henschel, react-spring, all contributors  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated docu"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "demo/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/types/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/core/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/mock-raf/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/shared/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/parallax/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/rafz/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/animated/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 2,
+    "media_total_kb": 244.5
+  },
+  {
+    "bucket": "01_motion_engines",
+    "repo": "sveltejs__svelte",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE.md",
+        "detected": "MIT",
+        "size": 1126,
+        "snippet": "Copyright (c) 2016-2026 [Svelte Contributors](https://github.com/sveltejs/svelte/graphs/contributors)  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/svelte/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "01_motion_engines",
+    "repo": "theatre-js__theatre",
+    "verified_spdx": "AGPL",
+    "spdx_allowed": false,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "AGPL",
+        "size": 45927,
+        "snippet": "                                 Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/     TERMS AND CONDITIONS FOR USE, REPRODUCT"
+      },
+      {
+        "path": "packages/studio/LICENSE",
+        "detected": "AGPL",
+        "size": 34522,
+        "snippet": "                    GNU AFFERO GENERAL PUBLIC LICENSE                        Version 3, 19 November 2007   Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>  Everyone is permitted t"
+      },
+      {
+        "path": "packages/dataverse/LICENSE",
+        "detected": "Apache-2.0",
+        "size": 11359,
+        "snippet": "                                  Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/     TERMS AND CONDITIONS FOR USE, REPRODUC"
+      },
+      {
+        "path": "packages/theatric/LICENSE",
+        "detected": "Apache-2.0",
+        "size": 11359,
+        "snippet": "                                  Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/     TERMS AND CONDITIONS FOR USE, REPRODUC"
+      },
+      {
+        "path": "packages/core/LICENSE",
+        "detected": "Apache-2.0",
+        "size": 11359,
+        "snippet": "                                  Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/     TERMS AND CONDITIONS FOR USE, REPRODUC"
+      },
+      {
+        "path": "packages/app/LICENSE",
+        "detected": "AGPL",
+        "size": 34273,
+        "snippet": "                    GNU AFFERO GENERAL PUBLIC LICENSE                        Version 3, 19 November 2007  Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/> Everyone is permitted to "
+      },
+      {
+        "path": "packages/playground/LICENSE",
+        "detected": "Apache-2.0",
+        "size": 11359,
+        "snippet": "                                  Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/     TERMS AND CONDITIONS FOR USE, REPRODUC"
+      },
+      {
+        "path": "packages/r3f/LICENSE",
+        "detected": "Apache-2.0",
+        "size": 11359,
+        "snippet": "                                  Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/     TERMS AND CONDITIONS FOR USE, REPRODUC"
+      },
+      {
+        "path": "packages/utils/LICENSE",
+        "detected": "Apache-2.0",
+        "size": 11359,
+        "snippet": "                                  Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/     TERMS AND CONDITIONS FOR USE, REPRODUC"
+      },
+      {
+        "path": "packages/benchmarks/LICENSE",
+        "detected": "Apache-2.0",
+        "size": 11359,
+        "snippet": "                                  Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/     TERMS AND CONDITIONS FOR USE, REPRODUC"
+      },
+      {
+        "path": "packages/dataverse-experiments/LICENSE",
+        "detected": "Apache-2.0",
+        "size": 11359,
+        "snippet": "                                  Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/     TERMS AND CONDITIONS FOR USE, REPRODUC"
+      },
+      {
+        "path": "packages/saaz/LICENSE",
+        "detected": "Apache-2.0",
+        "size": 11359,
+        "snippet": "                                  Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/     TERMS AND CONDITIONS FOR USE, REPRODUC"
+      },
+      {
+        "path": "packages/react/LICENSE",
+        "detected": "Apache-2.0",
+        "size": 11359,
+        "snippet": "                                  Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/     TERMS AND CONDITIONS FOR USE, REPRODUC"
+      },
+      {
+        "path": "packages/browser-bundles/LICENSE",
+        "detected": "UNKNOWN",
+        "size": 136,
+        "snippet": "This is a bundle of @theatre/core and @theatre/studio packages.  See their licenses in their repo: https://github.com/theatre-js/theatre"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "Apache-2.0"
+      },
+      {
+        "path": "packages/studio/package.json",
+        "license": "AGPL-3.0-only"
+      },
+      {
+        "path": "packages/dataverse/package.json",
+        "license": "Apache-2.0"
+      },
+      {
+        "path": "packages/theatric/package.json",
+        "license": "Apache-2.0"
+      },
+      {
+        "path": "packages/core/package.json",
+        "license": "Apache-2.0"
+      },
+      {
+        "path": "packages/playground/package.json",
+        "license": "Apache-2.0"
+      },
+      {
+        "path": "packages/r3f/package.json",
+        "license": "Apache-2.0"
+      },
+      {
+        "path": "packages/utils/package.json",
+        "license": "Apache-2.0"
+      },
+      {
+        "path": "packages/benchmarks/package.json",
+        "license": "Apache-2.0"
+      },
+      {
+        "path": "packages/dataverse-experiments/package.json",
+        "license": "Apache-2.0"
+      },
+      {
+        "path": "packages/saaz/package.json",
+        "license": "Apache-2.0"
+      },
+      {
+        "path": "packages/react/package.json",
+        "license": "Apache-2.0"
+      },
+      {
+        "path": "packages/browser-bundles/package.json",
+        "license": "SEE LICENSE IN LICENSE"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [
+      "examples/dom-cra/.env",
+      "examples/r3f-cra/.env"
+    ],
+    "secret_hits_count": 1,
+    "secret_hits": [
+      {
+        "type": "PRIVATE_KEY_BLOCK",
+        "path": "packages/app/src/envSchema.ts",
+        "line": 17,
+        "redacted": "-----BEGIN...----"
+      }
+    ],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 4,
+    "media_total_kb": 1247.2
+  },
+  {
+    "bucket": "02_scroll_transitions",
+    "repo": "argyleink__transition.css",
+    "verified_spdx": "Apache-2.0",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "Apache-2.0",
+        "size": 11358,
+        "snippet": "                                  Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/     TERMS AND CONDITIONS FOR USE, REPRODUC"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "ISC"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "02_scroll_transitions",
+    "repo": "barbajs__barba",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE.md",
+        "detected": "MIT",
+        "size": 1103,
+        "snippet": "MIT License  Copyright (c) 2024 Luigi De Rosa, Thierry Michel, Xavier Foucrier  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentati"
+      },
+      {
+        "path": "packages/core/LICENSE",
+        "detected": "MIT",
+        "size": 1103,
+        "snippet": "MIT License  Copyright (c) 2024 Luigi De Rosa, Thierry Michel, Xavier Foucrier  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentati"
+      },
+      {
+        "path": "packages/css/LICENSE",
+        "detected": "MIT",
+        "size": 1103,
+        "snippet": "MIT License  Copyright (c) 2024 Luigi De Rosa, Thierry Michel, Xavier Foucrier  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentati"
+      },
+      {
+        "path": "packages/prefetch/LICENSE",
+        "detected": "MIT",
+        "size": 1103,
+        "snippet": "MIT License  Copyright (c) 2024 Luigi De Rosa, Thierry Michel, Xavier Foucrier  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentati"
+      },
+      {
+        "path": "packages/router/LICENSE",
+        "detected": "MIT",
+        "size": 1103,
+        "snippet": "MIT License  Copyright (c) 2024 Luigi De Rosa, Thierry Michel, Xavier Foucrier  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentati"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/core/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/css/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/prefetch/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/router/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "02_scroll_transitions",
+    "repo": "bramus__sda-utilities",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1083,
+        "snippet": "Copyright (c) 2023 Bramus Van Damme - https://www.bram.us/  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Softw"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "02_scroll_transitions",
+    "repo": "bramus__view-transitions-demos",
+    "verified_spdx": "Apache-2.0",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "Apache-2.0",
+        "size": 11358,
+        "snippet": "                                  Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/     TERMS AND CONDITIONS FOR USE, REPRODUC"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 1,
+    "media_total_kb": 2317.2
+  },
+  {
+    "bucket": "02_scroll_transitions",
+    "repo": "codrops__astro-shop-view-transitions",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1103,
+        "snippet": "MIT License  Copyright (c) 2009 - 2023 [Codrops](https://tympanus.net/codrops)  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentati"
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "02_scroll_transitions",
+    "repo": "craftedbygc__taxi",
+    "verified_spdx": "BSD-3-Clause",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE.md",
+        "detected": "BSD-3-Clause",
+        "size": 1519,
+        "snippet": "BSD 3-Clause License  Copyright (c) 2025, Jake Whiteley / Unseen Studio Ltd  Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following "
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "BSD-3-Clause"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 6,
+    "fonts_sample": [
+      {
+        "path": "docs/public/fonts/Inter-Regular.woff2",
+        "size_kb": 96.6
+      },
+      {
+        "path": "docs/public/fonts/Inter-Regular.woff",
+        "size_kb": 130.7
+      },
+      {
+        "path": "docs/public/fonts/NeueMontreal-Regular.woff",
+        "size_kb": 36.6
+      },
+      {
+        "path": "docs/public/fonts/Inter-Bold.woff2",
+        "size_kb": 103.7
+      },
+      {
+        "path": "docs/public/fonts/Inter-Bold.woff",
+        "size_kb": 139.9
+      },
+      {
+        "path": "docs/public/fonts/NeueMontreal-Regular.woff2",
+        "size_kb": 28.4
+      }
+    ],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "02_scroll_transitions",
+    "repo": "darkroomengineering__lenis",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1080,
+        "snippet": "The MIT License  Copyright (c) 2024 darkroom.engineering  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \u201cSoftwar"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "02_scroll_transitions",
+    "repo": "darkroomengineering__tempus",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1080,
+        "snippet": "The MIT License  Copyright (c) 2024 darkroom.engineering  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \u201cSoftwar"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "02_scroll_transitions",
+    "repo": "flackr__scroll-timeline",
+    "verified_spdx": "Apache-2.0",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "Apache-2.0",
+        "size": 11357,
+        "snippet": "                                 Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/     TERMS AND CONDITIONS FOR USE, REPRODUCT"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "Apache-2.0"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "02_scroll_transitions",
+    "repo": "locomotivemtl__locomotive-scroll",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1072,
+        "snippet": "MIT License  Copyright (c) 2026 Locomotive Inc.  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to d"
+      },
+      {
+        "path": "packages/demo/LICENSE",
+        "detected": "MIT",
+        "size": 1077,
+        "snippet": "The MIT License (MIT)  Copyright (c) Locomotive, Inc.  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\")"
+      },
+      {
+        "path": "packages/landing/LICENSE",
+        "detected": "MIT",
+        "size": 1078,
+        "snippet": "The MIT License (MIT)  Copyright (c) Locomotive, Inc.  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\")"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/lib/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 5,
+    "fonts_sample": [
+      {
+        "path": "packages/landing/assets/static/fonts/HelveticaNowDisplay-Medium.woff2",
+        "size_kb": 48.8
+      },
+      {
+        "path": "packages/landing/assets/static/fonts/HelveticaNowDisplay-Regular.woff2",
+        "size_kb": 45.6
+      },
+      {
+        "path": "packages/landing/assets/static/fonts/PPLocomotiveNew-Light.woff2",
+        "size_kb": 65.9
+      },
+      {
+        "path": "packages/docs/static/fonts/HelveticaNowDisplay-Regular.woff2",
+        "size_kb": 40.7
+      },
+      {
+        "path": "packages/docs/static/fonts/PPLocomotiveNew-Light.woff2",
+        "size_kb": 65.7
+      }
+    ],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "02_scroll_transitions",
+    "repo": "swup__swup",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1071,
+        "snippet": "MIT License  Copyright (c) 2017 Georgy Marchuk  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to de"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "03_3d_webgl_webgpu",
+    "repo": "BabylonJS__Babylon.js",
+    "verified_spdx": "Apache-2.0",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "license.md",
+        "detected": "Apache-2.0",
+        "size": 9155,
+        "snippet": "# Apache License 2.0 (Apache)  Apache License Version 2.0, January 2004 <http://www.apache.org/licenses/>  TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION  ## Definitions  \"License\" shall"
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "03_3d_webgl_webgpu",
+    "repo": "VictorZakharov__threejs-nanites",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1072,
+        "snippet": "MIT License  Copyright (c) 2026 Victor Zakharov  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to d"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 2,
+    "media_total_kb": 1134.2
+  },
+  {
+    "bucket": "03_3d_webgl_webgpu",
+    "repo": "ektogamat__threejs-conference",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1083,
+        "snippet": "MIT License  Copyright (c) 2026 Anderson Mancini and Sunag  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Softw"
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 7,
+    "fonts_sample": [
+      {
+        "path": "public/fonts/gloock-latin.woff2",
+        "size_kb": 17.2
+      },
+      {
+        "path": "public/fonts/orbitron-latin.woff2",
+        "size_kb": 11.5
+      },
+      {
+        "path": "public/fonts/gloock-latin-ext.woff2",
+        "size_kb": 8.8
+      },
+      {
+        "path": "public/fonts/gloock-cyrillic-ext.woff2",
+        "size_kb": 1.1
+      },
+      {
+        "path": "public/fonts/phosphor/Phosphor.woff2",
+        "size_kb": 143.9
+      },
+      {
+        "path": "public/fonts/phosphor/Phosphor.ttf",
+        "size_kb": 477.2
+      },
+      {
+        "path": "public/fonts/phosphor/Phosphor.woff",
+        "size_kb": 477.3
+      }
+    ],
+    "media_count": 26,
+    "media_total_kb": 30591.8
+  },
+  {
+    "bucket": "03_3d_webgl_webgpu",
+    "repo": "flo-bit__room",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1093,
+        "snippet": "MIT License Copyright (c) 2025 flo-bit  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in th"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 139,
+    "media_total_kb": 3557.4
+  },
+  {
+    "bucket": "03_3d_webgl_webgpu",
+    "repo": "greggman__twgl.js",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE.md",
+        "detected": "MIT",
+        "size": 1056,
+        "snippet": "Copyright 2019 Gregg Tavares  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software"
+      },
+      {
+        "path": "build/jsdoc-template/LICENSE",
+        "detected": "Apache-2.0",
+        "size": 2529,
+        "snippet": "# License  Minami is free software, licensed under the Apache License, Version 2.0 (the \"License\"). Commercial and non-commercial use are permitted in compliance with the License.  Copyright (c) 2014-"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "build/jsdoc-template/package.json",
+        "license": "Apache-2.0"
+      },
+      {
+        "path": "npm/base/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 2,
+    "media_total_kb": 8339.0
+  },
+  {
+    "bucket": "03_3d_webgl_webgpu",
+    "repo": "martinlaxenaire__curtainsjs",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE.txt",
+        "detected": "MIT",
+        "size": 1081,
+        "snippet": "The MIT License (MIT) Copyright (c) 2018 Martin Laxenaire  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Softwa"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 1,
+    "header_flags_sample": [
+      {
+        "path": "examples/gsap-click-to-fullscreen-gallery/js/gsap.min.js",
+        "match": "Club GreenSock",
+        "context": "//greensock.com/standard-license or for Club GreenSock members, the agreement issued with that membership.  * @aut"
+      }
+    ],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 2,
+    "media_total_kb": 9731.7
+  },
+  {
+    "bucket": "03_3d_webgl_webgpu",
+    "repo": "mrdoob__three.js",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1080,
+        "snippet": "The MIT License  Copyright \u00a9 2010-2026 three.js authors  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software"
+      },
+      {
+        "path": "examples/fonts/LICENSE",
+        "detected": "MIT",
+        "size": 2006,
+        "snippet": "Copyright @ 2004 by MAGENTA Ltd. All Rights Reserved.  Permission is hereby granted, free of charge, to any person obtaining a copy of the fonts accompanying this license (\"Fonts\") and associated docu"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 1,
+    "fonts_sample": [
+      {
+        "path": "examples/fonts/ttf/kenpixel.ttf",
+        "size_kb": 17.6
+      }
+    ],
+    "media_count": 100,
+    "media_total_kb": 187879.3
+  },
+  {
+    "bucket": "03_3d_webgl_webgpu",
+    "repo": "norio__three-stylized-water",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1091,
+        "snippet": "MIT License  Copyright (c) 2025 MatrixRex Copyright (c) 2026 norio  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (th"
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 1,
+    "media_total_kb": 28.5
+  },
+  {
+    "bucket": "03_3d_webgl_webgpu",
+    "repo": "owenyuwono__poseidon",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1067,
+        "snippet": "MIT License  Copyright (c) 2026 owenyuwono  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal i"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "03_3d_webgl_webgpu",
+    "repo": "playcanvas__engine",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1064,
+        "snippet": "Copyright (c) 2011-2026 PlayCanvas Ltd.  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in t"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "examples/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "03_3d_webgl_webgpu",
+    "repo": "regl-project__regl",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1082,
+        "snippet": " The MIT License (MIT)  Copyright (c) 2016 Mikola Lysenko  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Softwa"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 1,
+    "media_total_kb": 3048.0
+  },
+  {
+    "bucket": "03_3d_webgl_webgpu",
+    "repo": "shader-park__shader-park-core",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1068,
+        "snippet": "MIT License  Copyright (c) 2023 shader-park  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal "
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "Apache-2.0"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "03_3d_webgl_webgpu",
+    "repo": "splinetool__r3f-spline",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2022 Spline, Inc.  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "03_3d_webgl_webgpu",
+    "repo": "splinetool__react-spline",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2022 Spline, Inc.  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "03_3d_webgl_webgpu",
+    "repo": "threlte__threlte",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE.md",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2022 Grischa Erbe  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "packages/studio/LICENSE.md",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2022 Grischa Erbe  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "packages/core/LICENSE.md",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2022 Grischa Erbe  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "packages/theatre/LICENSE.md",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2022 Grischa Erbe  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "packages/xr/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2023 Micheal Parks  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to dea"
+      },
+      {
+        "path": "packages/gltf/LICENSE",
+        "detected": "MIT",
+        "size": 1070,
+        "snippet": "MIT License  Copyright (c) 2020 Paul Henschel  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to dea"
+      },
+      {
+        "path": "packages/rapier/LICENSE.md",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2022 Grischa Erbe  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "packages/flex/LICENSE.md",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2022 Grischa Erbe  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "packages/extras/LICENSE.md",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2022 Grischa Erbe  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "packages/studio/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/core/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/theatre/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/xr/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/gltf/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/rapier/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/flex/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/extras/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "03_3d_webgl_webgpu",
+    "repo": "webgpu__webgpu-samples",
+    "verified_spdx": "BSD-3-Clause",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE.txt",
+        "detected": "BSD-3-Clause",
+        "size": 1511,
+        "snippet": "Copyright 2019 WebGPU Samples Contributors  Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:     1. Redist"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "BSD-3-Clause"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 3,
+    "media_total_kb": 5874.0
+  },
+  {
+    "bucket": "04_shaders_postfx",
+    "repo": "FarazzShaikh__THREE-CustomShaderMaterial",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE.md",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2024 Faraz Shaikh  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "package/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 1,
+    "media_total_kb": 395.5
+  },
+  {
+    "bucket": "04_shaders_postfx",
+    "repo": "LerSent001__orb",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1067,
+        "snippet": "MIT License  Copyright (c) 2026 LerSent001  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal i"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "04_shaders_postfx",
+    "repo": "OmarShehata__webgl-outlines",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2021 Omar Shehata  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "threejs-outlines-minimal/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "vertex-welder/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "playcanvas/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "threejs/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 7,
+    "media_total_kb": 4586.4
+  },
+  {
+    "bucket": "04_shaders_postfx",
+    "repo": "PavelDoGreat__WebGL-Fluid-Simulation",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1072,
+        "snippet": "MIT License  Copyright (c) 2017 Pavel Dobryakov  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to d"
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 1,
+    "fonts_sample": [
+      {
+        "path": "iconfont.ttf",
+        "size_kb": 2.0
+      }
+    ],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "04_shaders_postfx",
+    "repo": "amandaghassaei__FluidSimulation",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1072,
+        "snippet": "MIT License  Copyright (c) 2020 Amanda Ghassaei  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to d"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "04_shaders_postfx",
+    "repo": "ashima__webgl-noise",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1145,
+        "snippet": "Copyright (C) 2011 by Ashima Arts (Simplex noise) Copyright (C) 2011-2016 by Stefan Gustavson (Classic noise and others)  Permission is hereby granted, free of charge, to any person obtaining a copy o"
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "04_shaders_postfx",
+    "repo": "gkjohnson__three-gpu-pathtracer",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1072,
+        "snippet": "MIT License  Copyright (c) 2021 Garrett Johnson  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to d"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "04_shaders_postfx",
+    "repo": "gkjohnson__three-mesh-bvh",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1072,
+        "snippet": "MIT License  Copyright (c) 2018 Garrett Johnson  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to d"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 1,
+    "media_total_kb": 2109.8
+  },
+  {
+    "bucket": "04_shaders_postfx",
+    "repo": "gre__gl-react",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1101,
+        "snippet": "The MIT License (MIT) Copyright (c) 2016 - 2017 <renaudeau.gaetan@gmail.com>  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation"
+      },
+      {
+        "path": "packages/gl-react-dom/LICENSE",
+        "detected": "MIT",
+        "size": 1101,
+        "snippet": "The MIT License (MIT) Copyright (c) 2016 - 2017 <renaudeau.gaetan@gmail.com>  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation"
+      },
+      {
+        "path": "packages/gl-react-expo/LICENSE",
+        "detected": "MIT",
+        "size": 1101,
+        "snippet": "The MIT License (MIT) Copyright (c) 2016 - 2017 <renaudeau.gaetan@gmail.com>  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation"
+      },
+      {
+        "path": "packages/gl-react-headless/LICENSE",
+        "detected": "MIT",
+        "size": 1101,
+        "snippet": "The MIT License (MIT) Copyright (c) 2016 - 2017 <renaudeau.gaetan@gmail.com>  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation"
+      },
+      {
+        "path": "packages/gl-react/LICENSE",
+        "detected": "MIT",
+        "size": 1101,
+        "snippet": "The MIT License (MIT) Copyright (c) 2016 - 2017 <renaudeau.gaetan@gmail.com>  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation"
+      },
+      {
+        "path": "packages/gl-react-image/LICENSE",
+        "detected": "MIT",
+        "size": 1101,
+        "snippet": "The MIT License (MIT) Copyright (c) 2016 - 2017 <renaudeau.gaetan@gmail.com>  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation"
+      },
+      {
+        "path": "packages/gl-react-native/LICENSE",
+        "detected": "MIT",
+        "size": 1101,
+        "snippet": "The MIT License (MIT) Copyright (c) 2016 - 2017 <renaudeau.gaetan@gmail.com>  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation"
+      },
+      {
+        "path": "packages/gl-react-blur/LICENSE",
+        "detected": "MIT",
+        "size": 1101,
+        "snippet": "The MIT License (MIT) Copyright (c) 2016 - 2017 <renaudeau.gaetan@gmail.com>  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "examples/next-js/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/gl-react-dom/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/gl-react-expo/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/gl-react-headless/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/gl-react/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/gl-react-image/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/tests/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/gl-react-native/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/gl-react-blur/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 1,
+    "media_total_kb": 6877.0
+  },
+  {
+    "bucket": "04_shaders_postfx",
+    "repo": "paper-design__shaders",
+    "verified_spdx": "Apache-2.0",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "Apache-2.0",
+        "size": 11357,
+        "snippet": "                                 Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/     TERMS AND CONDITIONS FOR USE, REPRODUCT"
+      },
+      {
+        "path": "packages/shaders-react/LICENSE",
+        "detected": "Apache-2.0",
+        "size": 11357,
+        "snippet": "                                 Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/     TERMS AND CONDITIONS FOR USE, REPRODUCT"
+      },
+      {
+        "path": "packages/shaders/LICENSE",
+        "detected": "Apache-2.0",
+        "size": 11357,
+        "snippet": "                                 Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/     TERMS AND CONDITIONS FOR USE, REPRODUCT"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "Apache-2.0"
+      },
+      {
+        "path": "packages/shaders-react/package.json",
+        "license": "Apache-2.0"
+      },
+      {
+        "path": "packages/shaders/package.json",
+        "license": "Apache-2.0"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "04_shaders_postfx",
+    "repo": "patriciogonzalezvivo__glslCanvas",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1129,
+        "snippet": "The MIT License (MIT)  Copyright (c) 2015 Patricio Gonzalez Vivo ( http://www.patriciogonzalezvivo.com )  Permission is hereby granted, free of charge, to any person obtaining a copy of this software "
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "04_shaders_postfx",
+    "repo": "patriciogonzalezvivo__glslEditor",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1129,
+        "snippet": "The MIT License (MIT)  Copyright (c) 2016 Patricio Gonzalez Vivo ( http://www.patriciogonzalezvivo.com )  Permission is hereby granted, free of charge, to any person obtaining a copy of this software "
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "04_shaders_postfx",
+    "repo": "pmndrs__lamina",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1067,
+        "snippet": "MIT License  Copyright (c) 2022 Poimandres  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal i"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "examples/example-configurator/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 2,
+    "media_total_kb": 7250.3
+  },
+  {
+    "bucket": "04_shaders_postfx",
+    "repo": "pmndrs__math",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1070,
+        "snippet": "The MIT License  Copyright \u00a9 2026 Isaac Mason  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to dea"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 2,
+    "fonts_sample": [
+      {
+        "path": "examples/src/assets/fonts/Geist-Variable.woff2",
+        "size_kb": 68.0
+      },
+      {
+        "path": "examples/src/assets/fonts/GeistMono-Variable.woff2",
+        "size_kb": 69.7
+      }
+    ],
+    "media_count": 1,
+    "media_total_kb": 133.4
+  },
+  {
+    "bucket": "04_shaders_postfx",
+    "repo": "pmndrs__three-stdlib",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1072,
+        "snippet": "MIT License  Copyright (c) 2021-2023 Poimandres  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to d"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "04_shaders_postfx",
+    "repo": "protectwise__troika",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1102,
+        "snippet": "MIT License  Copyright (c) 2019 ProtectWise Copyright (c) 2021 Jason Johnston  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentatio"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/troika-flex-layout/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/troika-core/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/troika-3d-text/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/troika-3d-ui/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/troika-2d/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/troika-examples/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/troika-3d/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/troika-three-text/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/troika-three-utils/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/troika-animation/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/troika-xr/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/three-instanced-uniforms-mesh/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/troika-worker-utils/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "04_shaders_postfx",
+    "repo": "takram-design-engineering__three-geospatial",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1081,
+        "snippet": "The MIT License (MIT)  Copyright (c) 2024 Shota Matsuda  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software"
+      },
+      {
+        "path": "packages/core/LICENSE",
+        "detected": "MIT",
+        "size": 1739,
+        "snippet": "The MIT License (MIT)  Copyright (c) 2024 Shota Matsuda  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software"
+      },
+      {
+        "path": "packages/clouds/LICENSE",
+        "detected": "MIT",
+        "size": 7136,
+        "snippet": "The MIT License (MIT)  Copyright (c) 2024 Shota Matsuda  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software"
+      },
+      {
+        "path": "packages/atmosphere/LICENSE",
+        "detected": "MIT",
+        "size": 15451,
+        "snippet": "The MIT License (MIT)  Copyright (c) 2024 Shota Matsuda  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software"
+      },
+      {
+        "path": "packages/effects/LICENSE",
+        "detected": "MIT",
+        "size": 1081,
+        "snippet": "The MIT License (MIT)  Copyright (c) 2024 Shota Matsuda  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/core/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/clouds/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/atmosphere/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/effects/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 14,
+    "media_total_kb": 1.4
+  },
+  {
+    "bucket": "04_shaders_postfx",
+    "repo": "yomotsu__camera-controls",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1065,
+        "snippet": "MIT License  Copyright (c) 2017 @yomotsu  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in "
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 1,
+    "media_total_kb": 364.4
+  },
+  {
+    "bucket": "05_dataviz_maps",
+    "repo": "apache__echarts",
+    "verified_spdx": "Apache-2.0",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "Apache-2.0",
+        "size": 11990,
+        "snippet": "                                  Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/     TERMS AND CONDITIONS FOR USE, REPRODUC"
+      },
+      {
+        "path": "licenses/LICENSE-d3",
+        "detected": "BSD-3-Clause",
+        "size": 1475,
+        "snippet": "Copyright 2010-2016 Mike Bostock All rights reserved.  Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:  *"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "Apache-2.0"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "05_dataviz_maps",
+    "repo": "chartjs__Chart.js",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE.md",
+        "detected": "MIT",
+        "size": 1093,
+        "snippet": "The MIT License (MIT)  Copyright (c) 2014-2024 Chart.js Contributors  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files ("
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "docs/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "docs/.vitepress/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "05_dataviz_maps",
+    "repo": "cytoscape__cytoscape.js",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1074,
+        "snippet": "Copyright (c) 2016-2024, The Cytoscape Consortium.  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \u201cSoftware\u201d), t"
+      },
+      {
+        "path": "license-update.mjs",
+        "detected": "MIT",
+        "size": 1408,
+        "snippet": "import fs from 'fs'; import path from 'path';  import { fileURLToPath } from 'url'; import { dirname } from 'path';  const __filename = fileURLToPath(import.meta.url); const __dirname = dirname(__file"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 5,
+    "fonts_sample": [
+      {
+        "path": "documentation/font/FontAwesome.otf",
+        "size_kb": 122.1
+      },
+      {
+        "path": "documentation/font/fontawesome-webfont.woff2",
+        "size_kb": 70.2
+      },
+      {
+        "path": "documentation/font/fontawesome-webfont.ttf",
+        "size_kb": 149.2
+      },
+      {
+        "path": "documentation/font/fontawesome-webfont.woff",
+        "size_kb": 88.3
+      },
+      {
+        "path": "documentation/font/fontawesome-webfont.eot",
+        "size_kb": 74.7
+      }
+    ],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "05_dataviz_maps",
+    "repo": "d3__d3",
+    "verified_spdx": "UNKNOWN",
+    "spdx_allowed": false,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "UNKNOWN",
+        "size": 731,
+        "snippet": "Copyright 2010-2026 Mike Bostock  Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted, provided that the above copyright notice and t"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "ISC"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "05_dataviz_maps",
+    "repo": "d3__d3-force",
+    "verified_spdx": "UNKNOWN",
+    "spdx_allowed": false,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "UNKNOWN",
+        "size": 731,
+        "snippet": "Copyright 2010-2026 Mike Bostock  Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted, provided that the above copyright notice and t"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "ISC"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "05_dataviz_maps",
+    "repo": "d3__d3-geo",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1857,
+        "snippet": "Copyright 2010-2026 Mike Bostock  Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted, provided that the above copyright notice and t"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "ISC"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "05_dataviz_maps",
+    "repo": "d3__d3-transition",
+    "verified_spdx": "UNKNOWN",
+    "spdx_allowed": false,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "UNKNOWN",
+        "size": 731,
+        "snippet": "Copyright 2010-2026 Mike Bostock  Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted, provided that the above copyright notice and t"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "ISC"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "05_dataviz_maps",
+    "repo": "ecomfe__echarts-gl",
+    "verified_spdx": "BSD-3-Clause",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "BSD-3-Clause",
+        "size": 1510,
+        "snippet": "BSD 3-Clause License  Copyright (c) 2017, Baidu Inc. All rights reserved.  Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following co"
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 3,
+    "media_total_kb": 1175.3
+  },
+  {
+    "bucket": "05_dataviz_maps",
+    "repo": "jacomyal__sigma.js",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE.txt",
+        "detected": "MIT",
+        "size": 1120,
+        "snippet": "Copyright (C) 2012-2026, Alexis Jacomy, Guillaume Plique, Beno\u00eet Simard https://www.sigmajs.org  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and assoc"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "packages/layer-leaflet/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/layer-maplibre/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/node-piechart/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/export-image/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/template/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/utils/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/sigma/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/node-image/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/layer-webgl/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/node-border/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/layout-fa2-gpu/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 7,
+    "fonts_sample": [
+      {
+        "path": "packages/website/public/fonts/hauora/Hauora-Bold.woff2",
+        "size_kb": 47.3
+      },
+      {
+        "path": "packages/website/public/fonts/hauora/Hauora-Medium.woff2",
+        "size_kb": 47.1
+      },
+      {
+        "path": "packages/website/public/fonts/public-sans/PublicSans-LightItalic.woff2",
+        "size_kb": 32.1
+      },
+      {
+        "path": "packages/website/public/fonts/public-sans/PublicSans-SemiBold.woff2",
+        "size_kb": 31.8
+      },
+      {
+        "path": "packages/website/public/fonts/public-sans/PublicSans-SemiBoldItalic.woff2",
+        "size_kb": 32.3
+      },
+      {
+        "path": "packages/website/public/fonts/public-sans/PublicSans-Regular.woff2",
+        "size_kb": 31.8
+      },
+      {
+        "path": "packages/website/public/fonts/cascadia/CascadiaCode.woff2",
+        "size_kb": 196.4
+      }
+    ],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "05_dataviz_maps",
+    "repo": "leeoniya__uPlot",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1078,
+        "snippet": "The MIT License (MIT)  Copyright (c) 2022 Leon Sorokin  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\""
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "05_dataviz_maps",
+    "repo": "maplibre__maplibre-gl-js",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE.txt",
+        "detected": "MIT",
+        "size": 5984,
+        "snippet": "Copyright (c) 2023, MapLibre contributors  All rights reserved.  Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions a"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "BSD-3-Clause"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "05_dataviz_maps",
+    "repo": "mhkeller__layercake",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1081,
+        "snippet": "The MIT License (MIT)  Copyright (c) 2024 Michael Keller  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Softwar"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "05_dataviz_maps",
+    "repo": "observablehq__plot",
+    "verified_spdx": "UNKNOWN",
+    "spdx_allowed": false,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "UNKNOWN",
+        "size": 735,
+        "snippet": "Copyright 2020-2025 Observable, Inc.  Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted, provided that the above copyright notice a"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "ISC"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "05_dataviz_maps",
+    "repo": "opengeos__GeoLibre",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1068,
+        "snippet": "MIT License  Copyright (c) 2026 Qiusheng Wu  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal "
+      },
+      {
+        "path": "python/LICENSE",
+        "detected": "MIT",
+        "size": 1068,
+        "snippet": "MIT License  Copyright (c) 2026 Qiusheng Wu  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal "
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "packages/core/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/embed/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/map/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/geolibre-layer-limiter/package.json",
+        "license": "Apache-2.0"
+      }
+    ],
+    "header_flags_count": 1,
+    "header_flags_sample": [
+      {
+        "path": "apps/geolibre-desktop/src/lib/detection-models.ts",
+        "match": "AGPL-3",
+        "context": "the YOLOv5/v8 weights themselves  * are AGPL-3.0 from Ultralytics. We link and download at runtime rather "
+      }
+    ],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 5,
+    "secret_hits": [
+      {
+        "type": "AWS_ACCESS_KEY",
+        "path": "tests/issue-report.test.ts",
+        "line": 59,
+        "redacted": "AKIAABCDEF...MNOP"
+      },
+      {
+        "type": "GITHUB_TOKEN",
+        "path": "tests/issue-report.test.ts",
+        "line": 58,
+        "redacted": "ghp_abcdef...6789"
+      },
+      {
+        "type": "GOOGLE_API_KEY",
+        "path": "tests/issue-report.test.ts",
+        "line": 60,
+        "redacted": "AIzaSyA123...stuv"
+      },
+      {
+        "type": "OPENAI_KEY",
+        "path": "tests/issue-report.test.ts",
+        "line": 61,
+        "redacted": "sk-abcdefg...2345"
+      },
+      {
+        "type": "MAPBOX_PUBLIC",
+        "path": "tests/issue-report.test.ts",
+        "line": 56,
+        "redacted": "pk.eyJ1Ijo...EifQ"
+      }
+    ],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "05_dataviz_maps",
+    "repo": "sakitam-fdd__wind-layer",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 5197,
+        "snippet": "The MIT License (MIT)  Copyright (c) 2017 sakitam-fdd  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\")"
+      },
+      {
+        "path": "packages/worker-fetch/LICENSE",
+        "detected": "MIT",
+        "size": 1065,
+        "snippet": "MIT License  Copyright (c) 2017 Photopea  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in "
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/gl-core/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/core/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/maplibre-gl/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/ol/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/mapbox-gl/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/bmap/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/worker-fetch/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/ol5/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/rbush/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/maptalks/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/leaflet/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/particles-poc/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/amap/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/openlayers/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 21,
+    "secret_hits": [
+      {
+        "type": "MAPBOX_PUBLIC",
+        "path": "playground/src/mapbox.ts",
+        "line": 6,
+        "redacted": "pk.eyJ1Ijo...NCJ9"
+      },
+      {
+        "type": "MAPBOX_PUBLIC",
+        "path": "docs/playgrounds/mapbox-gl/colorize-image.vue",
+        "line": 26,
+        "redacted": "pk.eyJ1Ijo...NCJ9"
+      },
+      {
+        "type": "MAPBOX_PUBLIC",
+        "path": "docs/playgrounds/mapbox-gl/index.vue",
+        "line": 32,
+        "redacted": "pk.eyJ1Ijo...NCJ9"
+      },
+      {
+        "type": "MAPBOX_PUBLIC",
+        "path": "docs/playgrounds/mapbox-gl/arrow-tile.vue",
+        "line": 26,
+        "redacted": "pk.eyJ1Ijo...NCJ9"
+      },
+      {
+        "type": "MAPBOX_PUBLIC",
+        "path": "docs/playgrounds/mapbox-gl/arrow-image.vue",
+        "line": 27,
+        "redacted": "pk.eyJ1Ijo...NCJ9"
+      },
+      {
+        "type": "MAPBOX_PUBLIC",
+        "path": "docs/playgrounds/mapbox-gl/raster.vue",
+        "line": 21,
+        "redacted": "pk.eyJ1Ijo...NCJ9"
+      },
+      {
+        "type": "MAPBOX_PUBLIC",
+        "path": "docs/playgrounds/mapbox-gl/particles-image.vue",
+        "line": 27,
+        "redacted": "pk.eyJ1Ijo...NCJ9"
+      },
+      {
+        "type": "MAPBOX_PUBLIC",
+        "path": "docs/playgrounds/mapbox-gl/colorize-tile.vue",
+        "line": 21,
+        "redacted": "pk.eyJ1Ijo...NCJ9"
+      },
+      {
+        "type": "MAPBOX_PUBLIC",
+        "path": "docs/playgrounds/mapbox-gl/particles-tile.vue",
+        "line": 26,
+        "redacted": "pk.eyJ1Ijo...NCJ9"
+      },
+      {
+        "type": "MAPBOX_PUBLIC",
+        "path": "examples/wind-arrow-animate.html",
+        "line": 33,
+        "redacted": "pk.eyJ1Ijo...NCJ9"
+      }
+    ],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 6,
+    "media_total_kb": 58451.5
+  },
+  {
+    "bucket": "05_dataviz_maps",
+    "repo": "vasturiano__3d-force-graph",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1072,
+        "snippet": "MIT License  Copyright (c) 2017 Vasco Asturiano  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to d"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "05_dataviz_maps",
+    "repo": "vasturiano__force-graph",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1072,
+        "snippet": "MIT License  Copyright (c) 2018 Vasco Asturiano  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to d"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "05_dataviz_maps",
+    "repo": "vasturiano__globe.gl",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1072,
+        "snippet": "MIT License  Copyright (c) 2019 Vasco Asturiano  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to d"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "05_dataviz_maps",
+    "repo": "vega__vega",
+    "verified_spdx": "BSD-3-Clause",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "BSD-3-Clause",
+        "size": 1533,
+        "snippet": "Copyright (c) 2015-2023, University of Washington Interactive Data Lab All rights reserved.  Redistribution and use in source and binary forms, with or without modification, are permitted provided tha"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-util/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-scale/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-projection-extended/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-projection/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-hierarchy/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-expression/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-regression/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-event-selector/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-scenegraph/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-view-transforms/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-label/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-crossfilter/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-schema/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-canvas/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-typings/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-geo/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-runtime/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-format/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-transforms/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-cli/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-loader/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-view/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-functions/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-parser/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-voronoi/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-encode/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-time/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-dataflow/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-selections/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-wordcloud/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-statistics/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-interpreter/package.json",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "path": "packages/vega-force/package.json",
+        "license": "BSD-3-Clause"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "05_dataviz_maps",
+    "repo": "visgl__deck.gl",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1055,
+        "snippet": "Copyright Vis.gl contributors.  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Softwa"
+      },
+      {
+        "path": "modules/react/LICENSE",
+        "detected": "MIT",
+        "size": 1101,
+        "snippet": "Copyright Vis.gl contributors. Copyright Deckgl Fiber Renderer contributors.  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "examples/playground/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "examples/layer-browser/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "examples/gallery/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "examples/basemap-browser/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "examples/pydeck/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "modules/test-utils/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "modules/core/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "modules/layers/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "modules/jupyter-widget/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "modules/arcgis/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "modules/maplibre/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "modules/google-maps/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "modules/geo-layers/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "modules/extensions/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "modules/carto/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "modules/json/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "modules/mapbox/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "modules/aggregation-layers/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "modules/main/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "modules/mesh-layers/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "modules/react/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "modules/widgets/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "modules/proposals/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "06_2d_canvas_creative",
+    "repo": "javierbyte__pintr",
+    "verified_spdx": "BSD-3-Clause",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "BSD-3-Clause",
+        "size": 1520,
+        "snippet": "BSD 3-Clause License  Copyright (c) 2019, Javier B\u00f3rquez All rights reserved.  Redistribution and use in source and binary forms, with or without modification, are permitted provided that the followin"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "BSD-3-Clause"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 2,
+    "fonts_sample": [
+      {
+        "path": "public/fonts/Brutalita-Regular.woff2",
+        "size_kb": 3.6
+      },
+      {
+        "path": "public/fonts/Brutalita-Medium.woff2",
+        "size_kb": 3.6
+      }
+    ],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "06_2d_canvas_creative",
+    "repo": "jonobr1__two.js",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1090,
+        "snippet": "MIT License  Copyright (c) 2012 - 2025 @jonobr1 / http://jono.fyi  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "tests/typescript/package.json",
+        "license": "ISC"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "06_2d_canvas_creative",
+    "repo": "konvajs__konva",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1172,
+        "snippet": "MIT License  Original work Copyright (C) 2011 - 2013 by Eric Rowell (KineticJS) Modified work Copyright (C) 2014 - present by Anton Lavrenov (Konva)  Permission is hereby granted, free of charge, to a"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "06_2d_canvas_creative",
+    "repo": "mattdesl__canvas-sketch",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE.md",
+        "detected": "MIT",
+        "size": 1083,
+        "snippet": "The MIT License (MIT) Copyright (c) 2017 Matt DesLauriers  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Softwa"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "06_2d_canvas_creative",
+    "repo": "mattdesl__canvas-sketch-util",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE.md",
+        "detected": "MIT",
+        "size": 1083,
+        "snippet": "The MIT License (MIT) Copyright (c) 2017 Matt DesLauriers  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Softwa"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "06_2d_canvas_creative",
+    "repo": "paperjs__paper.js",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE.txt",
+        "detected": "MIT",
+        "size": 1172,
+        "snippet": "Copyright (c) 2011 - 2020, J\u00fcrg Lehni & Jonathan Puckey http://juerglehni.com/ & https://puckey.studio/ All rights reserved.  The MIT License (MIT)  Permission is hereby granted, free of charge, to an"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/paper-jsdom-canvas/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/paper-jsdom/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 1,
+    "fonts_sample": [
+      {
+        "path": "test/assets/fonts/Inter-Regular.ttf",
+        "size_kb": 72.7
+      }
+    ],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "06_2d_canvas_creative",
+    "repo": "pixijs__filters",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1092,
+        "snippet": "The MIT License  Copyright (c) 2013-2025 Mathew Groves, Chad Engler  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (t"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "06_2d_canvas_creative",
+    "repo": "pixijs__pixijs",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1092,
+        "snippet": "The MIT License  Copyright (c) 2013-2023 Mathew Groves, Chad Engler  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (t"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 13,
+    "fonts_sample": [
+      {
+        "path": "tests/utils/assets/fonts/outfit.woff2",
+        "size_kb": 34.3
+      },
+      {
+        "path": "tests/utils/assets/fonts/Herborn.ttf",
+        "size_kb": 44.8
+      },
+      {
+        "path": "tests/utils/assets/fonts/url with space.ttf",
+        "size_kb": 1.3
+      },
+      {
+        "path": "tests/visual/assets/fonts/outfit.woff2",
+        "size_kb": 34.3
+      },
+      {
+        "path": "tests/visual/assets/fonts/Crosterian.woff2",
+        "size_kb": 23.5
+      },
+      {
+        "path": "tests/visual/assets/fonts/Herborn.ttf",
+        "size_kb": 44.8
+      },
+      {
+        "path": "tests/visual/assets/fonts/msdf/pinyon/PinyonScript-Regular.ttf",
+        "size_kb": 145.5
+      },
+      {
+        "path": "examples/assets/webfont-loader/Crosterian.woff2",
+        "size_kb": 23.5
+      },
+      {
+        "path": "examples/assets/webfont-loader/Dotrice-Regular.woff",
+        "size_kb": 9.0
+      },
+      {
+        "path": "examples/assets/webfont-loader/PixelifySans.ttf",
+        "size_kb": 76.5
+      }
+    ],
+    "media_count": 4,
+    "media_total_kb": 3440.8
+  },
+  {
+    "bucket": "06_2d_canvas_creative",
+    "repo": "rough-stuff__rough",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1068,
+        "snippet": "MIT License  Copyright (c) 2019 Preet Shihn  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal "
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "06_2d_canvas_creative",
+    "repo": "tsparticles__tsparticles",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "plugins/move/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "plugins/responsive/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "plugins/trail/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "plugins/canvasMask/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "plugins/manualParticles/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "plugins/infection/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "plugins/motion/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "plugins/interactivity/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "plugins/sounds/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "plugins/blend/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "plugins/absorbers/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "plugins/polygonMask/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "plugins/poisson/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "plugins/backgroundMask/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "plugins/zoom/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "plugins/emitters/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "plugins/themes/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "engine/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "bundles/full/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "bundles/pjs/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "bundles/ribbons/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "bundles/fireworks/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "bundles/basic/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "bundles/all/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "bundles/particles/LICENSE",
+        "detected": "MIT",
+        "size": 1070,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "bundles/confetti/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      },
+      {
+        "path": "bundles/slim/LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Matteo Bruni  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "plugins/move/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "plugins/responsive/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "plugins/trail/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "plugins/canvasMask/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "plugins/manualParticles/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "plugins/infection/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "plugins/motion/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "plugins/interactivity/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "plugins/sounds/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "plugins/blend/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "plugins/absorbers/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "plugins/polygonMask/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "plugins/poisson/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "plugins/backgroundMask/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "plugins/zoom/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "plugins/emitters/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "plugins/themes/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "engine/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "bundles/full/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "bundles/pjs/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "bundles/ribbons/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "bundles/fireworks/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "bundles/basic/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "bundles/all/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "bundles/particles/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "bundles/confetti/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "bundles/slim/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "06_2d_canvas_creative",
+    "repo": "williamngan__pts",
+    "verified_spdx": "Apache-2.0",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "Apache-2.0",
+        "size": 11357,
+        "snippet": "                                 Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/     TERMS AND CONDITIONS FOR USE, REPRODUCT"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "Apache-2.0"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 7,
+    "media_total_kb": 5962.1
+  },
+  {
+    "bucket": "07_physics_math",
+    "repo": "d3__d3-ease",
+    "verified_spdx": "BSD-3-Clause",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "BSD-3-Clause",
+        "size": 1504,
+        "snippet": "Copyright 2010-2026 Mike Bostock Copyright 2001 Robert Penner All rights reserved.  Redistribution and use in source and binary forms, with or without modification, are permitted provided that the fol"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "BSD-3-Clause"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "07_physics_math",
+    "repo": "darkroomengineering__elastica",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1080,
+        "snippet": "The MIT License  Copyright (c) 2024 darkroom.engineering  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \u201cSoftwar"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "ISC"
+      },
+      {
+        "path": "website/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 1,
+    "fonts_sample": [
+      {
+        "path": "website/public/fonts/ServerMono/ServerMono-Regular.woff2",
+        "size_kb": 24.2
+      }
+    ],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "07_physics_math",
+    "repo": "dimforge__rapier.js",
+    "verified_spdx": "Apache-2.0",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "Apache-2.0",
+        "size": 11343,
+        "snippet": "                                 Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/     TERMS AND CONDITIONS FOR USE, REPRODUCT"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "testbed2d/package.json",
+        "license": "Apache-2.0"
+      },
+      {
+        "path": "testbed3d/package.json",
+        "license": "Apache-2.0"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 1,
+    "media_total_kb": 59.4
+  },
+  {
+    "bucket": "07_physics_math",
+    "repo": "isaac-mason__crashcat",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1070,
+        "snippet": "The MIT License  Copyright \u00a9 2026 Isaac Mason  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to dea"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 11,
+    "media_total_kb": 25608.7
+  },
+  {
+    "bucket": "07_physics_math",
+    "repo": "jwagner__simplex-noise.js",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2018 Jonas Wagner  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "07_physics_math",
+    "repo": "liabru__matter-js",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1092,
+        "snippet": "The MIT License (MIT)  Copyright (c) Liam Brummitt and contributors.  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files ("
+      },
+      {
+        "path": "src/module/license.js",
+        "detected": "MIT",
+        "size": 1163,
+        "snippet": "/**  * The MIT License (MIT)  *   * Copyright (c) Liam Brummitt and contributors.  *   * Permission is hereby granted, free of charge, to any person obtaining a copy  * of this software and associated"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "07_physics_math",
+    "repo": "myphysicslab__myphysicslab",
+    "verified_spdx": "Apache-2.0",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "Apache-2.0",
+        "size": 10173,
+        "snippet": "                                 Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/     TERMS AND CONDITIONS FOR USE, REPRODUCT"
+      },
+      {
+        "path": "src/images/license-fatcow.txt",
+        "detected": "ALL_RIGHTS_RESERVED",
+        "size": 2108,
+        "snippet": "\ufeffFree FatCow-Farm Fresh Icons http://www.fatcow.com/free-icons  FatCow Farm-Fresh final release (3926 icons, 5 parts): - fatcow-hosting-icons-3.9.2.zip default (10.9 Mb) - fatcow-hosting-icons-3.9.2-c"
+      },
+      {
+        "path": "src/images/license-kenney.txt",
+        "detected": "UNKNOWN",
+        "size": 617,
+        "snippet": " ###############################################################################  \tGame icon pack by Kenney Vleugels (www.kenney.nl)  \t\t\t------------------------------  \t\t\t        License (CC0) \t     "
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 1,
+    "media_total_kb": 18.2
+  },
+  {
+    "bucket": "07_physics_math",
+    "repo": "piqnt__planck.js",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE.txt",
+        "detected": "MIT",
+        "size": 1078,
+        "snippet": "The MIT License Copyright (c) Erin Catto, Ali Shakiba  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\")"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "07_physics_math",
+    "repo": "pmndrs__cannon-es",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1125,
+        "snippet": "/*  * Copyright (c) 2015 cannon.js Authors  *  * Permission is hereby granted, free of charge, to any person  * obtaining a copy of this software and associated documentation  * files (the \"Software\")"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "07_physics_math",
+    "repo": "pmndrs__react-three-rapier",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1067,
+        "snippet": "MIT License  Copyright (c) 2022 Poimandres  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal i"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "demo/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/react-three-rapier-addons/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 6,
+    "media_total_kb": 69.1
+  },
+  {
+    "bucket": "07_physics_math",
+    "repo": "subprotocol__verlet-js",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1098,
+        "snippet": "Copyright 2013 Sub Protocol and other contributors http://subprotocol.com/  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation f"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "BSD-3-Clause"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "08_vector_rive_svg_type",
+    "repo": "LottieFiles__dotlottie-web",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1072,
+        "snippet": "MIT License  Copyright (c) 2023 LottieFiles.com  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to d"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "examples/solid/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "examples/web-node/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/svelte/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/web/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/vue/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/wc/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/solid/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "packages/react/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 3,
+    "fonts_sample": [
+      {
+        "path": "fixtures/fonts/Type-Tones - Arboria-Black.woff",
+        "size_kb": 36.6
+      },
+      {
+        "path": "fixtures/fonts/Type-Tones - Arboria-Bold.woff",
+        "size_kb": 37.1
+      },
+      {
+        "path": "fixtures/fonts/Impact.ttf",
+        "size_kb": 135.2
+      }
+    ],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "08_vector_rive_svg_type",
+    "repo": "airbnb__lottie-web",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE.md",
+        "detected": "MIT",
+        "size": 1075,
+        "snippet": "The MIT License (MIT)  Copyright (c) 2015 Bodymovin  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), "
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "08_vector_rive_svg_type",
+    "repo": "bradley__Blotter",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "license.txt",
+        "detected": "MIT",
+        "size": 1469,
+        "snippet": "/*! // \u2588\u2588\u2588   \u2588    \u2588\u2588\u2588\u2588\u2584    \u2584\u2584\u2584\u2584\u2580 \u2584\u2584\u2584\u2584\u2580 \u2584\u2588\u2588\u2588\u2584   \u2588\u2584\u2584\u2584\u2584 // \u2588  \u2588  \u2588    \u2588   \u2588 \u2580\u2580\u2580 \u2588 \u2580\u2580\u2580 \u2588    \u2588\u2580   \u2580  \u2588  \u2584\u2580 // \u2588 \u2580 \u2584 \u2588    \u2588   \u2588     \u2588     \u2588    \u2588\u2588\u2584\u2584    \u2588\u2580\u2580\u258c // \u2588  \u2584\u2580 \u2588\u2588\u2588\u2584 \u2580\u2588\u2588\u2588\u2588    \u2588     \u2588     \u2588\u2584   \u2584\u2580 \u2588  \u2588 //"
+      },
+      {
+        "path": "third_party/request_animation_frame/LICENSE",
+        "detected": "MIT",
+        "size": 11,
+        "snippet": "MIT license"
+      },
+      {
+        "path": "third_party/event_emitter/UNLICENSE",
+        "detected": "Unlicense",
+        "size": 1210,
+        "snippet": "This is free and unencumbered software released into the public domain.  Anyone is free to copy, modify, publish, use, compile, sell, or distribute this software, either in source code form or as a co"
+      },
+      {
+        "path": "third_party/bin-packing/LICENSE",
+        "detected": "MIT",
+        "size": 1119,
+        "snippet": "The MIT License  Copyright (c) 2011, 2012, 2013, 2014, 2015, 2016 Jake Gordon and contributors  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associ"
+      },
+      {
+        "path": "third_party/set_immediate/LICENSE",
+        "detected": "MIT",
+        "size": 1102,
+        "snippet": "Copyright (c) 2012 Barnesandnoble.com, llc, Donavon West, and Domenic Denicola  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentati"
+      },
+      {
+        "path": "third_party/underscore/LICENSE",
+        "detected": "MIT",
+        "size": 1116,
+        "snippet": "Copyright (c) 2009-2016 Jeremy Ashkenas, DocumentCloud and Investigative Reporters & Editors  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associat"
+      },
+      {
+        "path": "third_party/three/LICENSE",
+        "detected": "MIT",
+        "size": 1079,
+        "snippet": "The MIT License  Copyright \u00a9 2010-2016 three.js authors  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "08_vector_rive_svg_type",
+    "repo": "codrops__CircularTextEffect",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1103,
+        "snippet": "MIT License  Copyright (c) 2009 - 2021 [Codrops](https://tympanus.net/codrops)  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentati"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "08_vector_rive_svg_type",
+    "repo": "codrops__DistortedLinkEffects",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Manoela Ilic  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "08_vector_rive_svg_type",
+    "repo": "codrops__DistortedMenuLinkEffects",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2020 Manoela Ilic  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "08_vector_rive_svg_type",
+    "repo": "codrops__GooeyTextHoverEffect",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1103,
+        "snippet": "MIT License  Copyright (c) 2009 - 2020 [Codrops](https://tympanus.net/codrops)  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentati"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "08_vector_rive_svg_type",
+    "repo": "codrops__OnScrollTypographyAnimations",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1103,
+        "snippet": "MIT License  Copyright (c) 2009 - 2022 [Codrops](https://tympanus.net/codrops)  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentati"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 2,
+    "header_flags_sample": [
+      {
+        "path": "dist/index.b5e7c14d.js",
+        "match": "Club GreenSock",
+        "context": "reensock.com/standard-license or for  * Club GreenSock members, the agreement issued with that membership.  * @aut"
+      },
+      {
+        "path": "dist/index.e9a2d1b4.js",
+        "match": "Club GreenSock",
+        "context": "reensock.com/standard-license or for  * Club GreenSock members, the agreement issued with that membership.  * @aut"
+      }
+    ],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "08_vector_rive_svg_type",
+    "repo": "codrops__ScrollBlurTypography",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1103,
+        "snippet": "MIT License  Copyright (c) 2009 - 2024 [Codrops](https://tympanus.net/codrops)  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentati"
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "08_vector_rive_svg_type",
+    "repo": "maxwellito__vivus",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1072,
+        "snippet": "The MIT License (MIT)  Copyright (c) maxwellito  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to d"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "08_vector_rive_svg_type",
+    "repo": "mjohnsullivan__rive-by-example",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1070,
+        "snippet": "MIT License  Copyright (c) 2020 Matt Sullivan  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to dea"
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "08_vector_rive_svg_type",
+    "repo": "opentypejs__opentype.js",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1085,
+        "snippet": "The MIT License (MIT)  Copyright (c) 2020 Frederik De Bleser  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Sof"
+      },
+      {
+        "path": "test/fonts/LICENSE",
+        "detected": "Apache-2.0",
+        "size": 4485,
+        "snippet": "AbrilFatface-Regular.otf     Copyright (c) 2011, Copyright (c) 2011, TypeTogether (www.type-together.com info@type-together.com), with Reserved Font Names \u201cAbril\u201d and \u201cAbril Fatface\u201d     SIL Open Font"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 46,
+    "fonts_sample": [
+      {
+        "path": "test/fonts/HintingMutualRecursion.ttf",
+        "size_kb": 0.7
+      },
+      {
+        "path": "test/fonts/TestSVGmultiGlyphs.otf",
+        "size_kb": 10.6
+      },
+      {
+        "path": "test/fonts/source-gen.otf",
+        "size_kb": 203.0
+      },
+      {
+        "path": "test/fonts/TestGVAR-Composite-0.ttf",
+        "size_kb": 3.5
+      },
+      {
+        "path": "test/fonts/OpenMojiCOLRv0-subset.otf",
+        "size_kb": 386.2
+      },
+      {
+        "path": "test/fonts/TestItalicSwitch.ttf",
+        "size_kb": 103.6
+      },
+      {
+        "path": "test/fonts/TestCMAPMacTurkish.ttf",
+        "size_kb": 19.2
+      },
+      {
+        "path": "test/fonts/TestCMAP14.otf",
+        "size_kb": 1.6
+      },
+      {
+        "path": "test/fonts/Scheherazade-Bold.ttf",
+        "size_kb": 534.9
+      },
+      {
+        "path": "test/fonts/circular-composite.ttf",
+        "size_kb": 0.7
+      }
+    ],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "08_vector_rive_svg_type",
+    "repo": "rive-app__rive-react",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1061,
+        "snippet": "MIT License  Copyright (c) 2021 Rive  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the "
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "npm/react-canvas-lite/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "npm/react-canvas/package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "npm/react-webgl2/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 1,
+    "fonts_sample": [
+      {
+        "path": "examples/public/NotoSansArabic-VariableFont_wdth,wght.ttf",
+        "size_kb": 823.2
+      }
+    ],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "08_vector_rive_svg_type",
+    "repo": "rive-app__rive-wasm",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1066,
+        "snippet": "MIT License  Copyright (c) 2020-2021 Rive  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "js/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 1,
+    "fonts_sample": [
+      {
+        "path": "js/examples/_frameworks/vite_canvas_centered/NotoSansArabic-VariableFont_wdth,wght.ttf",
+        "size_kb": 823.2
+      }
+    ],
+    "media_count": 16,
+    "media_total_kb": 8258.9
+  },
+  {
+    "bucket": "08_vector_rive_svg_type",
+    "repo": "veltman__flubber",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1069,
+        "snippet": "MIT License  Copyright (c) 2017 Noah Veltman  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "09_audio_reactive",
+    "repo": "Tonejs__Tone.js",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE.md",
+        "detected": "MIT",
+        "size": 1072,
+        "snippet": "MIT License  Copyright (c) 2014-2025 Yotam Mann  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to d"
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 67,
+    "media_total_kb": 7111.6
+  },
+  {
+    "bucket": "09_audio_reactive",
+    "repo": "goldfire__howler.js",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE.md",
+        "detected": "MIT",
+        "size": 1088,
+        "snippet": "Copyright (c) 2013-2020 James Simpson and GoldFire Studios, Inc.  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 15,
+    "media_total_kb": 32073.7
+  },
+  {
+    "bucket": "09_audio_reactive",
+    "repo": "jberg__butterchurn",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1073,
+        "snippet": "MIT License  Copyright (c) 2013-2018 Jordan Berg  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to "
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "09_audio_reactive",
+    "repo": "mdn__voice-change-o-matic",
+    "verified_spdx": "CC0-1.0",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "CC0-1.0",
+        "size": 6555,
+        "snippet": "CC0 1.0 Universal  Statement of Purpose  The laws of most jurisdictions throughout the world automatically confer exclusive Copyright and Related Rights (defined below) upon the creator and subsequent"
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 1,
+    "header_flags_sample": [
+      {
+        "path": "scripts/respond.js",
+        "match": "GPLv2",
+        "context": "dia query polyfill. (c) Scott Jehl. MIT/GPLv2 Lic. j.mp/respondjs  */ (function(a){\"use strict\";function "
+      }
+    ],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 1,
+    "media_total_kb": 183.5
+  },
+  {
+    "bucket": "09_audio_reactive",
+    "repo": "michaelbromley__soundcloud-visualizer",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE.txt",
+        "detected": "MIT",
+        "size": 1112,
+        "snippet": "The MIT License (MIT)  Copyright (c) 2013 Michael Bromley <michael@michaelbromley.co.uk>  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated d"
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  },
+  {
+    "bucket": "09_audio_reactive",
+    "repo": "rocksdanister__audio-visualizer-wallpaper",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "src/Ferrari 458/license.txt",
+        "detected": "MIT",
+        "size": 396,
+        "snippet": "Source: https://github.com/rocksdanister/audio-visualizer-wallpaper  License: MIT License Copyright (c) 2022 Rocksdanister  Attributions: threejs example https://github.com/mrdoob/three.js/blob/master"
+      },
+      {
+        "path": "src/Music Tunnel/License.txt",
+        "detected": "MIT",
+        "size": 460,
+        "snippet": "Music Tunnel by Rocksdanister The MIT License (MIT) Copyright (c) 2023 Dani John https://github.com/rocksdanister/audio-visualizer-wallpaper  Attribution ----------------------------------------------"
+      },
+      {
+        "path": "src/Living Room/license.txt",
+        "detected": "MIT",
+        "size": 557,
+        "snippet": "This project is MIT licensed Copyright (c) 2023 Rocksdanister Source: https://github.com/rocksdanister/audio-visualizer-wallpaper  Low Poly Isometric - Room licensed under https://www.cgtrader.com/pag"
+      },
+      {
+        "path": "src/Media Parallax/license.txt",
+        "detected": "MIT",
+        "size": 1121,
+        "snippet": "The project is licensed under MIT Copyright (c) 2023 Rocksdanister  ************************************************************************************************************************************"
+      },
+      {
+        "path": "src/Music TV/license.txt",
+        "detected": "MIT",
+        "size": 400,
+        "snippet": "This project is MIT licensed Copyright (c) 2023 Rocksdanister Source: https://github.com/rocksdanister/audio-visualizer-wallpaper  \"Old TV\" model by visualdiscette https://sketchfab.com/3d-models/old-"
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 3,
+    "fonts_sample": [
+      {
+        "path": "src/Music Tunnel/fonts/Montserrat-Regular.otf",
+        "size_kb": 223.3
+      },
+      {
+        "path": "src/Living Room/fonts/DS-DIGIB.TTF",
+        "size_kb": 24.3
+      },
+      {
+        "path": "src/Media Parallax/fonts/Montserrat-Regular.otf",
+        "size_kb": 223.3
+      }
+    ],
+    "media_count": 8,
+    "media_total_kb": 53524.4
+  },
+  {
+    "bucket": "09_audio_reactive",
+    "repo": "unkleho__reactronica",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "LICENSE",
+        "detected": "MIT",
+        "size": 1067,
+        "snippet": "MIT License  Copyright (c) 2020 Kaho Cheung  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal "
+      }
+    ],
+    "pkg_licenses": [
+      {
+        "path": "package.json",
+        "license": "MIT"
+      },
+      {
+        "path": "cra-template/package.json",
+        "license": "MIT"
+      }
+    ],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 2,
+    "media_total_kb": 207.4
+  },
+  {
+    "bucket": "09_audio_reactive",
+    "repo": "wayou__HTML5_Audio_Visualizer",
+    "verified_spdx": "MIT",
+    "spdx_allowed": true,
+    "license_files": [
+      {
+        "path": "License.txt",
+        "detected": "MIT",
+        "size": 1066,
+        "snippet": "MIT License  Copyright (c) 2016 Wayou Liu  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in"
+      }
+    ],
+    "pkg_licenses": [],
+    "header_flags_count": 0,
+    "header_flags_sample": [],
+    "gsap_club_hits": [],
+    "env_files": [],
+    "secret_hits_count": 0,
+    "secret_hits": [],
+    "fonts_count": 0,
+    "fonts_sample": [],
+    "media_count": 0,
+    "media_total_kb": 0
+  }
+]

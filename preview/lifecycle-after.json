@@ -1,0 +1,68 @@
+{
+  "http://127.0.0.1:4818/dist/index.html": {
+    "at": "2026-12-25T02:18:10.987Z",
+    "browser": "159.0.8154.113",
+    "listeners": [
+      "pagehide Error\n    at EventTarget.addEventListener (<anonymous>:8:59)\n    at Object.bind (http://127.0.0.1:4818/dist/main.js?forge=my2cm3hb.26s:1:22355)\n    at e.set (http://127.0.0.1:4818/dist/main.js?forge=my2cm3hb.26s:1:48058)\n    at new e (http://127.0.0.1:4818/dist/main.js?forge=my2cm3hb.26s:1:49920)\n    at 906 (http://127.0.0.1:4818/dist/main.js?forge=my2cm3hb.26s:1:109370)\n "
+    ],
+    "warnings": [],
+    "errors": [],
+    "saved": true
+  },
+  "http://127.0.0.1:4868/demo/index.html": {
+    "at": "2026-12-25T02:18:12.218Z",
+    "browser": "159.0.8154.113",
+    "listeners": [],
+    "warnings": [],
+    "errors": [],
+    "controls": 1
+  },
+  "http://127.0.0.1:4846/examples/leaflet.html": {
+    "at": "2026-12-25T02:18:13.363Z",
+    "browser": "159.0.8154.113",
+    "listeners": [
+      "pagehide Error\n    at EventTarget.addEventListener (<anonymous>:8:59)\n    at Object.bind (http://127.0.0.1:4846/dat.gui.js?forge=my2cy08c.mr:847:12)\n    at GUI.set$$1 (http://127.0.0.1:4846/dat.gui.js?forge=my2cy08c.mr:1819:17)\n    at new GUI (http://127.0.0.1:4846/dat.gui.js?forge=my2cy08c.mr:1905:116)\n    at eval (eval at evaluate (:377:30), <anonymous>:2:30)\n    at UtilityScript"
+    ],
+    "warnings": [],
+    "errors": [],
+    "saved": true
+  },
+  "http://127.0.0.1:4817/index.html": {
+    "at": "2026-12-25T02:18:14.512Z",
+    "browser": "159.0.8154.113",
+    "listeners": [
+      "pagehide Error\n    at EventTarget.addEventListener (<anonymous>:8:59)\n    at Object.bind (http://127.0.0.1:4817/dat.gui.min.js?forge=my2cy0in.dej:13:18597)\n    at e.set (http://127.0.0.1:4817/dat.gui.min.js?forge=my2cy0in.dej:13:42566)\n    at new e (http://127.0.0.1:4817/dat.gui.min.js?forge=my2cy0in.dej:13:44417)\n    at startGUI (http://127.0.0.1:4817/script.js:209:15)\n    at http"
+    ],
+    "warnings": [],
+    "errors": [],
+    "saved": true
+  },
+  "http://127.0.0.1:4790/src/events/index.html": {
+    "at": "2026-12-25T02:18:15.678Z",
+    "browser": "159.0.8154.113",
+    "listeners": [
+      "pagehide Error\n    at EventTarget.addEventListener (<anonymous>:8:59)\n    at http://127.0.0.1:4790/src/events/index.html:25:10"
+    ],
+    "warnings": [],
+    "errors": [],
+    "pagehideCount": 1
+  },
+  "http://127.0.0.1:4790/src/events/prerender.html": {
+    "at": "2026-12-25T02:18:16.787Z",
+    "browser": "159.0.8154.113",
+    "listeners": [
+      "pagehide Error\n    at EventTarget.addEventListener (<anonymous>:8:59)\n    at http://127.0.0.1:4790/src/events/prerender.html:25:10"
+    ],
+    "warnings": [],
+    "errors": [],
+    "pagehideCount": 1
+  },
+  "http://127.0.0.1:4834/documentation/demos/qtip-extension/index.html": {
+    "at": "2026-12-25T02:18:17.901Z",
+    "browser": "159.0.8154.113",
+    "listeners": [],
+    "warnings": [],
+    "errors": [],
+    "tooltip": true
+  }
+}

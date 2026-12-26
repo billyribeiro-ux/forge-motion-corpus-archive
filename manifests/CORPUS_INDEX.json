@@ -1,0 +1,6102 @@
+{
+  "baseline_anchor": "2026-11-29",
+  "total_curated": 102,
+  "keep_gold_count": 58,
+  "keep_extract_only_count": 44,
+  "framework_distribution": {
+    "NATIVE_SVELTE5": 4,
+    "FRAMEWORK_AGNOSTIC_TS_GLSL": 80,
+    "TRANSLATE_ONLY_REACT_OR_VUE": 18
+  },
+  "disk_summary": {
+    "raw_before_mb": 3763.84,
+    "curated_after_mb": 1137.36,
+    "reduction_pct": 69.8,
+    "curated_total_files": 53093,
+    "stripped_binaries_total": 813,
+    "stripped_fonts_total": 127
+  },
+  "duplicate_pairs_detected": [],
+  "repos": [
+    {
+      "bucket": "03_3d_webgl_webgpu",
+      "repo": "BabylonJS__Babylon.js",
+      "curated_path": "curated/03_3d_webgl_webgpu/BabylonJS__Babylon.js",
+      "verified_spdx": "Apache-2.0",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+      "scores": {
+        "shader_gpu_math": 20,
+        "scroll_camera_choreo": 20,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 20,
+        "originality_signal": 20,
+        "total": 100
+      },
+      "metrics": {
+        "source_files": 2773,
+        "total_loc": 540340,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 2770,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 3560,
+        "disk_kb": 24933.6,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 2,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "audio_dsp",
+        "camera_rails",
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "flip_morph",
+        "gpgpu_compute",
+        "msdf_3d_text",
+        "noise_procedural",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "rive_lottie",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "packages/dev/core/src/scene.pure.ts",
+        "packages/dev/core/src/Particles/gpuParticleSystem.pure.ts",
+        "packages/dev/core/src/Physics/v2/Plugins/havokPlugin.ts",
+        "packages/dev/core/src/Particles/thinParticleSystem.pure.ts",
+        "packages/dev/core/src/Particles/solidParticleSystem.ts",
+        "packages/dev/core/src/Physics/v2/characterController.ts",
+        "packages/dev/core/src/Materials/shaderMaterial.pure.ts",
+        "packages/dev/core/src/Cameras/arcRotateCamera.pure.ts"
+      ],
+      "defect_count_9b": 7
+    },
+    {
+      "bucket": "03_3d_webgl_webgpu",
+      "repo": "playcanvas__engine",
+      "curated_path": "curated/03_3d_webgl_webgpu/playcanvas__engine",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+      "scores": {
+        "shader_gpu_math": 20,
+        "scroll_camera_choreo": 20,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 20,
+        "originality_signal": 20,
+        "total": 100
+      },
+      "metrics": {
+        "source_files": 2067,
+        "total_loc": 416301,
+        "shader_files": 115,
+        "shader_loc": 4386,
+        "ts_files": 3,
+        "svelte_files": 0,
+        "react_files": 169,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 2798,
+        "disk_kb": 17657.3,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "audio_dsp",
+        "camera_rails",
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "flip_morph",
+        "gpgpu_compute",
+        "msdf_3d_text",
+        "noise_procedural",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "rive_lottie",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/platform/graphics/webgl/webgl-graphics-device.js",
+        "src/scene/materials/standard-material.js",
+        "src/framework/components/particle-system/component.js",
+        "src/scene/mesh-instance.js",
+        "src/scene/graph-node.js",
+        "src/framework/components/camera/component.js",
+        "src/scene/materials/material.js",
+        "src/scene/camera.js"
+      ],
+      "defect_count_9b": 13
+    },
+    {
+      "bucket": "05_dataviz_maps",
+      "repo": "opengeos__GeoLibre",
+      "curated_path": "curated/05_dataviz_maps/opengeos__GeoLibre",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_4_HIGH_FPS_DATAVIZ_MAPS",
+      "scores": {
+        "shader_gpu_math": 20,
+        "scroll_camera_choreo": 20,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 20,
+        "originality_signal": 20,
+        "total": 100
+      },
+      "metrics": {
+        "source_files": 2092,
+        "total_loc": 683141,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 2015,
+        "svelte_files": 0,
+        "react_files": 565,
+        "vue_files": 0,
+        "tailwind_hits": 4,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 4212,
+        "disk_kb": 70158.1,
+        "stripped_binaries": 3,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "audio_dsp",
+        "camera_rails",
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "flip_morph",
+        "msdf_3d_text",
+        "noise_procedural",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "rive_lottie",
+        "scroll_trigger",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "svg_morph_filters",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "packages/map/src/arcgis-engine-camera.ts",
+        "packages/map/src/cesium-camera.ts",
+        "packages/plugins/src/plugins/flight-simulator-physics.ts",
+        "apps/geolibre-desktop/src/lib/print-atlas-camera.ts",
+        "apps/geolibre-desktop/src/lib/geocode-camera.ts"
+      ],
+      "defect_count_9b": 12
+    },
+    {
+      "bucket": "05_dataviz_maps",
+      "repo": "maplibre__maplibre-gl-js",
+      "curated_path": "curated/05_dataviz_maps/maplibre__maplibre-gl-js",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_4_HIGH_FPS_DATAVIZ_MAPS",
+      "scores": {
+        "shader_gpu_math": 20,
+        "scroll_camera_choreo": 20,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 19,
+        "originality_signal": 20,
+        "total": 99
+      },
+      "metrics": {
+        "source_files": 673,
+        "total_loc": 146960,
+        "shader_files": 75,
+        "shader_loc": 4062,
+        "ts_files": 595,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 853,
+        "disk_kb": 6913.9,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 2,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "audio_dsp",
+        "camera_rails",
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "flip_morph",
+        "msdf_3d_text",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "rive_lottie",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/ui/camera.test.ts",
+        "src/ui/camera.ts",
+        "src/camera/mercator_camera_math.test.ts",
+        "src/camera/globe_camera_math.test.ts",
+        "src/ui/handler/scroll_zoom.test.ts",
+        "src/camera/vertical_perspective_camera_math.ts",
+        "src/camera/mercator_camera_math.ts",
+        "src/webgl/value.ts"
+      ],
+      "defect_count_9b": 1
+    },
+    {
+      "bucket": "04_shaders_postfx",
+      "repo": "pmndrs__three-stdlib",
+      "curated_path": "curated/04_shaders_postfx/pmndrs__three-stdlib",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+      "scores": {
+        "shader_gpu_math": 20,
+        "scroll_camera_choreo": 20,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 18,
+        "originality_signal": 20,
+        "total": 98
+      },
+      "metrics": {
+        "source_files": 443,
+        "total_loc": 195112,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 273,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 450,
+        "disk_kb": 5221.0,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "audio_dsp",
+        "camera_rails",
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "flip_morph",
+        "gpgpu_compute",
+        "msdf_3d_text",
+        "noise_procedural",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "rive_lottie",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "svg_morph_filters",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/animation/MMDPhysics.js",
+        "src/shaders/FXAAShader.ts",
+        "src/controls/experimental/CameraControls.ts",
+        "src/shaders/SMAAShader.ts",
+        "src/shaders/BokehShader2.ts",
+        "src/shaders/SSRShader.ts",
+        "src/shaders/HalftoneShader.ts",
+        "src/shaders/ToonShader.ts"
+      ],
+      "defect_count_9b": 13
+    },
+    {
+      "bucket": "03_3d_webgl_webgpu",
+      "repo": "mrdoob__three.js",
+      "curated_path": "curated/03_3d_webgl_webgpu/mrdoob__three.js",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+      "scores": {
+        "shader_gpu_math": 20,
+        "scroll_camera_choreo": 20,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 17,
+        "originality_signal": 20,
+        "total": 97
+      },
+      "metrics": {
+        "source_files": 1878,
+        "total_loc": 580483,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 3129,
+        "disk_kb": 203337.5,
+        "stripped_binaries": 150,
+        "stripped_fonts": 1,
+        "stripped_bloat_items": 4,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "audio_dsp",
+        "camera_rails",
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "flip_morph",
+        "gpgpu_compute",
+        "msdf_3d_text",
+        "noise_procedural",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "rive_lottie",
+        "sdf_raymarch",
+        "smooth_scroll",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/renderers/WebGLRenderer.js",
+        "src/renderers/webgl-fallback/WebGLBackend.js",
+        "src/renderers/webgl/WebGLTextures.js",
+        "src/renderers/webgl-fallback/nodes/GLSLNodeBuilder.js",
+        "src/renderers/webgl-fallback/utils/WebGLState.js",
+        "src/renderers/webgl-fallback/utils/WebGLTextureUtils.js",
+        "src/renderers/webgl/WebGLState.js",
+        "src/renderers/webgl/WebGLUniforms.js"
+      ],
+      "defect_count_9b": 14
+    },
+    {
+      "bucket": "03_3d_webgl_webgpu",
+      "repo": "threlte__threlte",
+      "curated_path": "curated/03_3d_webgl_webgpu/threlte__threlte",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "NATIVE_SVELTE5",
+      "framework_directive": "NATIVE_SVELTE5_STRIP_TAILWIND_TO_NATIVE_CSS",
+      "distillation_lane_27b": "LANE_1_SVELTE5_THRELTE_NATIVE",
+      "scores": {
+        "shader_gpu_math": 20,
+        "scroll_camera_choreo": 20,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 16,
+        "originality_signal": 20,
+        "total": 96
+      },
+      "metrics": {
+        "source_files": 1307,
+        "total_loc": 95269,
+        "shader_files": 6,
+        "shader_loc": 183,
+        "ts_files": 489,
+        "svelte_files": 768,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 3,
+        "svelte5_runes_hits": 530,
+        "svelte4_legacy_hits": 2
+      },
+      "curated_stats": {
+        "files": 1475,
+        "disk_kb": 3079.7,
+        "stripped_binaries": 3,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 2,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "audio_dsp",
+        "camera_rails",
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "flip_morph",
+        "msdf_3d_text",
+        "noise_procedural",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "rive_lottie",
+        "scroll_trigger",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "apps/docs/src/examples/shaders/useFboScope/world/Island.svelte",
+        "packages/rapier/src/lib/lib/createPhysicsTasks.ts",
+        "apps/docs/src/examples/extras/use-gamepad/Scene.svelte",
+        "apps/docs/src/examples/extras/use-follow/Scene.svelte",
+        "apps/docs/src/examples/extras/wobble/Scene.svelte",
+        "packages/studio/src/lib/extensions/editor-camera/EditorCamera.svelte",
+        "packages/studio/src/lib/extensions/scene-hierarchy/Tree.svelte",
+        "packages/extras/src/lib/audio/utils/useAudio.svelte.ts"
+      ],
+      "defect_count_9b": 13
+    },
+    {
+      "bucket": "05_dataviz_maps",
+      "repo": "visgl__deck.gl",
+      "curated_path": "curated/05_dataviz_maps/visgl__deck.gl",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_4_HIGH_FPS_DATAVIZ_MAPS",
+      "scores": {
+        "shader_gpu_math": 20,
+        "scroll_camera_choreo": 20,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 15,
+        "originality_signal": 20,
+        "total": 95
+      },
+      "metrics": {
+        "source_files": 984,
+        "total_loc": 141590,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 778,
+        "svelte_files": 0,
+        "react_files": 154,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 1335,
+        "disk_kb": 8671.5,
+        "stripped_binaries": 4,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 2,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "audio_dsp",
+        "camera_rails",
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "flip_morph",
+        "gpgpu_compute",
+        "msdf_3d_text",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "rive_lottie",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "modules/core/src/shaderlib/path/path.wgsl.ts",
+        "modules/mesh-layers/src/scenegraph-layer/scenegraph-layer.ts",
+        "modules/extensions/src/path-style/shaders.glsl.ts",
+        "modules/core/src/shaderlib/project/viewport-uniforms.ts",
+        "modules/core/src/shaderlib/project/project.wgsl.ts",
+        "modules/core/src/shaderlib/project/project.glsl.ts",
+        "modules/extensions/src/fill-style/shader-module.ts",
+        "modules/extensions/src/data-filter/shader-module.ts"
+      ],
+      "defect_count_9b": 8
+    },
+    {
+      "bucket": "07_physics_math",
+      "repo": "darkroomengineering__elastica",
+      "curated_path": "curated/07_physics_math/darkroomengineering__elastica",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+      "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+      "distillation_lane_27b": "LANE_5_PHYSICS_SIMULATION_MATH",
+      "scores": {
+        "shader_gpu_math": 18,
+        "scroll_camera_choreo": 20,
+        "dom_webgl_vec_type": 19,
+        "production_hygiene": 18,
+        "originality_signal": 20,
+        "total": 95
+      },
+      "metrics": {
+        "source_files": 185,
+        "total_loc": 21875,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 151,
+        "svelte_files": 0,
+        "react_files": 88,
+        "vue_files": 0,
+        "tailwind_hits": 3,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 251,
+        "disk_kb": 1386.6,
+        "stripped_binaries": 2,
+        "stripped_fonts": 1,
+        "stripped_bloat_items": 6,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "noise_procedural",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "rive_lottie",
+        "scroll_trigger",
+        "smooth_scroll",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "website/lib/webgl/utils/fluid/fluid-sim.ts",
+        "website/lib/hooks/use-scroll-trigger.ts",
+        "website/lib/webgl/utils/flowmaps/flowmap-sim.ts",
+        "website/lib/webgl/utils/noise.ts",
+        "website/lib/webgl/components/global-canvas/index.tsx",
+        "website/components/effects/animated-gradient/webgl.tsx",
+        "website/lib/webgl/components/canvas/index.tsx",
+        "website/lib/webgl/utils/fluid/index.tsx"
+      ],
+      "defect_count_9b": 5
+    },
+    {
+      "bucket": "00_studio_showcases",
+      "repo": "pmndrs__drei",
+      "curated_path": "curated/00_studio_showcases/pmndrs__drei",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+      "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+      "distillation_lane_27b": "LANE_2_DOM_TO_WEBGL_SYNC_SCROLL",
+      "scores": {
+        "shader_gpu_math": 20,
+        "scroll_camera_choreo": 14,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 20,
+        "originality_signal": 20,
+        "total": 94
+      },
+      "metrics": {
+        "source_files": 291,
+        "total_loc": 31798,
+        "shader_files": 3,
+        "shader_loc": 16,
+        "ts_files": 280,
+        "svelte_files": 0,
+        "react_files": 268,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 571,
+        "disk_kb": 8325.0,
+        "stripped_binaries": 18,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "msdf_3d_text",
+        "noise_procedural",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "rive_lottie",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/web/ScrollControls.tsx",
+        "src/core/CameraControls.tsx",
+        ".storybook/stories/CameraControls.stories.tsx",
+        ".storybook/stories/ScrollControls.stories.tsx",
+        "src/core/CameraShake.tsx",
+        "src/core/CubeCamera.tsx",
+        ".storybook/stories/shaderMaterial.stories.tsx",
+        "src/core/OrthographicCamera.tsx"
+      ],
+      "defect_count_9b": 13
+    },
+    {
+      "bucket": "03_3d_webgl_webgpu",
+      "repo": "VictorZakharov__threejs-nanites",
+      "curated_path": "curated/03_3d_webgl_webgpu/VictorZakharov__threejs-nanites",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+      "scores": {
+        "shader_gpu_math": 18,
+        "scroll_camera_choreo": 17,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 18,
+        "originality_signal": 20,
+        "total": 93
+      },
+      "metrics": {
+        "source_files": 168,
+        "total_loc": 18060,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 166,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 203,
+        "disk_kb": 30082.7,
+        "stripped_binaries": 4,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "gpgpu_compute",
+        "noise_procedural",
+        "physics_math",
+        "postprocessing",
+        "rive_lottie",
+        "split_kinetic_type",
+        "svg_morph_filters",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/webgl/start.ts",
+        "src/webgl/forest.ts",
+        "src/webgl/near.ts",
+        "src/webgl/harness.ts",
+        "src/webgl/output.ts",
+        "src/webgl/hud.ts",
+        "src/scene.ts",
+        "src/webgl/statues.ts"
+      ],
+      "defect_count_9b": 12
+    },
+    {
+      "bucket": "07_physics_math",
+      "repo": "myphysicslab__myphysicslab",
+      "curated_path": "curated/07_physics_math/myphysicslab__myphysicslab",
+      "verified_spdx": "Apache-2.0",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_5_PHYSICS_SIMULATION_MATH",
+      "scores": {
+        "shader_gpu_math": 16,
+        "scroll_camera_choreo": 20,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 17,
+        "originality_signal": 20,
+        "total": 93
+      },
+      "metrics": {
+        "source_files": 339,
+        "total_loc": 89585,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 260,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 505,
+        "disk_kb": 10039.8,
+        "stripped_binaries": 1,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 1,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "audio_dsp",
+        "camera_rails",
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "flip_morph",
+        "noise_procedural",
+        "physics_math",
+        "rive_lottie",
+        "sdf_raymarch",
+        "smooth_scroll",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/lab/engine2D/ComputeForces.ts",
+        "src/lab/engine2D/RigidBody.ts",
+        "src/lab/engine2D/ImpulseSim.ts",
+        "src/lab/engine2D/CircularEdge.ts",
+        "src/lab/model/NumericalPath.ts"
+      ],
+      "defect_count_9b": 3
+    },
+    {
+      "bucket": "04_shaders_postfx",
+      "repo": "protectwise__troika",
+      "curated_path": "curated/04_shaders_postfx/protectwise__troika",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+      "scores": {
+        "shader_gpu_math": 20,
+        "scroll_camera_choreo": 14,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 18,
+        "originality_signal": 20,
+        "total": 92
+      },
+      "metrics": {
+        "source_files": 219,
+        "total_loc": 27545,
+        "shader_files": 6,
+        "shader_loc": 96,
+        "ts_files": 1,
+        "svelte_files": 0,
+        "react_files": 31,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 336,
+        "disk_kb": 4545.4,
+        "stripped_binaries": 4,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "flip_morph",
+        "msdf_3d_text",
+        "noise_procedural",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "rive_lottie",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "packages/troika-xr/src/facade/XRCameraFacade.js",
+        "packages/troika-3d/src/facade/Camera3DFacade.js",
+        "packages/troika-examples/shader-anim/Fireball.js",
+        "packages/troika-examples/shader-anim/ShaderAnim.jsx",
+        "packages/troika-3d-ui/src/facade/ScrollbarsFacade.js",
+        "packages/troika-3d/src/facade/Scene3DFacade.js",
+        "packages/troika-examples/shader-anim/Cube.js",
+        "packages/troika-examples/arcs/arcVertexShader.glsl"
+      ],
+      "defect_count_9b": 12
+    },
+    {
+      "bucket": "05_dataviz_maps",
+      "repo": "ecomfe__echarts-gl",
+      "curated_path": "curated/05_dataviz_maps/ecomfe__echarts-gl",
+      "verified_spdx": "BSD-3-Clause",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_4_HIGH_FPS_DATAVIZ_MAPS",
+      "scores": {
+        "shader_gpu_math": 20,
+        "scroll_camera_choreo": 20,
+        "dom_webgl_vec_type": 17,
+        "production_hygiene": 15,
+        "originality_signal": 20,
+        "total": 92
+      },
+      "metrics": {
+        "source_files": 181,
+        "total_loc": 27857,
+        "shader_files": 22,
+        "shader_loc": 3289,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 384,
+        "disk_kb": 25152.4,
+        "stripped_binaries": 18,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 6,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "audio_dsp",
+        "camera_rails",
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "flip_morph",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "rive_lottie",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "timeline_spring"
+      ],
+      "key_files": [
+        "src/effect/SSR.glsl",
+        "src/chart/flowGL/VectorFieldParticleSurface.js",
+        "src/util/shader/common.glsl",
+        "src/util/shader/realistic.glsl",
+        "src/chart/graphGL/forceAtlas2.glsl",
+        "src/util/shader/lambert.glsl",
+        "src/effect/DOF.glsl",
+        "src/effect/SSAO.glsl"
+      ],
+      "defect_count_9b": 3
+    },
+    {
+      "bucket": "05_dataviz_maps",
+      "repo": "apache__echarts",
+      "curated_path": "curated/05_dataviz_maps/apache__echarts",
+      "verified_spdx": "Apache-2.0",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_4_HIGH_FPS_DATAVIZ_MAPS",
+      "scores": {
+        "shader_gpu_math": 11,
+        "scroll_camera_choreo": 20,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 20,
+        "originality_signal": 20,
+        "total": 91
+      },
+      "metrics": {
+        "source_files": 703,
+        "total_loc": 159347,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 605,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 2080,
+        "disk_kb": 40084.6,
+        "stripped_binaries": 2,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 13,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "dom_webgl_sync",
+        "flip_morph",
+        "msdf_3d_text",
+        "physics_math",
+        "rive_lottie",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "svg_morph_filters",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/animation/universalTransition.ts",
+        "src/animation/customGraphicTransition.ts",
+        "src/component/legend/ScrollableLegendView.ts",
+        "src/animation/basicTransition.ts",
+        "src/animation/morphTransitionHelper.ts",
+        "src/component/legend/ScrollableLegendModel.ts"
+      ],
+      "defect_count_9b": 1
+    },
+    {
+      "bucket": "05_dataviz_maps",
+      "repo": "leeoniya__uPlot",
+      "curated_path": "curated/05_dataviz_maps/leeoniya__uPlot",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_4_HIGH_FPS_DATAVIZ_MAPS",
+      "scores": {
+        "shader_gpu_math": 20,
+        "scroll_camera_choreo": 14,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 17,
+        "originality_signal": 20,
+        "total": 91
+      },
+      "metrics": {
+        "source_files": 568,
+        "total_loc": 70661,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 1238,
+        "disk_kb": 17406.1,
+        "stripped_binaries": 1,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 6,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "audio_dsp",
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "dom_webgl_sync",
+        "flip_morph",
+        "gpgpu_compute",
+        "msdf_3d_text",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "rive_lottie",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "scripts/investigate-g2-webgl-fill.mjs",
+        "scripts/bench-webgl.mjs",
+        "bench/dashboard/plotly-webgl.mjs",
+        "demos/scroll-sync.html"
+      ],
+      "defect_count_9b": 13
+    },
+    {
+      "bucket": "06_2d_canvas_creative",
+      "repo": "pixijs__pixijs",
+      "curated_path": "curated/06_2d_canvas_creative/pixijs__pixijs",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_7_VECTOR_RIVE_LOTTIE_KINETIC_TYPE",
+      "scores": {
+        "shader_gpu_math": 20,
+        "scroll_camera_choreo": 12,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 19,
+        "originality_signal": 20,
+        "total": 91
+      },
+      "metrics": {
+        "source_files": 997,
+        "total_loc": 146851,
+        "shader_files": 53,
+        "shader_loc": 2155,
+        "ts_files": 921,
+        "svelte_files": 0,
+        "react_files": 10,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 3875,
+        "disk_kb": 33233.1,
+        "stripped_binaries": 17,
+        "stripped_fonts": 13,
+        "stripped_bloat_items": 5,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "gpgpu_compute",
+        "msdf_3d_text",
+        "noise_procedural",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "rive_lottie",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "svg_morph_filters",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/scene/container/Container.ts",
+        "src/scene/graphics/shared/Graphics.ts",
+        "src/scene/text/TextStyle.ts",
+        "src/scene/graphics/shared/GraphicsContext.ts",
+        "src/scene/sprite-animated/AnimatedSprite.ts",
+        "src/scene/graphics-smooth/shared/batcher/smoothShaderSource.ts",
+        "src/scene/container/bounds/Bounds.ts",
+        "src/scene/graphics/shared/path/GraphicsPath.ts"
+      ],
+      "defect_count_9b": 13
+    },
+    {
+      "bucket": "00_studio_showcases",
+      "repo": "darkroomengineering__satus",
+      "curated_path": "curated/00_studio_showcases/darkroomengineering__satus",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+      "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+      "distillation_lane_27b": "LANE_3_SCROLL_TRANSITIONS_CHOREOGRAPHY",
+      "scores": {
+        "shader_gpu_math": 15,
+        "scroll_camera_choreo": 17,
+        "dom_webgl_vec_type": 17,
+        "production_hygiene": 20,
+        "originality_signal": 20,
+        "total": 89
+      },
+      "metrics": {
+        "source_files": 382,
+        "total_loc": 48686,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 343,
+        "svelte_files": 0,
+        "react_files": 130,
+        "vue_files": 0,
+        "tailwind_hits": 4,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 451,
+        "disk_kb": 2002.1,
+        "stripped_binaries": 3,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 4,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "rive_lottie",
+        "scroll_trigger",
+        "smooth_scroll",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "lib/webgl/utils/fluid/fluid-sim.ts",
+        "lib/webgl/store.ts",
+        "lib/webgl/components/canvas/index.tsx",
+        "lib/webgl/components/canvas/webgl.tsx",
+        "lib/webgl/store.test.ts",
+        "lib/webgl/utils/flowmaps/flowmap-sim.ts",
+        "lib/webgl/components/image/webgl.tsx",
+        "app/(site)/(examples)/webgl/page.tsx"
+      ],
+      "defect_count_9b": 2
+    },
+    {
+      "bucket": "04_shaders_postfx",
+      "repo": "LerSent001__orb",
+      "curated_path": "curated/04_shaders_postfx/LerSent001__orb",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+      "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+      "distillation_lane_27b": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+      "scores": {
+        "shader_gpu_math": 20,
+        "scroll_camera_choreo": 14,
+        "dom_webgl_vec_type": 15,
+        "production_hygiene": 20,
+        "originality_signal": 20,
+        "total": 89
+      },
+      "metrics": {
+        "source_files": 207,
+        "total_loc": 31746,
+        "shader_files": 1,
+        "shader_loc": 1236,
+        "ts_files": 201,
+        "svelte_files": 0,
+        "react_files": 139,
+        "vue_files": 0,
+        "tailwind_hits": 2,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 229,
+        "disk_kb": 2546.2,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "audio_dsp",
+        "dataviz_transition",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "flip_morph",
+        "msdf_3d_text",
+        "noise_procedural",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "effect.wgsl",
+        "src/toolcraft/ui/components/primitives/scroll-fade-logic.ts",
+        "src/shader-source.ts",
+        "src/orb-audio.ts",
+        "src/AudioControls.tsx",
+        "src/toolcraft/ui/components/primitives/scroll-fade-render.tsx",
+        "src/toolcraft/ui/components/primitives/scroll-fade.tsx"
+      ],
+      "defect_count_9b": 2
+    },
+    {
+      "bucket": "04_shaders_postfx",
+      "repo": "takram-design-engineering__three-geospatial",
+      "curated_path": "curated/04_shaders_postfx/takram-design-engineering__three-geospatial",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+      "scores": {
+        "shader_gpu_math": 20,
+        "scroll_camera_choreo": 17,
+        "dom_webgl_vec_type": 16,
+        "production_hygiene": 16,
+        "originality_signal": 20,
+        "total": 89
+      },
+      "metrics": {
+        "source_files": 469,
+        "total_loc": 54180,
+        "shader_files": 58,
+        "shader_loc": 6007,
+        "ts_files": 397,
+        "svelte_files": 0,
+        "react_files": 163,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 810,
+        "disk_kb": 1836.3,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 4,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "fbo_pingpong",
+        "gpgpu_compute",
+        "noise_procedural",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "rive_lottie",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "packages/clouds/src/shaders/clouds.frag",
+        "packages/atmosphere/src/shaders/bruneton/precompute.glsl",
+        "packages/atmosphere/src/shaders/bruneton/runtime.glsl",
+        "packages/atmosphere/src/webgpu/AtmosphereLUTTexturesWebGL.ts",
+        "packages/atmosphere/src/shaders/aerialPerspectiveEffect.frag",
+        "packages/atmosphere/src/shaders/bruneton/common.glsl",
+        "packages/clouds/src/shaders/perlin.glsl",
+        "storybook-webgpu/src/atmosphere/Sky-SceneBackground.tsx"
+      ],
+      "defect_count_9b": 14
+    },
+    {
+      "bucket": "05_dataviz_maps",
+      "repo": "cytoscape__cytoscape.js",
+      "curated_path": "curated/05_dataviz_maps/cytoscape__cytoscape.js",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_4_HIGH_FPS_DATAVIZ_MAPS",
+      "scores": {
+        "shader_gpu_math": 18,
+        "scroll_camera_choreo": 20,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 11,
+        "originality_signal": 20,
+        "total": 89
+      },
+      "metrics": {
+        "source_files": 351,
+        "total_loc": 64712,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 1,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 763,
+        "disk_kb": 89400.3,
+        "stripped_binaries": 0,
+        "stripped_fonts": 5,
+        "stripped_bloat_items": 6,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "audio_dsp",
+        "camera_rails",
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "flip_morph",
+        "msdf_3d_text",
+        "pbr_shader_ext",
+        "physics_math",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/extensions/renderer/canvas/webgl/drawing-elements-webgl.mjs",
+        "debug/webgl/upscaler.html",
+        "src/extensions/renderer/canvas/webgl/atlas.mjs",
+        "src/extensions/renderer/canvas/webgl/drawing-redraw-webgl.mjs",
+        "src/extensions/renderer/canvas/webgl/webgl-util.mjs",
+        "src/extensions/renderer/canvas/webgl/fxaa-upscaler.mjs",
+        "debug/webgl/init.js",
+        "debug/webgl/index.html"
+      ],
+      "defect_count_9b": 8
+    },
+    {
+      "bucket": "03_3d_webgl_webgpu",
+      "repo": "martinlaxenaire__curtainsjs",
+      "curated_path": "curated/03_3d_webgl_webgpu/martinlaxenaire__curtainsjs",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_2_DOM_TO_WEBGL_SYNC_SCROLL",
+      "scores": {
+        "shader_gpu_math": 14,
+        "scroll_camera_choreo": 18,
+        "dom_webgl_vec_type": 17,
+        "production_hygiene": 19,
+        "originality_signal": 20,
+        "total": 88
+      },
+      "metrics": {
+        "source_files": 115,
+        "total_loc": 38213,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 172,
+        "disk_kb": 4856.2,
+        "stripped_binaries": 4,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 7,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "flip_morph",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "smooth_scroll",
+        "split_kinetic_type",
+        "timeline_spring"
+      ],
+      "key_files": [
+        "documentation/shader-pass-class.html",
+        "src/core/Scene.js",
+        "src/camera/Camera.js",
+        "examples/post-processing-scroll-effect/js/post.processing.parallax.setup.js",
+        "documentation/scene-rendering-order.html",
+        "examples/multiple-planes-scroll-effect-custom-scroll/style.css",
+        "examples/post-processing-scroll-effect/style.css",
+        "examples/multiple-planes-scroll-effect/style.css"
+      ],
+      "defect_count_9b": 2
+    },
+    {
+      "bucket": "03_3d_webgl_webgpu",
+      "repo": "webgpu__webgpu-samples",
+      "curated_path": "curated/03_3d_webgl_webgpu/webgpu__webgpu-samples",
+      "verified_spdx": "BSD-3-Clause",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+      "scores": {
+        "shader_gpu_math": 20,
+        "scroll_camera_choreo": 14,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 14,
+        "originality_signal": 20,
+        "total": 88
+      },
+      "metrics": {
+        "source_files": 260,
+        "total_loc": 28088,
+        "shader_files": 76,
+        "shader_loc": 3248,
+        "ts_files": 131,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 299,
+        "disk_kb": 9859.4,
+        "stripped_binaries": 3,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 4,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "gpgpu_compute",
+        "msdf_3d_text",
+        "noise_procedural",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "scroll_trigger",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "sample/particles/main.ts",
+        "sample/cameras/camera.ts",
+        "sample/cornell/scene.ts",
+        "sample/cameras/main.ts",
+        "sample/normalMap/normalMap.wgsl",
+        "sample/cornell/common.wgsl",
+        "sample/particles/particle.wgsl",
+        "sample/cornell/radiosity.wgsl"
+      ],
+      "defect_count_9b": 14
+    },
+    {
+      "bucket": "05_dataviz_maps",
+      "repo": "jacomyal__sigma.js",
+      "curated_path": "curated/05_dataviz_maps/jacomyal__sigma.js",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_4_HIGH_FPS_DATAVIZ_MAPS",
+      "scores": {
+        "shader_gpu_math": 16,
+        "scroll_camera_choreo": 14,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 18,
+        "originality_signal": 20,
+        "total": 88
+      },
+      "metrics": {
+        "source_files": 331,
+        "total_loc": 55148,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 257,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 549,
+        "disk_kb": 18926.0,
+        "stripped_binaries": 23,
+        "stripped_fonts": 7,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "flip_morph",
+        "msdf_3d_text",
+        "pbr_shader_ext",
+        "physics_math",
+        "rive_lottie",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "packages/sigma/src/core/camera.test.ts",
+        "packages/node-piechart/src/composed-shaders.test.ts",
+        "packages/sigma/src/core/camera.ts",
+        "packages/layer-webgl/src/density-splat-program/index.ts",
+        "packages/node-image/src/composed-shaders.test.ts",
+        "packages/node-border/src/composed-shaders.test.ts",
+        "packages/sigma/src/rendering/edges/labels/shared-shader-glsl.ts",
+        "packages/sigma/src/rendering/composed-shaders.test.ts"
+      ],
+      "defect_count_9b": 13
+    },
+    {
+      "bucket": "05_dataviz_maps",
+      "repo": "mhkeller__layercake",
+      "curated_path": "curated/05_dataviz_maps/mhkeller__layercake",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "NATIVE_SVELTE5",
+      "framework_directive": "DIRECT_SVELTE5_REFERENCE",
+      "distillation_lane_27b": "LANE_1_SVELTE5_THRELTE_NATIVE",
+      "scores": {
+        "shader_gpu_math": 14,
+        "scroll_camera_choreo": 14,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 20,
+        "originality_signal": 20,
+        "total": 88
+      },
+      "metrics": {
+        "source_files": 276,
+        "total_loc": 20916,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 1,
+        "svelte_files": 193,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 101,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 696,
+        "disk_kb": 6201.8,
+        "stripped_binaries": 5,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 4,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "dom_webgl_sync",
+        "noise_procedural",
+        "pbr_shader_ext",
+        "physics_math",
+        "rive_lottie",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/_components/Scatter.webgl.svelte",
+        "src/lib/layouts/Webgl.svelte",
+        "src/routes/_examples_ssr/ScatterWebgl.svelte",
+        "src/routes/_examples/ScatterWebgl.svelte"
+      ],
+      "defect_count_9b": 1
+    },
+    {
+      "bucket": "05_dataviz_maps",
+      "repo": "sakitam-fdd__wind-layer",
+      "curated_path": "curated/05_dataviz_maps/sakitam-fdd__wind-layer",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_4_HIGH_FPS_DATAVIZ_MAPS",
+      "scores": {
+        "shader_gpu_math": 20,
+        "scroll_camera_choreo": 20,
+        "dom_webgl_vec_type": 17,
+        "production_hygiene": 11,
+        "originality_signal": 20,
+        "total": 88
+      },
+      "metrics": {
+        "source_files": 230,
+        "total_loc": 33335,
+        "shader_files": 32,
+        "shader_loc": 1464,
+        "ts_files": 131,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 31,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 443,
+        "disk_kb": 8288.5,
+        "stripped_binaries": 46,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 20
+      },
+      "techniques": [
+        "camera_rails",
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "fbo_pingpong",
+        "flip_morph",
+        "msdf_3d_text",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "scroll_trigger",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "packages/leaflet/src/layer/webgl.ts",
+        "packages/particles-poc/src/index.ts",
+        "packages/particles-poc/src/maptalks.ts",
+        "examples/wind-particles.html",
+        "packages/gl-core/src/renderer/pass/particles/particles.ts",
+        "packages/gl-core/src/renderer/pass/particles/compose.ts",
+        "packages/gl-core/src/renderer/pass/particles/compose-test.ts",
+        "packages/gl-core/src/renderer/pass/particles/update.ts"
+      ],
+      "defect_count_9b": 5
+    },
+    {
+      "bucket": "07_physics_math",
+      "repo": "isaac-mason__crashcat",
+      "curated_path": "curated/07_physics_math/isaac-mason__crashcat",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_5_PHYSICS_SIMULATION_MATH",
+      "scores": {
+        "shader_gpu_math": 16,
+        "scroll_camera_choreo": 17,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 15,
+        "originality_signal": 20,
+        "total": 88
+      },
+      "metrics": {
+        "source_files": 343,
+        "total_loc": 120997,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 291,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 413,
+        "disk_kb": 18121.8,
+        "stripped_binaries": 15,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "flip_morph",
+        "noise_procedural",
+        "physics_math",
+        "rive_lottie",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/character/kcc.ts",
+        "examples/src/debug/debug-renderer.ts",
+        "tst/collision/collide-shape-vs-shape.test.ts",
+        "examples/src/example-test-scenarios.ts",
+        "src/shapes/triangle-mesh.ts"
+      ],
+      "defect_count_9b": 15
+    },
+    {
+      "bucket": "04_shaders_postfx",
+      "repo": "gkjohnson__three-mesh-bvh",
+      "curated_path": "curated/04_shaders_postfx/gkjohnson__three-mesh-bvh",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+      "scores": {
+        "shader_gpu_math": 20,
+        "scroll_camera_choreo": 17,
+        "dom_webgl_vec_type": 19,
+        "production_hygiene": 11,
+        "originality_signal": 20,
+        "total": 87
+      },
+      "metrics": {
+        "source_files": 160,
+        "total_loc": 31610,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 3,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 215,
+        "disk_kb": 1429.3,
+        "stripped_binaries": 4,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 4,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "flip_morph",
+        "gpgpu_compute",
+        "noise_procedural",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "rive_lottie",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "example/physics.js",
+        "src/webgl/VertexAttributeTexture.js",
+        "example/objectbvh_sceneRaycast.js",
+        "src/webgl/glsl/bvh_ray_functions.glsl.js",
+        "src/webgl/MeshBVHUniformStruct.js",
+        "src/webgl/glsl/bvh_distance_functions.glsl.js",
+        "src/webgl/glsl/common_functions.glsl.js"
+      ],
+      "defect_count_9b": 16
+    },
+    {
+      "bucket": "01_motion_engines",
+      "repo": "pmndrs__react-spring",
+      "curated_path": "curated/01_motion_engines/pmndrs__react-spring",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+      "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+      "distillation_lane_27b": "LANE_3_SCROLL_TRANSITIONS_CHOREOGRAPHY",
+      "scores": {
+        "shader_gpu_math": 9,
+        "scroll_camera_choreo": 17,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 20,
+        "originality_signal": 20,
+        "total": 86
+      },
+      "metrics": {
+        "source_files": 398,
+        "total_loc": 26571,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 282,
+        "svelte_files": 0,
+        "react_files": 133,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 561,
+        "disk_kb": 3229.5,
+        "stripped_binaries": 14,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 2,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "dom_webgl_sync",
+        "physics_math",
+        "rive_lottie",
+        "scroll_trigger",
+        "split_kinetic_type",
+        "svg_morph_filters",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "packages/core/src/hooks/useTransition.test.tsx",
+        "packages/core/src/hooks/useTransition.tsx",
+        "packages/shared/src/fluids.ts",
+        "packages/core/src/types/transition.ts",
+        "demo/src/sandboxes/presence-webgl/src/App.tsx",
+        "demo/src/sandboxes/webgl-switch/src/App.tsx",
+        "packages/shared/src/dom-events/scroll/index.ts",
+        "packages/core/src/hooks/useTransition.test-d.ts"
+      ],
+      "defect_count_9b": 0
+    },
+    {
+      "bucket": "04_shaders_postfx",
+      "repo": "gre__gl-react",
+      "curated_path": "curated/04_shaders_postfx/gre__gl-react",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+      "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+      "distillation_lane_27b": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+      "scores": {
+        "shader_gpu_math": 16,
+        "scroll_camera_choreo": 11,
+        "dom_webgl_vec_type": 19,
+        "production_hygiene": 20,
+        "originality_signal": 20,
+        "total": 86
+      },
+      "metrics": {
+        "source_files": 185,
+        "total_loc": 17144,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 173,
+        "svelte_files": 0,
+        "react_files": 133,
+        "vue_files": 0,
+        "tailwind_hits": 2,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 307,
+        "disk_kb": 1600.5,
+        "stripped_binaries": 3,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 4,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "rive_lottie",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "timeline_spring"
+      ],
+      "key_files": [
+        "packages/gl-react/src/Shaders.ts",
+        "packages/cookbook-expo-camera/App.tsx",
+        "packages/cookbook-expo/examples/transitions.tsx",
+        "packages/cookbook/src/examples/transitions.tsx",
+        "packages/cookbook/src/components/AdvancedWebGLExample.tsx",
+        "packages/cookbook-expo-camera/effects/Blur.tsx",
+        "packages/cookbook-expo-camera/effects/index.tsx",
+        "packages/cookbook-expo-camera/Field.tsx"
+      ],
+      "defect_count_9b": 3
+    },
+    {
+      "bucket": "06_2d_canvas_creative",
+      "repo": "williamngan__pts",
+      "curated_path": "curated/06_2d_canvas_creative/williamngan__pts",
+      "verified_spdx": "Apache-2.0",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_7_VECTOR_RIVE_LOTTIE_KINETIC_TYPE",
+      "scores": {
+        "shader_gpu_math": 14,
+        "scroll_camera_choreo": 15,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 17,
+        "originality_signal": 20,
+        "total": 86
+      },
+      "metrics": {
+        "source_files": 279,
+        "total_loc": 58854,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 23,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 540,
+        "disk_kb": 13145.4,
+        "stripped_binaries": 13,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 8,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "audio_dsp",
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "flip_morph",
+        "msdf_3d_text",
+        "noise_procedural",
+        "physics_math",
+        "rive_lottie",
+        "scroll_trigger",
+        "split_kinetic_type",
+        "svg_morph_filters",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/Physics.ts",
+        "bench/suites/physics.bench.mjs",
+        "demo/physics.shapes.js",
+        "guide/audio_test.html"
+      ],
+      "defect_count_9b": 2
+    },
+    {
+      "bucket": "03_3d_webgl_webgpu",
+      "repo": "ektogamat__threejs-conference",
+      "curated_path": "curated/03_3d_webgl_webgpu/ektogamat__threejs-conference",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+      "scores": {
+        "shader_gpu_math": 16,
+        "scroll_camera_choreo": 19,
+        "dom_webgl_vec_type": 16,
+        "production_hygiene": 14,
+        "originality_signal": 20,
+        "total": 85
+      },
+      "metrics": {
+        "source_files": 90,
+        "total_loc": 19067,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 120,
+        "disk_kb": 3120.9,
+        "stripped_binaries": 28,
+        "stripped_fonts": 7,
+        "stripped_bloat_items": 2,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "dataviz_transition",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "flip_morph",
+        "noise_procedural",
+        "physics_math",
+        "postprocessing",
+        "rive_lottie",
+        "split_kinetic_type",
+        "svg_morph_filters",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/ui/chrome/createAudioButton.js",
+        "src/runtime/createCameraDirector.js",
+        "src/audio/createWetFootstepAudio.js",
+        "src/ui/chrome/audioButton.css",
+        "src/bootstrap/createCamera.js",
+        "src/audio/createPlaneEngineAudio.js",
+        "src/audio/createCarEngineAudio.js",
+        "src/world/scene.js"
+      ],
+      "defect_count_9b": 5
+    },
+    {
+      "bucket": "04_shaders_postfx",
+      "repo": "gkjohnson__three-gpu-pathtracer",
+      "curated_path": "curated/04_shaders_postfx/gkjohnson__three-gpu-pathtracer",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+      "scores": {
+        "shader_gpu_math": 20,
+        "scroll_camera_choreo": 16,
+        "dom_webgl_vec_type": 15,
+        "production_hygiene": 14,
+        "originality_signal": 20,
+        "total": 85
+      },
+      "metrics": {
+        "source_files": 156,
+        "total_loc": 29550,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 2,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 172,
+        "disk_kb": 4515.2,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 2,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "dataviz_transition",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "flip_morph",
+        "gpgpu_compute",
+        "noise_procedural",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "rive_lottie",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "example/dynamicScene.js",
+        "src/webgpu/compute/wavefront/CameraRayKernel.js",
+        "src/webgpu/shims/PhysicalCameraShim.js",
+        "src/shader/common/util_functions.glsl.js",
+        "src/shader/common/fresnel_functions.glsl.js",
+        "src/webgpu/shims/ArrayCameraShim.js",
+        "src/webgpu/compute/wavefront/CameraMediumKernel.js",
+        "example/src/MaterialOrbSceneLoader.js"
+      ],
+      "defect_count_9b": 14
+    },
+    {
+      "bucket": "09_audio_reactive",
+      "repo": "Tonejs__Tone.js",
+      "curated_path": "curated/09_audio_reactive/Tonejs__Tone.js",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_8_AUDIO_REACTIVE_DSP_SHADERS",
+      "scores": {
+        "shader_gpu_math": 14,
+        "scroll_camera_choreo": 4,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 20,
+        "originality_signal": 20,
+        "total": 85
+      },
+      "metrics": {
+        "source_files": 421,
+        "total_loc": 64951,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 380,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 478,
+        "disk_kb": 1759.6,
+        "stripped_binaries": 67,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "audio_dsp",
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "physics_math",
+        "rive_lottie",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "Tone/core/context/ToneAudioBuffer.test.ts",
+        "Tone/core/context/ToneAudioNode.ts",
+        "Tone/core/context/ToneAudioBuffer.ts",
+        "Tone/core/context/ToneAudioNode.test.ts",
+        "examples/ui/inspector/audio-node.ts",
+        "Tone/core/context/ToneAudioBuffers.ts",
+        "Tone/core/context/ToneAudioBuffers.test.ts",
+        "Tone/core/worklet/ToneAudioWorklet.ts"
+      ],
+      "defect_count_9b": 1
+    },
+    {
+      "bucket": "01_motion_engines",
+      "repo": "motiondivision__motion",
+      "curated_path": "curated/01_motion_engines/motiondivision__motion",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_3_SCROLL_TRANSITIONS_CHOREOGRAPHY",
+      "scores": {
+        "shader_gpu_math": 12,
+        "scroll_camera_choreo": 17,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 15,
+        "originality_signal": 20,
+        "total": 84
+      },
+      "metrics": {
+        "source_files": 664,
+        "total_loc": 59614,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 653,
+        "svelte_files": 0,
+        "react_files": 70,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 1050,
+        "disk_kb": 4308.3,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 2,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "flip_morph",
+        "msdf_3d_text",
+        "pbr_shader_ext",
+        "physics_math",
+        "rive_lottie",
+        "scroll_trigger",
+        "split_kinetic_type",
+        "svg_morph_filters",
+        "timeline_spring"
+      ],
+      "key_files": [
+        "packages/framer-motion/cypress/integration/scroll.ts",
+        "packages/framer-motion/cypress/integration/drag-scroll-while-drag.ts",
+        "packages/framer-motion/cypress/integration/transition-arc.ts",
+        "packages/framer-motion/src/value/use-scroll.ts",
+        "packages/framer-motion/src/components/Reorder/utils/auto-scroll.ts",
+        "packages/framer-motion/cypress/integration/reorder-auto-scroll.ts",
+        "packages/framer-motion/src/render/dom/scroll/track.ts",
+        "packages/framer-motion/cypress/integration/start-transition-layout.ts"
+      ],
+      "defect_count_9b": 8
+    },
+    {
+      "bucket": "03_3d_webgl_webgpu",
+      "repo": "regl-project__regl",
+      "curated_path": "curated/03_3d_webgl_webgpu/regl-project__regl",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+      "scores": {
+        "shader_gpu_math": 20,
+        "scroll_camera_choreo": 10,
+        "dom_webgl_vec_type": 18,
+        "production_hygiene": 16,
+        "originality_signal": 20,
+        "total": 84
+      },
+      "metrics": {
+        "source_files": 131,
+        "total_loc": 26793,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 23,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 283,
+        "disk_kb": 10662.5,
+        "stripped_binaries": 10,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "audio_dsp",
+        "camera_rails",
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "msdf_3d_text",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "compare/cube/webgl_cube.html",
+        "example/stencil-transition.js",
+        "example/physics.js",
+        "bench/cube-webgl.js",
+        "lib/shader.js",
+        "lib/webgl.js",
+        "example/audio.js",
+        "example/typescript/geomorph.ts"
+      ],
+      "defect_count_9b": 13
+    },
+    {
+      "bucket": "04_shaders_postfx",
+      "repo": "pmndrs__math",
+      "curated_path": "curated/04_shaders_postfx/pmndrs__math",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+      "scores": {
+        "shader_gpu_math": 16,
+        "scroll_camera_choreo": 17,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 11,
+        "originality_signal": 20,
+        "total": 84
+      },
+      "metrics": {
+        "source_files": 208,
+        "total_loc": 44061,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 176,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 251,
+        "disk_kb": 3824.9,
+        "stripped_binaries": 6,
+        "stripped_fonts": 2,
+        "stripped_bloat_items": 4,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "flip_morph",
+        "noise_procedural",
+        "physics_math",
+        "rive_lottie",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "examples/src/example-circle-physics.ts",
+        "benches/algorithms/physics-step.bench.ts",
+        "benches/algorithms/raycast-scene.bench.ts"
+      ],
+      "defect_count_9b": 13
+    },
+    {
+      "bucket": "06_2d_canvas_creative",
+      "repo": "paperjs__paper.js",
+      "curated_path": "curated/06_2d_canvas_creative/paperjs__paper.js",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_7_VECTOR_RIVE_LOTTIE_KINETIC_TYPE",
+      "scores": {
+        "shader_gpu_math": 15,
+        "scroll_camera_choreo": 17,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 12,
+        "originality_signal": 20,
+        "total": 84
+      },
+      "metrics": {
+        "source_files": 228,
+        "total_loc": 64883,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 1,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 387,
+        "disk_kb": 5406.7,
+        "stripped_binaries": 0,
+        "stripped_fonts": 1,
+        "stripped_bloat_items": 5,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "audio_dsp",
+        "camera_rails",
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "flip_morph",
+        "msdf_3d_text",
+        "noise_procedural",
+        "physics_math",
+        "rive_lottie",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "svg_morph_filters",
+        "timeline_spring"
+      ],
+      "key_files": [
+        "src/item/Item.js",
+        "src/path/Path.js",
+        "src/path/Curve.js",
+        "src/path/PathItem.Offset.js",
+        "src/view/View.js"
+      ],
+      "defect_count_9b": 3
+    },
+    {
+      "bucket": "07_physics_math",
+      "repo": "piqnt__planck.js",
+      "curated_path": "curated/07_physics_math/piqnt__planck.js",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_5_PHYSICS_SIMULATION_MATH",
+      "scores": {
+        "shader_gpu_math": 20,
+        "scroll_camera_choreo": 12,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 12,
+        "originality_signal": 20,
+        "total": 84
+      },
+      "metrics": {
+        "source_files": 232,
+        "total_loc": 36943,
+        "shader_files": 9,
+        "shader_loc": 353,
+        "ts_files": 215,
+        "svelte_files": 0,
+        "react_files": 26,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 322,
+        "disk_kb": 1197.0,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 4,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "dom_webgl_sync",
+        "noise_procedural",
+        "pbr_shader_ext",
+        "physics_math",
+        "rive_lottie",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "testbed/testbed/CameraTransform.ts",
+        "testbed/gl/shaders/solidPolygon.frag",
+        "testbed/gl/shaders/solidPolygon.vert",
+        "testbed/gl/shaders/solidCapsule.vert",
+        "testbed/gl/shaders/solidCircle.vert",
+        "testbed/gl/shaders/solidCircle.frag",
+        "testbed/gl/shaders/solidCapsule.frag",
+        "testbed/gl/shaders/line.vert"
+      ],
+      "defect_count_9b": 4
+    },
+    {
+      "bucket": "05_dataviz_maps",
+      "repo": "observablehq__plot",
+      "curated_path": "curated/05_dataviz_maps/observablehq__plot",
+      "verified_spdx": "ISC",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_4_HIGH_FPS_DATAVIZ_MAPS",
+      "scores": {
+        "shader_gpu_math": 12,
+        "scroll_camera_choreo": 16,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 15,
+        "originality_signal": 20,
+        "total": 83
+      },
+      "metrics": {
+        "source_files": 218,
+        "total_loc": 25467,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 121,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 8,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 1807,
+        "disk_kb": 82251.2,
+        "stripped_binaries": 12,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "dom_webgl_sync",
+        "flip_morph",
+        "noise_procedural",
+        "physics_math",
+        "rive_lottie",
+        "scroll_trigger",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "svg_morph_filters",
+        "timeline_spring"
+      ],
+      "key_files": [
+        "src/marks/axis.js",
+        "src/plot.js",
+        "src/scales.d.ts",
+        "src/options.js",
+        "src/scales.js"
+      ],
+      "defect_count_9b": 3
+    },
+    {
+      "bucket": "05_dataviz_maps",
+      "repo": "vega__vega",
+      "curated_path": "curated/05_dataviz_maps/vega__vega",
+      "verified_spdx": "BSD-3-Clause",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_4_HIGH_FPS_DATAVIZ_MAPS",
+      "scores": {
+        "shader_gpu_math": 12,
+        "scroll_camera_choreo": 12,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 19,
+        "originality_signal": 20,
+        "total": 83
+      },
+      "metrics": {
+        "source_files": 585,
+        "total_loc": 40404,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 63,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 1878,
+        "disk_kb": 78196.9,
+        "stripped_binaries": 4,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 7,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "dom_webgl_sync",
+        "flip_morph",
+        "msdf_3d_text",
+        "noise_procedural",
+        "physics_math",
+        "rive_lottie",
+        "split_kinetic_type",
+        "svg_morph_filters",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "packages/vega-scenegraph/src/SVGRenderer.js",
+        "packages/vega-scenegraph/schema.js",
+        "packages/vega-scenegraph/src/SVGStringRenderer.js",
+        "packages/vega-scenegraph/src/path/render.js",
+        "packages/vega-scenegraph/src/CanvasHandler.js",
+        "packages/vega-scenegraph/src/marks/group.js",
+        "packages/vega-scenegraph/src/Handler.js",
+        "packages/vega-scenegraph/src/Renderer.js"
+      ],
+      "defect_count_9b": 1
+    },
+    {
+      "bucket": "06_2d_canvas_creative",
+      "repo": "tsparticles__tsparticles",
+      "curated_path": "curated/06_2d_canvas_creative/tsparticles__tsparticles",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_7_VECTOR_RIVE_LOTTIE_KINETIC_TYPE",
+      "scores": {
+        "shader_gpu_math": 11,
+        "scroll_camera_choreo": 4,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 20,
+        "originality_signal": 20,
+        "total": 82
+      },
+      "metrics": {
+        "source_files": 899,
+        "total_loc": 43263,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 719,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 1694,
+        "disk_kb": 3534.1,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 2,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "audio_dsp",
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "noise_procedural",
+        "scroll_trigger",
+        "split_kinetic_type",
+        "svg_morph_filters",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "engine/src/Core/Particle.ts",
+        "engine/src/Core/ParticlesManager.ts",
+        "bundles/pjs/src/VincentGarreau/particles.ts",
+        "engine/src/Options/Classes/Particles/ParticlesOptions.ts",
+        "bundles/pjs/src/VincentGarreau/IParticlesJS.ts",
+        "bundles/pjs/src/marcbruederlin/Particles.ts",
+        "bundles/particles/src/particles.lazy.ts",
+        "bundles/particles/src/particles.ts"
+      ],
+      "defect_count_9b": 0
+    },
+    {
+      "bucket": "08_vector_rive_svg_type",
+      "repo": "LottieFiles__dotlottie-web",
+      "curated_path": "curated/08_vector_rive_svg_type/LottieFiles__dotlottie-web",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+      "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+      "distillation_lane_27b": "LANE_7_VECTOR_RIVE_LOTTIE_KINETIC_TYPE",
+      "scores": {
+        "shader_gpu_math": 18,
+        "scroll_camera_choreo": 9,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 15,
+        "originality_signal": 20,
+        "total": 82
+      },
+      "metrics": {
+        "source_files": 162,
+        "total_loc": 27009,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 125,
+        "svelte_files": 2,
+        "react_files": 48,
+        "vue_files": 4,
+        "tailwind_hits": 3,
+        "svelte5_runes_hits": 2,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 474,
+        "disk_kb": 20602.9,
+        "stripped_binaries": 5,
+        "stripped_fonts": 3,
+        "stripped_bloat_items": 4,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "gpgpu_compute",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "rive_lottie",
+        "scroll_trigger",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "packages/web/src/webgl/dotlottie-player.js",
+        "packages/web/src/webgl/dotlottie-player.d.ts",
+        "packages/web/src/webgl/dotlottie-player.wasm.d.ts",
+        "apps/viewer/src/hooks/use-camera.ts",
+        "packages/web/src/webgl/dotlottie-webgl.ts"
+      ],
+      "defect_count_9b": 4
+    },
+    {
+      "bucket": "00_studio_showcases",
+      "repo": "pmndrs__uikit",
+      "curated_path": "curated/00_studio_showcases/pmndrs__uikit",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+      "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+      "distillation_lane_27b": "LANE_2_DOM_TO_WEBGL_SYNC_SCROLL",
+      "scores": {
+        "shader_gpu_math": 16,
+        "scroll_camera_choreo": 15,
+        "dom_webgl_vec_type": 14,
+        "production_hygiene": 16,
+        "originality_signal": 20,
+        "total": 81
+      },
+      "metrics": {
+        "source_files": 315,
+        "total_loc": 27362,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 296,
+        "svelte_files": 0,
+        "react_files": 80,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 525,
+        "disk_kb": 9141.3,
+        "stripped_binaries": 17,
+        "stripped_fonts": 2,
+        "stripped_bloat_items": 4,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "fbo_pingpong",
+        "msdf_3d_text",
+        "pbr_shader_ext",
+        "physics_math",
+        "sdf_raymarch",
+        "smooth_scroll",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "packages/uikit/src/scroll.ts",
+        "packages/uikit/src/panel/material/shader.ts"
+      ],
+      "defect_count_9b": 9
+    },
+    {
+      "bucket": "08_vector_rive_svg_type",
+      "repo": "rive-app__rive-wasm",
+      "curated_path": "curated/08_vector_rive_svg_type/rive-app__rive-wasm",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_7_VECTOR_RIVE_LOTTIE_KINETIC_TYPE",
+      "scores": {
+        "shader_gpu_math": 11,
+        "scroll_camera_choreo": 12,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 17,
+        "originality_signal": 20,
+        "total": 80
+      },
+      "metrics": {
+        "source_files": 87,
+        "total_loc": 23588,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 37,
+        "svelte_files": 4,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 2
+      },
+      "curated_stats": {
+        "files": 339,
+        "disk_kb": 22260.6,
+        "stripped_binaries": 18,
+        "stripped_fonts": 1,
+        "stripped_bloat_items": 5,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "audio_dsp",
+        "camera_rails",
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "msdf_3d_text",
+        "pbr_shader_ext",
+        "physics_math",
+        "rive_lottie",
+        "scroll_trigger",
+        "split_kinetic_type",
+        "timeline_spring"
+      ],
+      "key_files": [
+        "wasm/js/webgl2_renderer.js",
+        "wasm/js/canvas_offscreen_webgl2.js"
+      ],
+      "defect_count_9b": 10
+    },
+    {
+      "bucket": "03_3d_webgl_webgpu",
+      "repo": "flo-bit__room",
+      "curated_path": "curated/03_3d_webgl_webgpu/flo-bit__room",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "NATIVE_SVELTE5",
+      "framework_directive": "NATIVE_SVELTE5_STRIP_TAILWIND_TO_NATIVE_CSS",
+      "distillation_lane_27b": "LANE_1_SVELTE5_THRELTE_NATIVE",
+      "scores": {
+        "shader_gpu_math": 18,
+        "scroll_camera_choreo": 10,
+        "dom_webgl_vec_type": 17,
+        "production_hygiene": 14,
+        "originality_signal": 20,
+        "total": 79
+      },
+      "metrics": {
+        "source_files": 254,
+        "total_loc": 17328,
+        "shader_files": 3,
+        "shader_loc": 204,
+        "ts_files": 57,
+        "svelte_files": 188,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 2,
+        "svelte5_runes_hits": 185,
+        "svelte4_legacy_hits": 2
+      },
+      "curated_stats": {
+        "files": 402,
+        "disk_kb": 2623.0,
+        "stripped_binaries": 2,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "audio_dsp",
+        "camera_rails",
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "split_kinetic_type",
+        "svg_morph_filters",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/lib/components/audio/audio-visualizations/analysis/audio_analysis.js",
+        "src/lib/components/extra/color-picker/shaders/library.glsl",
+        "src/lib/components/audio/waveform-audio-player/WaveformAudioPlayer.svelte",
+        "src/lib/components/3d/depth3d/Scene.svelte",
+        "src/lib/room/Scene.svelte",
+        "src/lib/components/audio/audio-visualizations/BarVisualizer.svelte",
+        "src/lib/components/base/scroll-area/ScrollArea.svelte",
+        "src/lib/components/audio/audio-visualizations/analysis/utils.ts"
+      ],
+      "defect_count_9b": 5
+    },
+    {
+      "bucket": "04_shaders_postfx",
+      "repo": "paper-design__shaders",
+      "curated_path": "curated/04_shaders_postfx/paper-design__shaders",
+      "verified_spdx": "Apache-2.0",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+      "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+      "distillation_lane_27b": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+      "scores": {
+        "shader_gpu_math": 16,
+        "scroll_camera_choreo": 12,
+        "dom_webgl_vec_type": 12,
+        "production_hygiene": 19,
+        "originality_signal": 20,
+        "total": 79
+      },
+      "metrics": {
+        "source_files": 236,
+        "total_loc": 26044,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 230,
+        "svelte_files": 0,
+        "react_files": 147,
+        "vue_files": 0,
+        "tailwind_hits": 2,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 353,
+        "disk_kb": 4806.4,
+        "stripped_binaries": 2,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "noise_procedural",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "scroll_trigger",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "packages/shaders/src/shaders/liquid-metal.ts",
+        "packages/shaders/src/shader-mount.ts",
+        "packages/shaders/src/shaders/gem-smoke.ts",
+        "packages/shaders/src/shaders/paper-texture.ts",
+        "packages/shaders/src/shaders/heatmap.ts",
+        "packages/shaders/src/shaders/fluted-glass.ts",
+        "packages/shaders/src/shaders/halftone-cmyk.ts",
+        "packages/shaders/src/shaders/halftone-dots.ts"
+      ],
+      "defect_count_9b": 2
+    },
+    {
+      "bucket": "07_physics_math",
+      "repo": "pmndrs__cannon-es",
+      "curated_path": "curated/07_physics_math/pmndrs__cannon-es",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_5_PHYSICS_SIMULATION_MATH",
+      "scores": {
+        "shader_gpu_math": 10,
+        "scroll_camera_choreo": 20,
+        "dom_webgl_vec_type": 17,
+        "production_hygiene": 12,
+        "originality_signal": 20,
+        "total": 79
+      },
+      "metrics": {
+        "source_files": 124,
+        "total_loc": 28669,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 63,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 242,
+        "disk_kb": 4249.5,
+        "stripped_binaries": 1,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 4,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "flip_morph",
+        "msdf_3d_text",
+        "noise_procedural",
+        "physics_math",
+        "split_kinetic_type",
+        "timeline_spring"
+      ],
+      "key_files": [
+        "src/world/Narrowphase.ts",
+        "docs/assets/style.css",
+        "docs/assets/icons.css",
+        "examples/js/Demo.js",
+        "src/world/World.ts"
+      ],
+      "defect_count_9b": 5
+    },
+    {
+      "bucket": "01_motion_engines",
+      "repo": "juliangarnier__anime",
+      "curated_path": "curated/01_motion_engines/juliangarnier__anime",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_3_SCROLL_TRANSITIONS_CHOREOGRAPHY",
+      "scores": {
+        "shader_gpu_math": 11,
+        "scroll_camera_choreo": 14,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 12,
+        "originality_signal": 20,
+        "total": 77
+      },
+      "metrics": {
+        "source_files": 144,
+        "total_loc": 22072,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 285,
+        "disk_kb": 2847.8,
+        "stripped_binaries": 3,
+        "stripped_fonts": 3,
+        "stripped_bloat_items": 4,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "audio_dsp",
+        "camera_rails",
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "msdf_3d_text",
+        "physics_math",
+        "rive_lottie",
+        "split_kinetic_type",
+        "svg_morph_filters",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/events/scroll.js",
+        "examples/onscroll-sticky/index.html",
+        "examples/onscroll-responsive-scope/index.html",
+        "examples/draggable-mouse-scroll-snap-carousel/index.js",
+        "examples/auto-layout/onscroll/index.html",
+        "examples/onscroll-sticky/index.js",
+        "examples/draggable-mouse-scroll-snap-carousel/index.html",
+        "examples/auto-layout/onscroll/index.js"
+      ],
+      "defect_count_9b": 8
+    },
+    {
+      "bucket": "09_audio_reactive",
+      "repo": "rocksdanister__audio-visualizer-wallpaper",
+      "curated_path": "curated/09_audio_reactive/rocksdanister__audio-visualizer-wallpaper",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_8_AUDIO_REACTIVE_DSP_SHADERS",
+      "scores": {
+        "shader_gpu_math": 18,
+        "scroll_camera_choreo": 15,
+        "dom_webgl_vec_type": 13,
+        "production_hygiene": 10,
+        "originality_signal": 20,
+        "total": 76
+      },
+      "metrics": {
+        "source_files": 56,
+        "total_loc": 28109,
+        "shader_files": 1,
+        "shader_loc": 51,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 98,
+        "disk_kb": 6820.2,
+        "stripped_binaries": 17,
+        "stripped_fonts": 3,
+        "stripped_bloat_items": 5,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "fbo_pingpong",
+        "noise_procedural",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "split_kinetic_type",
+        "timeline_spring"
+      ],
+      "key_files": [
+        "src/Music TV/js/threejs/jsm/shaders/FilmShader.js",
+        "src/Living Room/js/threejs/jsm/shaders/FilmShader.js",
+        "src/Music TV/js/threejs/jsm/postprocessing/ShaderPass.js",
+        "src/Living Room/js/threejs/jsm/postprocessing/ShaderPass.js",
+        "src/Ferrari 458/js/threejs/jsm/postprocessing/ShaderPass.js",
+        "src/Music TV/js/threejs/jsm/shaders/LuminosityHighPassShader.js",
+        "src/Living Room/js/threejs/jsm/shaders/LuminosityHighPassShader.js",
+        "src/Ferrari 458/js/threejs/jsm/shaders/LuminosityHighPassShader.js"
+      ],
+      "defect_count_9b": 8
+    },
+    {
+      "bucket": "02_scroll_transitions",
+      "repo": "bramus__view-transitions-demos",
+      "curated_path": "curated/02_scroll_transitions/bramus__view-transitions-demos",
+      "verified_spdx": "Apache-2.0",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_3_SCROLL_TRANSITIONS_CHOREOGRAPHY",
+      "scores": {
+        "shader_gpu_math": 0,
+        "scroll_camera_choreo": 17,
+        "dom_webgl_vec_type": 14,
+        "production_hygiene": 17,
+        "originality_signal": 20,
+        "total": 75
+      },
+      "metrics": {
+        "source_files": 132,
+        "total_loc": 10509,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 189,
+        "disk_kb": 4870.8,
+        "stripped_binaries": 25,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 2,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "flip_morph",
+        "rive_lottie",
+        "scroll_trigger",
+        "split_kinetic_type",
+        "timeline_spring"
+      ],
+      "key_files": [
+        "src/scrolling/offscreen-elements/shared/styles.css"
+      ],
+      "defect_count_9b": 0
+    },
+    {
+      "bucket": "03_3d_webgl_webgpu",
+      "repo": "greggman__twgl.js",
+      "curated_path": "curated/03_3d_webgl_webgpu/greggman__twgl.js",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+      "scores": {
+        "shader_gpu_math": 16,
+        "scroll_camera_choreo": 13,
+        "dom_webgl_vec_type": 17,
+        "production_hygiene": 9,
+        "originality_signal": 20,
+        "total": 75
+      },
+      "metrics": {
+        "source_files": 98,
+        "total_loc": 96047,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 2,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 178,
+        "disk_kb": 6300.7,
+        "stripped_binaries": 16,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 8,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "audio_dsp",
+        "camera_rails",
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "flip_morph",
+        "pbr_shader_ext",
+        "physics_math",
+        "split_kinetic_type",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "examples/webgl2-textures.html",
+        "examples/gpgpu-particles.html",
+        "examples/transform-feedback-particles.html",
+        "examples/webgl-cube.html",
+        "examples/transform-feedback-particles-va.html",
+        "examples/camera.html",
+        "examples/depthtexture-webgl1.html",
+        "examples/js/shadertoy-harness.js"
+      ],
+      "defect_count_9b": 12
+    },
+    {
+      "bucket": "04_shaders_postfx",
+      "repo": "FarazzShaikh__THREE-CustomShaderMaterial",
+      "curated_path": "curated/04_shaders_postfx/FarazzShaikh__THREE-CustomShaderMaterial",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+      "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+      "distillation_lane_27b": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+      "scores": {
+        "shader_gpu_math": 20,
+        "scroll_camera_choreo": 11,
+        "dom_webgl_vec_type": 7,
+        "production_hygiene": 19,
+        "originality_signal": 18,
+        "total": 75
+      },
+      "metrics": {
+        "source_files": 69,
+        "total_loc": 4448,
+        "shader_files": 18,
+        "shader_loc": 463,
+        "ts_files": 44,
+        "svelte_files": 0,
+        "react_files": 28,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 85,
+        "disk_kb": 474.9,
+        "stripped_binaries": 9,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "dataviz_transition",
+        "fbo_pingpong",
+        "noise_procedural",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "examples/src/Examples/MetalBunny/Scene.tsx",
+        "examples/src/Examples/Waves/Scene.tsx",
+        "examples/src/Examples/Shadows/Scene.tsx",
+        "examples/src/Examples/Instances/Scene.tsx",
+        "examples/src/Examples/Caustics/fs.glsl",
+        "examples/src/Examples/Vanilla/Scene.tsx",
+        "examples/src/Examples/default/Scene.tsx",
+        "examples/src/Examples/Points/Scene.tsx"
+      ],
+      "defect_count_9b": 1
+    },
+    {
+      "bucket": "06_2d_canvas_creative",
+      "repo": "rough-stuff__rough",
+      "curated_path": "curated/06_2d_canvas_creative/rough-stuff__rough",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_7_VECTOR_RIVE_LOTTIE_KINETIC_TYPE",
+      "scores": {
+        "shader_gpu_math": 4,
+        "scroll_camera_choreo": 4,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 15,
+        "originality_signal": 18,
+        "total": 75
+      },
+      "metrics": {
+        "source_files": 68,
+        "total_loc": 4138,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 17,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 77,
+        "disk_kb": 771.1,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "msdf_3d_text",
+        "physics_math",
+        "split_kinetic_type",
+        "svg_morph_filters"
+      ],
+      "key_files": [
+        "src/renderer.ts",
+        "src/generator.ts",
+        "src/canvas.ts",
+        "src/svg.ts",
+        "visual-tests/canvas/path5.html"
+      ],
+      "defect_count_9b": 1
+    },
+    {
+      "bucket": "02_scroll_transitions",
+      "repo": "locomotivemtl__locomotive-scroll",
+      "curated_path": "curated/02_scroll_transitions/locomotivemtl__locomotive-scroll",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_3_SCROLL_TRANSITIONS_CHOREOGRAPHY",
+      "scores": {
+        "shader_gpu_math": 7,
+        "scroll_camera_choreo": 18,
+        "dom_webgl_vec_type": 15,
+        "production_hygiene": 14,
+        "originality_signal": 20,
+        "total": 74
+      },
+      "metrics": {
+        "source_files": 82,
+        "total_loc": 9747,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 19,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 2,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 197,
+        "disk_kb": 1031.3,
+        "stripped_binaries": 0,
+        "stripped_fonts": 5,
+        "stripped_bloat_items": 5,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "dom_webgl_sync",
+        "flip_morph",
+        "msdf_3d_text",
+        "physics_math",
+        "scroll_trigger",
+        "smooth_scroll",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "packages/lib/core/ScrollElement.ts",
+        "packages/landing/assets/scripts/modules/Scroll.js",
+        "packages/demo/src/scripts/classes/Scroll.ts"
+      ],
+      "defect_count_9b": 6
+    },
+    {
+      "bucket": "06_2d_canvas_creative",
+      "repo": "jonobr1__two.js",
+      "curated_path": "curated/06_2d_canvas_creative/jonobr1__two.js",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_7_VECTOR_RIVE_LOTTIE_KINETIC_TYPE",
+      "scores": {
+        "shader_gpu_math": 8,
+        "scroll_camera_choreo": 0,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 19,
+        "originality_signal": 20,
+        "total": 74
+      },
+      "metrics": {
+        "source_files": 119,
+        "total_loc": 32943,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 50,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 8,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 301,
+        "disk_kb": 3119.5,
+        "stripped_binaries": 1,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 6,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "msdf_3d_text",
+        "pbr_shader_ext",
+        "physics_math",
+        "split_kinetic_type",
+        "svg_morph_filters"
+      ],
+      "key_files": [
+        "src/renderers/webgl.js",
+        "src/renderers/webgl.d.ts",
+        "src/utils/shaders.js"
+      ],
+      "defect_count_9b": 2
+    },
+    {
+      "bucket": "08_vector_rive_svg_type",
+      "repo": "opentypejs__opentype.js",
+      "curated_path": "curated/08_vector_rive_svg_type/opentypejs__opentype.js",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_7_VECTOR_RIVE_LOTTIE_KINETIC_TYPE",
+      "scores": {
+        "shader_gpu_math": 10,
+        "scroll_camera_choreo": 4,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 13,
+        "originality_signal": 20,
+        "total": 74
+      },
+      "metrics": {
+        "source_files": 85,
+        "total_loc": 23395,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 1,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 141,
+        "disk_kb": 1143.8,
+        "stripped_binaries": 0,
+        "stripped_fonts": 46,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "audio_dsp",
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "flip_morph",
+        "msdf_3d_text",
+        "physics_math",
+        "rive_lottie",
+        "split_kinetic_type",
+        "svg_morph_filters",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/hintingtt.mjs",
+        "src/tables/cff.mjs",
+        "src/parse.mjs",
+        "src/types.mjs",
+        "src/tables/name.mjs"
+      ],
+      "defect_count_9b": 1
+    },
+    {
+      "bucket": "00_studio_showcases",
+      "repo": "codrops__ScrollAnimationsGrid",
+      "curated_path": "curated/00_studio_showcases/codrops__ScrollAnimationsGrid",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_3_SCROLL_TRANSITIONS_CHOREOGRAPHY",
+      "scores": {
+        "shader_gpu_math": 8,
+        "scroll_camera_choreo": 20,
+        "dom_webgl_vec_type": 11,
+        "production_hygiene": 16,
+        "originality_signal": 18,
+        "total": 73
+      },
+      "metrics": {
+        "source_files": 28,
+        "total_loc": 4473,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 54,
+        "disk_kb": 580.3,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 7,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "dom_webgl_sync",
+        "physics_math",
+        "scroll_trigger",
+        "smooth_scroll",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "css/base.css",
+        "index12.html",
+        "index11.html",
+        "index10.html",
+        "index9.html"
+      ],
+      "defect_count_9b": 10
+    },
+    {
+      "bucket": "00_studio_showcases",
+      "repo": "codrops__codrops-sketches",
+      "curated_path": "curated/00_studio_showcases/codrops__codrops-sketches",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_3_SCROLL_TRANSITIONS_CHOREOGRAPHY",
+      "scores": {
+        "shader_gpu_math": 0,
+        "scroll_camera_choreo": 17,
+        "dom_webgl_vec_type": 17,
+        "production_hygiene": 12,
+        "originality_signal": 20,
+        "total": 73
+      },
+      "metrics": {
+        "source_files": 87,
+        "total_loc": 10125,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 141,
+        "disk_kb": 5015.8,
+        "stripped_binaries": 3,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 1,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "dom_webgl_sync",
+        "scroll_trigger",
+        "smooth_scroll",
+        "split_kinetic_type",
+        "svg_morph_filters",
+        "timeline_spring"
+      ],
+      "key_files": [
+        "024-infinite-loop-scrolling/css/base.css",
+        "025-infinite-loop-scrolling-horizontal/css/base.css",
+        "029-infinite-loop-scrolling-animation-4/css/base.css",
+        "027-infinite-loop-scrolling-animation-2/css/base.css",
+        "026-infinite-loop-scrolling-animation/css/base.css",
+        "022-svg-path-page-transition-horizontal/css/base.css",
+        "021-svg-path-page-transition-vertical/css/base.css",
+        "028-infinite-loop-scrolling-animation-3/css/base.css"
+      ],
+      "defect_count_9b": 13
+    },
+    {
+      "bucket": "05_dataviz_maps",
+      "repo": "chartjs__Chart.js",
+      "curated_path": "curated/05_dataviz_maps/chartjs__Chart.js",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_4_HIGH_FPS_DATAVIZ_MAPS",
+      "scores": {
+        "shader_gpu_math": 8,
+        "scroll_camera_choreo": 6,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 19,
+        "originality_signal": 20,
+        "total": 73
+      },
+      "metrics": {
+        "source_files": 121,
+        "total_loc": 27997,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 72,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 3,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 1870,
+        "disk_kb": 17186.4,
+        "stripped_binaries": 1,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "flip_morph",
+        "msdf_3d_text",
+        "physics_math",
+        "split_kinetic_type",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/types/index.ts",
+        "src/core/core.scale.js",
+        "src/plugins/plugin.tooltip.js",
+        "src/core/core.controller.js",
+        "src/core/core.datasetController.js"
+      ],
+      "defect_count_9b": 1
+    },
+    {
+      "bucket": "08_vector_rive_svg_type",
+      "repo": "bradley__Blotter",
+      "curated_path": "curated/08_vector_rive_svg_type/bradley__Blotter",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_7_VECTOR_RIVE_LOTTIE_KINETIC_TYPE",
+      "scores": {
+        "shader_gpu_math": 12,
+        "scroll_camera_choreo": 12,
+        "dom_webgl_vec_type": 17,
+        "production_hygiene": 12,
+        "originality_signal": 20,
+        "total": 73
+      },
+      "metrics": {
+        "source_files": 43,
+        "total_loc": 30034,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 54,
+        "disk_kb": 769.0,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 2,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "flip_morph",
+        "noise_procedural",
+        "pbr_shader_ext",
+        "physics_math",
+        "rive_lottie",
+        "split_kinetic_type"
+      ],
+      "key_files": [
+        "src/assets/shaders/easing.js",
+        "src/assets/shaders/core/line_math.js",
+        "src/assets/shaders/noise4D.js",
+        "src/assets/shaders/noise3D.js",
+        "src/assets/shaders/noise2D.js",
+        "src/assets/shaders/core/blending.js"
+      ],
+      "defect_count_9b": 9
+    },
+    {
+      "bucket": "00_studio_showcases",
+      "repo": "pmndrs__react-three-fiber",
+      "curated_path": "curated/00_studio_showcases/pmndrs__react-three-fiber",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+      "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+      "distillation_lane_27b": "LANE_2_DOM_TO_WEBGL_SYNC_SCROLL",
+      "scores": {
+        "shader_gpu_math": 13,
+        "scroll_camera_choreo": 12,
+        "dom_webgl_vec_type": 10,
+        "production_hygiene": 18,
+        "originality_signal": 18,
+        "total": 71
+      },
+      "metrics": {
+        "source_files": 90,
+        "total_loc": 8888,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 84,
+        "svelte_files": 0,
+        "react_files": 58,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 215,
+        "disk_kb": 2452.8,
+        "stripped_binaries": 3,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 5,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "flip_morph",
+        "pbr_shader_ext",
+        "physics_math",
+        "split_kinetic_type",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "packages/test-renderer/src/WebGL2RenderingContext.ts",
+        "example/src/demos/ShaderMaterial.tsx"
+      ],
+      "defect_count_9b": 3
+    },
+    {
+      "bucket": "06_2d_canvas_creative",
+      "repo": "mattdesl__canvas-sketch",
+      "curated_path": "curated/06_2d_canvas_creative/mattdesl__canvas-sketch",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_7_VECTOR_RIVE_LOTTIE_KINETIC_TYPE",
+      "scores": {
+        "shader_gpu_math": 16,
+        "scroll_camera_choreo": 7,
+        "dom_webgl_vec_type": 16,
+        "production_hygiene": 12,
+        "originality_signal": 20,
+        "total": 71
+      },
+      "metrics": {
+        "source_files": 71,
+        "total_loc": 8319,
+        "shader_files": 2,
+        "shader_loc": 72,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 1,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 110,
+        "disk_kb": 2072.5,
+        "stripped_binaries": 5,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 2,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "noise_procedural",
+        "pbr_shader_ext",
+        "physics_math",
+        "split_kinetic_type",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "examples/experimental/webgl-2d.js",
+        "examples/shader.js",
+        "examples/experimental/webgl-2d-test.js",
+        "examples/animated-three-sphere-shader.js",
+        "examples/animated-regl-fullscreen-shader.js",
+        "examples/assets/shaders/topomap.frag",
+        "examples/assets/shaders/topomap.vert"
+      ],
+      "defect_count_9b": 5
+    },
+    {
+      "bucket": "00_studio_showcases",
+      "repo": "codrops__ScrollBasedLayoutAnimations",
+      "curated_path": "curated/00_studio_showcases/codrops__ScrollBasedLayoutAnimations",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_3_SCROLL_TRANSITIONS_CHOREOGRAPHY",
+      "scores": {
+        "shader_gpu_math": 0,
+        "scroll_camera_choreo": 17,
+        "dom_webgl_vec_type": 16,
+        "production_hygiene": 12,
+        "originality_signal": 18,
+        "total": 70
+      },
+      "metrics": {
+        "source_files": 5,
+        "total_loc": 2666,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 151,
+        "disk_kb": 5612.6,
+        "stripped_binaries": 2,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 5,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "dom_webgl_sync",
+        "flip_morph",
+        "msdf_3d_text",
+        "rive_lottie",
+        "scroll_trigger",
+        "smooth_scroll",
+        "split_kinetic_type",
+        "timeline_spring"
+      ],
+      "key_files": [
+        "css/base.css",
+        "index2.html",
+        "index.html",
+        "js/index.js",
+        "js/utils.js"
+      ],
+      "defect_count_9b": 1
+    },
+    {
+      "bucket": "00_studio_showcases",
+      "repo": "darkroomengineering__hamo",
+      "curated_path": "curated/00_studio_showcases/darkroomengineering__hamo",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+      "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+      "distillation_lane_27b": "LANE_3_SCROLL_TRANSITIONS_CHOREOGRAPHY",
+      "scores": {
+        "shader_gpu_math": 3,
+        "scroll_camera_choreo": 15,
+        "dom_webgl_vec_type": 13,
+        "production_hygiene": 14,
+        "originality_signal": 18,
+        "total": 70
+      },
+      "metrics": {
+        "source_files": 32,
+        "total_loc": 3956,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 21,
+        "svelte_files": 0,
+        "react_files": 16,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 58,
+        "disk_kb": 146.8,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "dom_webgl_sync",
+        "rive_lottie",
+        "scroll_trigger",
+        "smooth_scroll",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "playground/react/scroll-trigger-app.tsx",
+        "playground/react/scroll-trigger-style.css",
+        "packages/react/src/use-scroll-trigger/index.ts",
+        "packages/react/src/use-scroll-trigger/debugger.tsx"
+      ],
+      "defect_count_9b": 1
+    },
+    {
+      "bucket": "01_motion_engines",
+      "repo": "Popmotion__popmotion",
+      "curated_path": "curated/01_motion_engines/Popmotion__popmotion",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_3_SCROLL_TRANSITIONS_CHOREOGRAPHY",
+      "scores": {
+        "shader_gpu_math": 7,
+        "scroll_camera_choreo": 14,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 9,
+        "originality_signal": 20,
+        "total": 70
+      },
+      "metrics": {
+        "source_files": 282,
+        "total_loc": 19981,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 111,
+        "svelte_files": 0,
+        "react_files": 91,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 565,
+        "disk_kb": 2022.1,
+        "stripped_binaries": 22,
+        "stripped_fonts": 4,
+        "stripped_bloat_items": 4,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "flip_morph",
+        "physics_math",
+        "rive_lottie",
+        "split_kinetic_type",
+        "svg_morph_filters",
+        "timeline_spring"
+      ],
+      "key_files": [
+        "packages/site/pages/pure/learn/velocity-and-physics.js",
+        "packages/site/pages/pure/learn/morph-svg.js",
+        "packages/site/pages/pure/api/physics.js",
+        "packages/site/pages/pure/blog/20170704-manually-set-scroll-while-ios-momentum-scroll-bounces.js"
+      ],
+      "defect_count_9b": 3
+    },
+    {
+      "bucket": "03_3d_webgl_webgpu",
+      "repo": "owenyuwono__poseidon",
+      "curated_path": "curated/03_3d_webgl_webgpu/owenyuwono__poseidon",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+      "scores": {
+        "shader_gpu_math": 16,
+        "scroll_camera_choreo": 14,
+        "dom_webgl_vec_type": 15,
+        "production_hygiene": 5,
+        "originality_signal": 20,
+        "total": 70
+      },
+      "metrics": {
+        "source_files": 34,
+        "total_loc": 5576,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 51,
+        "disk_kb": 2485.5,
+        "stripped_binaries": 4,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "audio_dsp",
+        "camera_rails",
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "fbo_pingpong",
+        "noise_procedural",
+        "physics_math",
+        "rive_lottie",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/util/flyCamera.js"
+      ],
+      "defect_count_9b": 4
+    },
+    {
+      "bucket": "05_dataviz_maps",
+      "repo": "vasturiano__force-graph",
+      "curated_path": "curated/05_dataviz_maps/vasturiano__force-graph",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_4_HIGH_FPS_DATAVIZ_MAPS",
+      "scores": {
+        "shader_gpu_math": 9,
+        "scroll_camera_choreo": 4,
+        "dom_webgl_vec_type": 16,
+        "production_hygiene": 16,
+        "originality_signal": 18,
+        "total": 70
+      },
+      "metrics": {
+        "source_files": 42,
+        "total_loc": 3247,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 1,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 64,
+        "disk_kb": 4760.3,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "dom_webgl_sync",
+        "msdf_3d_text",
+        "noise_procedural",
+        "physics_math",
+        "split_kinetic_type",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/force-graph.js",
+        "src/canvas-force-graph.js",
+        "src/index.d.ts",
+        "example/dagre/index.html",
+        "example/build-a-graph/index.html"
+      ],
+      "defect_count_9b": 1
+    },
+    {
+      "bucket": "06_2d_canvas_creative",
+      "repo": "konvajs__konva",
+      "curated_path": "curated/06_2d_canvas_creative/konvajs__konva",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_7_VECTOR_RIVE_LOTTIE_KINETIC_TYPE",
+      "scores": {
+        "shader_gpu_math": 10,
+        "scroll_camera_choreo": 8,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 12,
+        "originality_signal": 20,
+        "total": 70
+      },
+      "metrics": {
+        "source_files": 64,
+        "total_loc": 24690,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 63,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 167,
+        "disk_kb": 2578.7,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "dom_webgl_sync",
+        "flip_morph",
+        "msdf_3d_text",
+        "noise_procedural",
+        "physics_math",
+        "split_kinetic_type",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/Node.ts",
+        "src/shapes/Transformer.ts",
+        "src/Shape.ts",
+        "src/Util.ts",
+        "src/shapes/Text.ts"
+      ],
+      "defect_count_9b": 2
+    },
+    {
+      "bucket": "07_physics_math",
+      "repo": "pmndrs__react-three-rapier",
+      "curated_path": "curated/07_physics_math/pmndrs__react-three-rapier",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+      "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+      "distillation_lane_27b": "LANE_5_PHYSICS_SIMULATION_MATH",
+      "scores": {
+        "shader_gpu_math": 10,
+        "scroll_camera_choreo": 14,
+        "dom_webgl_vec_type": 6,
+        "production_hygiene": 20,
+        "originality_signal": 20,
+        "total": 70
+      },
+      "metrics": {
+        "source_files": 64,
+        "total_loc": 7400,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 61,
+        "svelte_files": 0,
+        "react_files": 54,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 113,
+        "disk_kb": 648.1,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 4,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "physics_math",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "packages/react-three-rapier/src/components/Physics.tsx"
+      ],
+      "defect_count_9b": 1
+    },
+    {
+      "bucket": "08_vector_rive_svg_type",
+      "repo": "airbnb__lottie-web",
+      "curated_path": "curated/08_vector_rive_svg_type/airbnb__lottie-web",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_GOLD",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_7_VECTOR_RIVE_LOTTIE_KINETIC_TYPE",
+      "scores": {
+        "shader_gpu_math": 11,
+        "scroll_camera_choreo": 11,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 8,
+        "originality_signal": 20,
+        "total": 70
+      },
+      "metrics": {
+        "source_files": 186,
+        "total_loc": 22249,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 1,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 206,
+        "disk_kb": 6308.3,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 1,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "fbo_pingpong",
+        "msdf_3d_text",
+        "physics_math",
+        "rive_lottie",
+        "split_kinetic_type",
+        "svg_morph_filters",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "player/js/elements/htmlElements/HCameraElement.js",
+        "player/js/elements/AudioElement.js",
+        "player/js/utils/audio/AudioController.js"
+      ],
+      "defect_count_9b": 4
+    },
+    {
+      "bucket": "08_vector_rive_svg_type",
+      "repo": "rive-app__rive-react",
+      "curated_path": "curated/08_vector_rive_svg_type/rive-app__rive-react",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+      "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+      "distillation_lane_27b": "LANE_7_VECTOR_RIVE_LOTTIE_KINETIC_TYPE",
+      "scores": {
+        "shader_gpu_math": 5,
+        "scroll_camera_choreo": 7,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 18,
+        "originality_signal": 20,
+        "total": 70
+      },
+      "metrics": {
+        "source_files": 67,
+        "total_loc": 5731,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 63,
+        "svelte_files": 0,
+        "react_files": 41,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 122,
+        "disk_kb": 11404.5,
+        "stripped_binaries": 0,
+        "stripped_fonts": 1,
+        "stripped_bloat_items": 4,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "dom_webgl_sync",
+        "msdf_3d_text",
+        "physics_math",
+        "rive_lottie",
+        "scroll_trigger",
+        "split_kinetic_type",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "examples/src/components/DataBindingTests.tsx",
+        "examples/src/components/DataBindingTests.stories.tsx",
+        "examples/src/components/Semantics.tsx",
+        "src/hooks/useRive.tsx",
+        "src/types.ts"
+      ],
+      "defect_count_9b": 1
+    },
+    {
+      "bucket": "00_studio_showcases",
+      "repo": "brunosimon__folio-2019",
+      "curated_path": "curated/00_studio_showcases/brunosimon__folio-2019",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_2_DOM_TO_WEBGL_SYNC_SCROLL",
+      "scores": {
+        "shader_gpu_math": 20,
+        "scroll_camera_choreo": 10,
+        "dom_webgl_vec_type": 9,
+        "production_hygiene": 10,
+        "originality_signal": 20,
+        "total": 69
+      },
+      "metrics": {
+        "source_files": 74,
+        "total_loc": 9609,
+        "shader_files": 25,
+        "shader_loc": 531,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 306,
+        "disk_kb": 56348.9,
+        "stripped_binaries": 82,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 2,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "dom_webgl_sync",
+        "noise_procedural",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "split_kinetic_type",
+        "timeline_spring"
+      ],
+      "key_files": [
+        "src/javascript/World/Physics.js",
+        "src/javascript/Camera.js",
+        "src/shaders/matcap/fragment.glsl",
+        "src/shaders/matcap/vertex.glsl",
+        "src/shaders/shadow/fragment.glsl",
+        "src/shaders/partials/cnoise.glsl",
+        "src/shaders/areaFence/fragment.glsl",
+        "src/shaders/areaFloorBorder/fragment.glsl"
+      ],
+      "defect_count_9b": 13
+    },
+    {
+      "bucket": "01_motion_engines",
+      "repo": "sveltejs__svelte",
+      "curated_path": "curated/01_motion_engines/sveltejs__svelte",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "NATIVE_SVELTE5",
+      "framework_directive": "DIRECT_SVELTE5_REFERENCE",
+      "distillation_lane_27b": "LANE_1_SVELTE5_THRELTE_NATIVE",
+      "scores": {
+        "shader_gpu_math": 6,
+        "scroll_camera_choreo": 6,
+        "dom_webgl_vec_type": 17,
+        "production_hygiene": 20,
+        "originality_signal": 20,
+        "total": 69
+      },
+      "metrics": {
+        "source_files": 29,
+        "total_loc": 6215,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 11,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 50,
+        "disk_kb": 684.7,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 2,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "audio_dsp",
+        "dom_webgl_sync",
+        "msdf_3d_text",
+        "split_kinetic_type",
+        "svg_morph_filters",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "packages/svelte/src/transition/index.js",
+        "packages/svelte/src/transition/public.d.ts"
+      ],
+      "defect_count_9b": 0
+    },
+    {
+      "bucket": "01_motion_engines",
+      "repo": "formkit__auto-animate",
+      "curated_path": "curated/01_motion_engines/formkit__auto-animate",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+      "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+      "distillation_lane_27b": "LANE_3_SCROLL_TRANSITIONS_CHOREOGRAPHY",
+      "scores": {
+        "shader_gpu_math": 0,
+        "scroll_camera_choreo": 13,
+        "dom_webgl_vec_type": 19,
+        "production_hygiene": 9,
+        "originality_signal": 20,
+        "total": 68
+      },
+      "metrics": {
+        "source_files": 122,
+        "total_loc": 8028,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 33,
+        "svelte_files": 1,
+        "react_files": 8,
+        "vue_files": 76,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 214,
+        "disk_kb": 560.9,
+        "stripped_binaries": 1,
+        "stripped_fonts": 12,
+        "stripped_bloat_items": 4,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "msdf_3d_text",
+        "scroll_trigger",
+        "smooth_scroll",
+        "split_kinetic_type",
+        "svg_morph_filters",
+        "timeline_spring"
+      ],
+      "key_files": [
+        "src/index.ts",
+        "docs/assets/main.css",
+        "docs/src/sections/SectionUsage.vue",
+        "docs/src/components/CodeExample.vue",
+        "docs/src/components/KickstartPromo.vue"
+      ],
+      "defect_count_9b": 3
+    },
+    {
+      "bucket": "09_audio_reactive",
+      "repo": "jberg__butterchurn",
+      "curated_path": "curated/09_audio_reactive/jberg__butterchurn",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_8_AUDIO_REACTIVE_DSP_SHADERS",
+      "scores": {
+        "shader_gpu_math": 18,
+        "scroll_camera_choreo": 8,
+        "dom_webgl_vec_type": 11,
+        "production_hygiene": 11,
+        "originality_signal": 20,
+        "total": 68
+      },
+      "metrics": {
+        "source_files": 41,
+        "total_loc": 12615,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 1,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 498,
+        "disk_kb": 36177.9,
+        "stripped_binaries": 35,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 4,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "audio_dsp",
+        "camera_rails",
+        "canvas_2d_craft",
+        "fbo_pingpong",
+        "noise_procedural",
+        "pbr_shader_ext",
+        "physics_math",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/rendering/shaders/comp.js",
+        "src/rendering/shaders/warp.js",
+        "src/rendering/shaders/output.js",
+        "src/rendering/shaders/blur/blurHorizontal.js",
+        "src/rendering/shaders/blur/blur.js",
+        "src/rendering/shaders/blur/blurVertical.js",
+        "src/audio/fft.js",
+        "src/audio/audioLevels.js"
+      ],
+      "defect_count_9b": 4
+    },
+    {
+      "bucket": "04_shaders_postfx",
+      "repo": "yomotsu__camera-controls",
+      "curated_path": "curated/04_shaders_postfx/yomotsu__camera-controls",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+      "scores": {
+        "shader_gpu_math": 8,
+        "scroll_camera_choreo": 14,
+        "dom_webgl_vec_type": 14,
+        "production_hygiene": 11,
+        "originality_signal": 20,
+        "total": 67
+      },
+      "metrics": {
+        "source_files": 47,
+        "total_loc": 8595,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 8,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 63,
+        "disk_kb": 321.1,
+        "stripped_binaries": 1,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "physics_math",
+        "split_kinetic_type",
+        "timeline_spring"
+      ],
+      "key_files": [
+        "src/CameraControls.ts",
+        "examples/await-transitions.html",
+        "examples/camera-up.html"
+      ],
+      "defect_count_9b": 4
+    },
+    {
+      "bucket": "06_2d_canvas_creative",
+      "repo": "pixijs__filters",
+      "curated_path": "curated/06_2d_canvas_creative/pixijs__filters",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_7_VECTOR_RIVE_LOTTIE_KINETIC_TYPE",
+      "scores": {
+        "shader_gpu_math": 20,
+        "scroll_camera_choreo": 6,
+        "dom_webgl_vec_type": 14,
+        "production_hygiene": 7,
+        "originality_signal": 20,
+        "total": 67
+      },
+      "metrics": {
+        "source_files": 215,
+        "total_loc": 13945,
+        "shader_files": 81,
+        "shader_loc": 4427,
+        "ts_files": 80,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 242,
+        "disk_kb": 943.7,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "canvas_2d_craft",
+        "fbo_pingpong",
+        "flip_morph",
+        "noise_procedural",
+        "pbr_shader_ext",
+        "postprocessing",
+        "split_kinetic_type",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/color-gradient/color-gradient.wgsl",
+        "src/old-film/old-film.wgsl",
+        "src/color-gradient/color-gradient.frag",
+        "src/godray/perlin.wgsl",
+        "src/glitch/glitch.wgsl",
+        "src/ascii/ascii.wgsl",
+        "src/old-film/old-film.frag",
+        "src/crt/crt.wgsl"
+      ],
+      "defect_count_9b": 3
+    },
+    {
+      "bucket": "02_scroll_transitions",
+      "repo": "craftedbygc__taxi",
+      "curated_path": "curated/02_scroll_transitions/craftedbygc__taxi",
+      "verified_spdx": "BSD-3-Clause",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_3_SCROLL_TRANSITIONS_CHOREOGRAPHY",
+      "scores": {
+        "shader_gpu_math": 0,
+        "scroll_camera_choreo": 16,
+        "dom_webgl_vec_type": 7,
+        "production_hygiene": 18,
+        "originality_signal": 18,
+        "total": 66
+      },
+      "metrics": {
+        "source_files": 35,
+        "total_loc": 2997,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 12,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 2,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 73,
+        "disk_kb": 272.1,
+        "stripped_binaries": 0,
+        "stripped_fonts": 6,
+        "stripped_bloat_items": 4,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "flip_morph",
+        "scroll_trigger",
+        "split_kinetic_type",
+        "timeline_spring"
+      ],
+      "key_files": [
+        "docs/pages/view-transitions-demo/style.css",
+        "docs/js/view-transitions-demo.js",
+        "src/Transition.js"
+      ],
+      "defect_count_9b": 0
+    },
+    {
+      "bucket": "05_dataviz_maps",
+      "repo": "d3__d3",
+      "curated_path": "curated/05_dataviz_maps/d3__d3",
+      "verified_spdx": "ISC",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+      "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+      "distillation_lane_27b": "LANE_4_HIGH_FPS_DATAVIZ_MAPS",
+      "scores": {
+        "shader_gpu_math": 8,
+        "scroll_camera_choreo": 13,
+        "dom_webgl_vec_type": 14,
+        "production_hygiene": 13,
+        "originality_signal": 18,
+        "total": 66
+      },
+      "metrics": {
+        "source_files": 37,
+        "total_loc": 2297,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 3,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 22,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 171,
+        "disk_kb": 1650.6,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "canvas_2d_craft",
+        "dataviz_transition",
+        "dom_webgl_sync",
+        "noise_procedural",
+        "physics_math",
+        "scroll_trigger",
+        "split_kinetic_type",
+        "timeline_spring"
+      ],
+      "key_files": [
+        "docs/.vitepress/config.ts",
+        "docs/components/PlotRender.js",
+        "docs/.vitepress/theme/custom.css",
+        "docs/.vitepress/theme/ExamplesGrid.vue",
+        "docs/.vitepress/theme/ObservablePromo.vue"
+      ],
+      "defect_count_9b": 3
+    },
+    {
+      "bucket": "02_scroll_transitions",
+      "repo": "flackr__scroll-timeline",
+      "curated_path": "curated/02_scroll_transitions/flackr__scroll-timeline",
+      "verified_spdx": "Apache-2.0",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_3_SCROLL_TRANSITIONS_CHOREOGRAPHY",
+      "scores": {
+        "shader_gpu_math": 3,
+        "scroll_camera_choreo": 17,
+        "dom_webgl_vec_type": 8,
+        "production_hygiene": 9,
+        "originality_signal": 20,
+        "total": 64
+      },
+      "metrics": {
+        "source_files": 36,
+        "total_loc": 8245,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 51,
+        "disk_kb": 690.5,
+        "stripped_binaries": 4,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "scroll_trigger",
+        "smooth_scroll",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/scroll-timeline-base.js",
+        "src/scroll-timeline-css-parser.js",
+        "src/scroll-timeline-css.js",
+        "demo/basic/anonymous-scroll-timeline-animation-shorthand.html"
+      ],
+      "defect_count_9b": 2
+    },
+    {
+      "bucket": "07_physics_math",
+      "repo": "dimforge__rapier.js",
+      "curated_path": "curated/07_physics_math/dimforge__rapier.js",
+      "verified_spdx": "Apache-2.0",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_5_PHYSICS_SIMULATION_MATH",
+      "scores": {
+        "shader_gpu_math": 10,
+        "scroll_camera_choreo": 14,
+        "dom_webgl_vec_type": 12,
+        "production_hygiene": 8,
+        "originality_signal": 20,
+        "total": 64
+      },
+      "metrics": {
+        "source_files": 88,
+        "total_loc": 17568,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 83,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 172,
+        "disk_kb": 1043.1,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 7,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "canvas_2d_craft",
+        "flip_morph",
+        "physics_math",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "timeline_spring"
+      ],
+      "key_files": [
+        "src.ts/pipeline/physics_pipeline.ts"
+      ],
+      "defect_count_9b": 7
+    },
+    {
+      "bucket": "07_physics_math",
+      "repo": "liabru__matter-js",
+      "curated_path": "curated/07_physics_math/liabru__matter-js",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_5_PHYSICS_SIMULATION_MATH",
+      "scores": {
+        "shader_gpu_math": 5,
+        "scroll_camera_choreo": 11,
+        "dom_webgl_vec_type": 16,
+        "production_hygiene": 12,
+        "originality_signal": 20,
+        "total": 64
+      },
+      "metrics": {
+        "source_files": 89,
+        "total_loc": 18162,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 117,
+        "disk_kb": 901.6,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 5,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "physics_math",
+        "split_kinetic_type",
+        "svg_morph_filters",
+        "timeline_spring"
+      ],
+      "key_files": [
+        "src/render/Render.js",
+        "src/body/Body.js",
+        "src/body/Composite.js",
+        "src/core/Common.js",
+        "src/core/Engine.js"
+      ],
+      "defect_count_9b": 2
+    },
+    {
+      "bucket": "02_scroll_transitions",
+      "repo": "darkroomengineering__lenis",
+      "curated_path": "curated/02_scroll_transitions/darkroomengineering__lenis",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_3_SCROLL_TRANSITIONS_CHOREOGRAPHY",
+      "scores": {
+        "shader_gpu_math": 0,
+        "scroll_camera_choreo": 14,
+        "dom_webgl_vec_type": 10,
+        "production_hygiene": 12,
+        "originality_signal": 20,
+        "total": 63
+      },
+      "metrics": {
+        "source_files": 76,
+        "total_loc": 5771,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 42,
+        "svelte_files": 0,
+        "react_files": 5,
+        "vue_files": 11,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 116,
+        "disk_kb": 264.4,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 4,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "dom_webgl_sync",
+        "smooth_scroll",
+        "split_kinetic_type",
+        "timeline_spring"
+      ],
+      "key_files": [
+        "packages/core/src/virtual-scroll.ts",
+        "playground/www/pages/scroll-margin.astro"
+      ],
+      "defect_count_9b": 8
+    },
+    {
+      "bucket": "02_scroll_transitions",
+      "repo": "darkroomengineering__tempus",
+      "curated_path": "curated/02_scroll_transitions/darkroomengineering__tempus",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_3_SCROLL_TRANSITIONS_CHOREOGRAPHY",
+      "scores": {
+        "shader_gpu_math": 3,
+        "scroll_camera_choreo": 9,
+        "dom_webgl_vec_type": 16,
+        "production_hygiene": 10,
+        "originality_signal": 18,
+        "total": 63
+      },
+      "metrics": {
+        "source_files": 24,
+        "total_loc": 2102,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 16,
+        "svelte_files": 0,
+        "react_files": 3,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 40,
+        "disk_kb": 85.3,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 4,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "rive_lottie",
+        "smooth_scroll",
+        "split_kinetic_type"
+      ],
+      "key_files": [
+        "packages/core/src/profiler.ts",
+        "packages/core/src/tempus.ts",
+        "playground/landing/hero.ts",
+        "playground/core/test.ts",
+        "playground/www/pages/landing.astro"
+      ],
+      "defect_count_9b": 3
+    },
+    {
+      "bucket": "04_shaders_postfx",
+      "repo": "patriciogonzalezvivo__glslEditor",
+      "curated_path": "curated/04_shaders_postfx/patriciogonzalezvivo__glslEditor",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+      "scores": {
+        "shader_gpu_math": 3,
+        "scroll_camera_choreo": 0,
+        "dom_webgl_vec_type": 15,
+        "production_hygiene": 10,
+        "originality_signal": 20,
+        "total": 62
+      },
+      "metrics": {
+        "source_files": 48,
+        "total_loc": 5690,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 55,
+        "disk_kb": 180.1,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 4,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "pbr_shader_ext",
+        "split_kinetic_type"
+      ],
+      "key_files": [
+        "src/js/core/Shader.js",
+        "src/css/_shader.css"
+      ],
+      "defect_count_9b": 3
+    },
+    {
+      "bucket": "00_studio_showcases",
+      "repo": "codrops__SlideshowAnimations",
+      "curated_path": "curated/00_studio_showcases/codrops__SlideshowAnimations",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_3_SCROLL_TRANSITIONS_CHOREOGRAPHY",
+      "scores": {
+        "shader_gpu_math": 11,
+        "scroll_camera_choreo": 9,
+        "dom_webgl_vec_type": 13,
+        "production_hygiene": 10,
+        "originality_signal": 18,
+        "total": 61
+      },
+      "metrics": {
+        "source_files": 101,
+        "total_loc": 15426,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 162,
+        "disk_kb": 5176.9,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 6,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "canvas_2d_craft",
+        "physics_math",
+        "postprocessing",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "js/webgl/Stage.js"
+      ],
+      "defect_count_9b": 3
+    },
+    {
+      "bucket": "04_shaders_postfx",
+      "repo": "ashima__webgl-noise",
+      "curated_path": "curated/04_shaders_postfx/ashima__webgl-noise",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+      "scores": {
+        "shader_gpu_math": 17,
+        "scroll_camera_choreo": 0,
+        "dom_webgl_vec_type": 0,
+        "production_hygiene": 12,
+        "originality_signal": 18,
+        "total": 61
+      },
+      "metrics": {
+        "source_files": 14,
+        "total_loc": 1858,
+        "shader_files": 14,
+        "shader_loc": 1858,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 50,
+        "disk_kb": 4279.9,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 1,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "noise_procedural",
+        "pbr_shader_ext",
+        "physics_math"
+      ],
+      "key_files": [
+        "src/psrdnoise2D.glsl",
+        "src/classicnoise4D.glsl",
+        "src/cellular3D.glsl",
+        "src/classicnoise3D.glsl",
+        "src/noise4D.glsl",
+        "src/noise3Dgrad.glsl",
+        "src/classicnoise2D.glsl",
+        "src/noise3D.glsl"
+      ],
+      "defect_count_9b": 1
+    },
+    {
+      "bucket": "07_physics_math",
+      "repo": "subprotocol__verlet-js",
+      "curated_path": "curated/07_physics_math/subprotocol__verlet-js",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_5_PHYSICS_SIMULATION_MATH",
+      "scores": {
+        "shader_gpu_math": 6,
+        "scroll_camera_choreo": 10,
+        "dom_webgl_vec_type": 15,
+        "production_hygiene": 12,
+        "originality_signal": 18,
+        "total": 61
+      },
+      "metrics": {
+        "source_files": 13,
+        "total_loc": 2253,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 16,
+        "disk_kb": 103.1,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 2,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "canvas_2d_craft",
+        "dom_webgl_sync",
+        "physics_math",
+        "split_kinetic_type",
+        "timeline_spring"
+      ],
+      "key_files": [
+        "js/verlet-1.0.0.js",
+        "examples/spiderweb.html",
+        "lib/verlet.js",
+        "lib/vec2.js",
+        "examples/tree.html"
+      ],
+      "defect_count_9b": 1
+    },
+    {
+      "bucket": "00_studio_showcases",
+      "repo": "darkroomengineering__aniso",
+      "curated_path": "curated/00_studio_showcases/darkroomengineering__aniso",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+      "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+      "distillation_lane_27b": "LANE_2_DOM_TO_WEBGL_SYNC_SCROLL",
+      "scores": {
+        "shader_gpu_math": 13,
+        "scroll_camera_choreo": 10,
+        "dom_webgl_vec_type": 11,
+        "production_hygiene": 8,
+        "originality_signal": 16,
+        "total": 58
+      },
+      "metrics": {
+        "source_files": 59,
+        "total_loc": 3003,
+        "shader_files": 1,
+        "shader_loc": 120,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 20,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 87,
+        "disk_kb": 526.9,
+        "stripped_binaries": 3,
+        "stripped_fonts": 4,
+        "stripped_bloat_items": 4,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "canvas_2d_craft",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "components/ascii-effect/fragment.glsl",
+        "styles/_scroll.scss"
+      ],
+      "defect_count_9b": 3
+    },
+    {
+      "bucket": "04_shaders_postfx",
+      "repo": "amandaghassaei__FluidSimulation",
+      "curated_path": "curated/04_shaders_postfx/amandaghassaei__FluidSimulation",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+      "scores": {
+        "shader_gpu_math": 15,
+        "scroll_camera_choreo": 0,
+        "dom_webgl_vec_type": 4,
+        "production_hygiene": 7,
+        "originality_signal": 18,
+        "total": 58
+      },
+      "metrics": {
+        "source_files": 20,
+        "total_loc": 1537,
+        "shader_files": 10,
+        "shader_loc": 310,
+        "ts_files": 9,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 25,
+        "disk_kb": 52.5,
+        "stripped_binaries": 4,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "pbr_shader_ext",
+        "physics_math",
+        "split_kinetic_type"
+      ],
+      "key_files": [
+        "src/particles.ts",
+        "src/fluid.ts",
+        "src/kernels/AdvectParticlesShader.glsl",
+        "src/kernels/AdvectSVGParticlesShader.glsl",
+        "src/kernels/JacobiShader.glsl",
+        "src/kernels/GradientSubtractionShader.glsl",
+        "src/kernels/Divergence2DShader.glsl",
+        "src/kernels/AdvectionShader.glsl"
+      ],
+      "defect_count_9b": 3
+    },
+    {
+      "bucket": "08_vector_rive_svg_type",
+      "repo": "veltman__flubber",
+      "curated_path": "curated/08_vector_rive_svg_type/veltman__flubber",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_7_VECTOR_RIVE_LOTTIE_KINETIC_TYPE",
+      "scores": {
+        "shader_gpu_math": 6,
+        "scroll_camera_choreo": 0,
+        "dom_webgl_vec_type": 16,
+        "production_hygiene": 12,
+        "originality_signal": 16,
+        "total": 57
+      },
+      "metrics": {
+        "source_files": 24,
+        "total_loc": 1498,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 45,
+        "disk_kb": 231.8,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 2,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "canvas_2d_craft",
+        "noise_procedural",
+        "split_kinetic_type",
+        "svg_morph_filters",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/shape.js",
+        "src/multiple.js",
+        "src/svg.js",
+        "src/topology.js",
+        "demos/medley.html"
+      ],
+      "defect_count_9b": 1
+    },
+    {
+      "bucket": "04_shaders_postfx",
+      "repo": "patriciogonzalezvivo__glslCanvas",
+      "curated_path": "curated/04_shaders_postfx/patriciogonzalezvivo__glslCanvas",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+      "scores": {
+        "shader_gpu_math": 10,
+        "scroll_camera_choreo": 4,
+        "dom_webgl_vec_type": 10,
+        "production_hygiene": 15,
+        "originality_signal": 16,
+        "total": 55
+      },
+      "metrics": {
+        "source_files": 9,
+        "total_loc": 3994,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 19,
+        "disk_kb": 156.0,
+        "stripped_binaries": 1,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 4,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "dom_webgl_sync",
+        "fbo_pingpong",
+        "pbr_shader_ext",
+        "sdf_raymarch",
+        "split_kinetic_type",
+        "timeline_spring"
+      ],
+      "key_files": [
+        "lib/GlslCanvas.js",
+        "src/GlslCanvas.js",
+        "src/gl/gl.js",
+        "src/gl/Texture.js",
+        "index.html"
+      ],
+      "defect_count_9b": 1
+    },
+    {
+      "bucket": "05_dataviz_maps",
+      "repo": "vasturiano__globe.gl",
+      "curated_path": "curated/05_dataviz_maps/vasturiano__globe.gl",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_4_HIGH_FPS_DATAVIZ_MAPS",
+      "scores": {
+        "shader_gpu_math": 11,
+        "scroll_camera_choreo": 8,
+        "dom_webgl_vec_type": 4,
+        "production_hygiene": 16,
+        "originality_signal": 16,
+        "total": 55
+      },
+      "metrics": {
+        "source_files": 37,
+        "total_loc": 2208,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 1,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 57,
+        "disk_kb": 3162.1,
+        "stripped_binaries": 21,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "split_kinetic_type",
+        "timeline_spring",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/globe.js",
+        "src/index.d.ts",
+        "example/day-night-cycle/index.html",
+        "example/satellites/index.html",
+        "example/airline-routes/highlight-links.html"
+      ],
+      "defect_count_9b": 1
+    },
+    {
+      "bucket": "08_vector_rive_svg_type",
+      "repo": "codrops__ScrollBlurTypography",
+      "curated_path": "curated/08_vector_rive_svg_type/codrops__ScrollBlurTypography",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_7_VECTOR_RIVE_LOTTIE_KINETIC_TYPE",
+      "scores": {
+        "shader_gpu_math": 0,
+        "scroll_camera_choreo": 15,
+        "dom_webgl_vec_type": 7,
+        "production_hygiene": 9,
+        "originality_signal": 16,
+        "total": 54
+      },
+      "metrics": {
+        "source_files": 14,
+        "total_loc": 867,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 20,
+        "disk_kb": 70.3,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 14,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "scroll_trigger",
+        "smooth_scroll",
+        "split_kinetic_type",
+        "timeline_spring"
+      ],
+      "key_files": [
+        "css/base.css",
+        "index.html",
+        "js/textSplitter.js",
+        "scripts/textSplitter.js",
+        "js/effect-4/blurScrollEffect.js"
+      ],
+      "defect_count_9b": 5
+    },
+    {
+      "bucket": "02_scroll_transitions",
+      "repo": "barbajs__barba",
+      "curated_path": "curated/02_scroll_transitions/barbajs__barba",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_3_SCROLL_TRANSITIONS_CHOREOGRAPHY",
+      "scores": {
+        "shader_gpu_math": 3,
+        "scroll_camera_choreo": 11,
+        "dom_webgl_vec_type": 9,
+        "production_hygiene": 12,
+        "originality_signal": 18,
+        "total": 53
+      },
+      "metrics": {
+        "source_files": 104,
+        "total_loc": 5628,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 57,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 203,
+        "disk_kb": 347.2,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 4,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "flip_morph",
+        "scroll_trigger",
+        "split_kinetic_type",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "packages/core/src/modules/Transitions.ts",
+        "packages/core/__web__/scripts/transitions/hooks.js"
+      ],
+      "defect_count_9b": 2
+    },
+    {
+      "bucket": "08_vector_rive_svg_type",
+      "repo": "codrops__OnScrollTypographyAnimations",
+      "curated_path": "curated/08_vector_rive_svg_type/codrops__OnScrollTypographyAnimations",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_7_VECTOR_RIVE_LOTTIE_KINETIC_TYPE",
+      "scores": {
+        "shader_gpu_math": 0,
+        "scroll_camera_choreo": 14,
+        "dom_webgl_vec_type": 10,
+        "production_hygiene": 4,
+        "originality_signal": 18,
+        "total": 53
+      },
+      "metrics": {
+        "source_files": 6,
+        "total_loc": 2003,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 12,
+        "disk_kb": 82.0,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 2,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "rive_lottie",
+        "scroll_trigger",
+        "smooth_scroll",
+        "split_kinetic_type",
+        "timeline_spring"
+      ],
+      "key_files": [
+        "src/js/index.js",
+        "src/js/index2.js",
+        "src/css/base.css",
+        "src/index.html",
+        "src/index2.html"
+      ],
+      "defect_count_9b": 5
+    },
+    {
+      "bucket": "04_shaders_postfx",
+      "repo": "OmarShehata__webgl-outlines",
+      "curated_path": "curated/04_shaders_postfx/OmarShehata__webgl-outlines",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+      "scores": {
+        "shader_gpu_math": 14,
+        "scroll_camera_choreo": 6,
+        "dom_webgl_vec_type": 8,
+        "production_hygiene": 6,
+        "originality_signal": 18,
+        "total": 52
+      },
+      "metrics": {
+        "source_files": 20,
+        "total_loc": 2935,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 42,
+        "disk_kb": 441.2,
+        "stripped_binaries": 2,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 5,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "fbo_pingpong",
+        "pbr_shader_ext",
+        "physics_math",
+        "postprocessing",
+        "split_kinetic_type"
+      ],
+      "key_files": [
+        "vertex-welder/src/VerticesWelder.js",
+        "threejs/src/CustomOutlinePass.js",
+        "vertex-welder/src/index.js",
+        "vertex-welder/src/CustomOutlinePass.js",
+        "threejs-outlines-minimal/src/CustomOutlinePass.js"
+      ],
+      "defect_count_9b": 13
+    },
+    {
+      "bucket": "00_studio_showcases",
+      "repo": "darkroomengineering__spargo",
+      "curated_path": "curated/00_studio_showcases/darkroomengineering__spargo",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "TRANSLATE_ONLY_REACT_OR_VUE",
+      "framework_directive": "EXTRACT SHADERS/MATH/TIMING ONLY \u2014 MUST RE-AUTHOR IN SVELTE 5 RUNES + NATIVE MODERN CSS",
+      "distillation_lane_27b": "LANE_2_DOM_TO_WEBGL_SYNC_SCROLL",
+      "scores": {
+        "shader_gpu_math": 6,
+        "scroll_camera_choreo": 9,
+        "dom_webgl_vec_type": 9,
+        "production_hygiene": 13,
+        "originality_signal": 14,
+        "total": 51
+      },
+      "metrics": {
+        "source_files": 35,
+        "total_loc": 1839,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 32,
+        "svelte_files": 0,
+        "react_files": 22,
+        "vue_files": 0,
+        "tailwind_hits": 2,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 57,
+        "disk_kb": 1377.9,
+        "stripped_binaries": 3,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 4,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "canvas_2d_craft",
+        "pbr_shader_ext",
+        "postprocessing",
+        "smooth_scroll",
+        "split_kinetic_type"
+      ],
+      "key_files": [
+        "lib/webgl/utils/ordered-ditherers.ts",
+        "lib/webgl/components/postprocessing/effects/dithering/effect.ts",
+        "lib/webgl/components/content/index.tsx",
+        "lib/webgl/components/postprocessing/effects/dithering/index.tsx",
+        "lib/webgl/components/model/index.tsx",
+        "lib/webgl/components/postprocessing/index.tsx"
+      ],
+      "defect_count_9b": 2
+    },
+    {
+      "bucket": "05_dataviz_maps",
+      "repo": "vasturiano__3d-force-graph",
+      "curated_path": "curated/05_dataviz_maps/vasturiano__3d-force-graph",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_4_HIGH_FPS_DATAVIZ_MAPS",
+      "scores": {
+        "shader_gpu_math": 6,
+        "scroll_camera_choreo": 4,
+        "dom_webgl_vec_type": 9,
+        "production_hygiene": 18,
+        "originality_signal": 14,
+        "total": 51
+      },
+      "metrics": {
+        "source_files": 39,
+        "total_loc": 2017,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 1,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 60,
+        "disk_kb": 1266.2,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "canvas_2d_craft",
+        "postprocessing",
+        "split_kinetic_type",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/3d-force-graph.js",
+        "src/index.d.ts",
+        "example/highlight/index.html",
+        "example/tree/index.html",
+        "example/dag-yarn/index.html"
+      ],
+      "defect_count_9b": 1
+    },
+    {
+      "bucket": "03_3d_webgl_webgpu",
+      "repo": "norio__three-stylized-water",
+      "curated_path": "curated/03_3d_webgl_webgpu/norio__three-stylized-water",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_6_GPU_SHADERS_FBO_PATHTRACING",
+      "scores": {
+        "shader_gpu_math": 11,
+        "scroll_camera_choreo": 6,
+        "dom_webgl_vec_type": 9,
+        "production_hygiene": 8,
+        "originality_signal": 16,
+        "total": 50
+      },
+      "metrics": {
+        "source_files": 32,
+        "total_loc": 2826,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 28,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 62,
+        "disk_kb": 1574.7,
+        "stripped_binaries": 13,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 3,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "camera_rails",
+        "fbo_pingpong",
+        "physics_math",
+        "rive_lottie",
+        "split_kinetic_type",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "src/scene/demoScene.ts",
+        "src/scene/cams.ts"
+      ],
+      "defect_count_9b": 4
+    },
+    {
+      "bucket": "06_2d_canvas_creative",
+      "repo": "mattdesl__canvas-sketch-util",
+      "curated_path": "curated/06_2d_canvas_creative/mattdesl__canvas-sketch-util",
+      "verified_spdx": "MIT",
+      "tier": "KEEP_EXTRACT_ONLY",
+      "framework_tag": "FRAMEWORK_AGNOSTIC_TS_GLSL",
+      "framework_directive": "PURE_TS_GLSL_PRIMITIVE_WRAP_IN_SVELTE5_RUNES",
+      "distillation_lane_27b": "LANE_7_VECTOR_RIVE_LOTTIE_KINETIC_TYPE",
+      "scores": {
+        "shader_gpu_math": 13,
+        "scroll_camera_choreo": 0,
+        "dom_webgl_vec_type": 9,
+        "production_hygiene": 12,
+        "originality_signal": 16,
+        "total": 50
+      },
+      "metrics": {
+        "source_files": 17,
+        "total_loc": 1887,
+        "shader_files": 0,
+        "shader_loc": 0,
+        "ts_files": 0,
+        "svelte_files": 0,
+        "react_files": 0,
+        "vue_files": 0,
+        "tailwind_hits": 0,
+        "svelte5_runes_hits": 0,
+        "svelte4_legacy_hits": 0
+      },
+      "curated_stats": {
+        "files": 36,
+        "disk_kb": 127.4,
+        "stripped_binaries": 0,
+        "stripped_fonts": 0,
+        "stripped_bloat_items": 2,
+        "redacted_files": 0
+      },
+      "techniques": [
+        "fbo_pingpong",
+        "msdf_3d_text",
+        "noise_procedural",
+        "pbr_shader_ext",
+        "physics_math",
+        "split_kinetic_type",
+        "tsl_webgpu"
+      ],
+      "key_files": [
+        "shader.js"
+      ],
+      "defect_count_9b": 1
+    }
+  ]
+}

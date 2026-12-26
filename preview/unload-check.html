@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Forge · Unload check</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: clamp(24px, 6vw, 88px);
+        background: #101211;
+        color: #f6f8f3;
+        font:
+          16px/1.55 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 680px;
+        margin: auto;
+      }
+      small {
+        font:
+          600 13px ui-monospace,
+          monospace;
+        letter-spacing: 0.12em;
+      }
+      small,
+      a {
+        color: #c1fa64;
+      }
+      h1 {
+        font-size: clamp(34px, 6vw, 56px);
+        letter-spacing: -0.055em;
+        line-height: 1.08;
+        margin: 20px 0;
+      }
+      p {
+        color: #c4cbc2;
+      }
+      section {
+        padding: 20px 22px;
+        border: 1px solid #394136;
+        border-radius: 12px;
+        background: #191d19;
+        margin: 26px 0;
+      }
+      h2 {
+        font-size: 19px;
+        margin: 0;
+      }
+      pre {
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        color: #c1fa64;
+        font:
+          14px/1.6 ui-monospace,
+          monospace;
+        margin-bottom: 0;
+      }
+      section[data-warning] pre {
+        color: #ffbe85;
+      }
+      button {
+        border: 0;
+        font: inherit;
+        border-radius: 7px;
+        background: #c1fa64;
+        padding: 9px 18px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      nav {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        flex-wrap: wrap;
+        margin-top: 24px;
+      }
+      iframe {
+        display: block;
+        width: 1px;
+        height: 1px;
+        border: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <small>FORGE / BROWSER CHECK</small>
+      <h1>Where is the unload warning coming from?</h1>
+      <p>
+        This check opens an empty frame on the gallery server. It loads no gallery code, demos or
+        jQuery. The results stay in this tab.
+      </p>
+      <section aria-live="polite">
+        <h2 id="status">Opening an empty frame…</h2>
+        <pre id="result"></pre>
+      </section>
+      <p>
+        Keep DevTools open for this tab. If the same warning appears here, hover over
+        <strong>jquery.js:1040</strong> in the console to see its source. A URL starting with
+        <strong>chrome-extension://</strong> points to a browser extension.
+      </p>
+      <p>Chrome may omit a report or its source. A quiet check only covers this page.</p>
+      <nav><button id="repeat">Run again</button><a href="/">Back to gallery</a></nav>
+    </main>
+    <script>
+      const heading = document.querySelector("#status"),
+        result = document.querySelector("#result");
+      const reports = [],
+        observers = [];
+      let ready = false,
+        supported = true;
+      function show() {
+        if (!ready) return;
+        heading.textContent = reports.length
+          ? "Unload warning detected"
+          : supported
+            ? "No unload reports received"
+            : "Check the browser console";
+        result.textContent = reports.length
+          ? reports.join("\n")
+          : supported
+            ? "Empty frame loaded. Listening for reports…"
+            : "Browser reporting is unavailable.";
+        heading.parentElement.toggleAttribute("data-warning", reports.length > 0);
+      }
+      function watch(win, label) {
+        if (typeof win.ReportingObserver !== "function") {
+          supported = false;
+          return;
+        }
+        const observer = new win.ReportingObserver(
+          (entries) => {
+            for (const report of entries) {
+              if (
+                report.type !== "permissions-policy-violation" ||
+                report.body.featureId !== "unload"
+              )
+                continue;
+              const { sourceFile, lineNumber } = report.body;
+              let source = sourceFile?.split(/[?#]/)[0] || "Source unavailable";
+              if (source.startsWith("chrome-extension://"))
+                source = "Browser extension · " + source.split("/").pop();
+              reports.push(label + " · " + source + (lineNumber ? ":" + lineNumber : ""));
+            }
+            show();
+          },
+          { buffered: true, types: ["permissions-policy-violation"] },
+        );
+        observer.observe();
+        observers.push(observer);
+      }
+      watch(window, "Check page");
+      const frame = document.createElement("iframe");
+      frame.title = "Empty comparison frame";
+      frame.src = "/unload-check/frame";
+      frame.addEventListener(
+        "load",
+        () => {
+          if (frame.contentDocument?.title !== "Empty frame") {
+            heading.textContent = "Empty frame could not be verified";
+            return;
+          }
+          watch(frame.contentWindow, "Empty frame");
+          ready = true;
+          show();
+        },
+        { once: true },
+      );
+      document.querySelector("main").append(frame);
+      document.querySelector("#repeat").onclick = () => location.reload();
+    </script>
+  </body>
+</html>

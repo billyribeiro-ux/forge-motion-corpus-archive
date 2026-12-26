@@ -1,0 +1,589 @@
+{
+  "baseline_anchor": "2026-11-29",
+  "total_quarantined": 34,
+  "by_reason": {
+    "license_violation": 1,
+    "low_depth": 33,
+    "duplicate": 0
+  },
+  "entries": [
+    {
+      "bucket": "00_studio_showcases",
+      "repo": "akella__DistortedPixels",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 41/100 < 50; source_files=9, loc=764).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/00_studio_showcases/akella__DistortedPixels",
+      "quarantine_path": "quarantine/low_depth/00_studio_showcases__akella__DistortedPixels",
+      "scores": {
+        "shader_gpu_math": 10,
+        "scroll_camera_choreo": 8,
+        "dom_webgl_vec_type": 6,
+        "production_hygiene": 5,
+        "originality_signal": 12,
+        "total": 41
+      }
+    },
+    {
+      "bucket": "00_studio_showcases",
+      "repo": "akella__videoTransitions",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 49/100 < 50; source_files=9, loc=1403).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/00_studio_showcases/akella__videoTransitions",
+      "quarantine_path": "quarantine/low_depth/00_studio_showcases__akella__videoTransitions",
+      "scores": {
+        "shader_gpu_math": 8,
+        "scroll_camera_choreo": 4,
+        "dom_webgl_vec_type": 11,
+        "production_hygiene": 12,
+        "originality_signal": 14,
+        "total": 49
+      }
+    },
+    {
+      "bucket": "00_studio_showcases",
+      "repo": "codrops__LineTextHoverAnimations",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 37/100 < 50; source_files=15, loc=1388).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/00_studio_showcases/codrops__LineTextHoverAnimations",
+      "quarantine_path": "quarantine/low_depth/00_studio_showcases__codrops__LineTextHoverAnimations",
+      "scores": {
+        "shader_gpu_math": 0,
+        "scroll_camera_choreo": 0,
+        "dom_webgl_vec_type": 8,
+        "production_hygiene": 17,
+        "originality_signal": 12,
+        "total": 37
+      }
+    },
+    {
+      "bucket": "00_studio_showcases",
+      "repo": "codrops__Scroll3DGrid",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 40/100 < 50; source_files=4, loc=1061).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/00_studio_showcases/codrops__Scroll3DGrid",
+      "quarantine_path": "quarantine/low_depth/00_studio_showcases__codrops__Scroll3DGrid",
+      "scores": {
+        "shader_gpu_math": 0,
+        "scroll_camera_choreo": 13,
+        "dom_webgl_vec_type": 9,
+        "production_hygiene": 4,
+        "originality_signal": 14,
+        "total": 40
+      }
+    },
+    {
+      "bucket": "00_studio_showcases",
+      "repo": "lusionltd__WebGL-Scroll-Sync",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 39/100 < 50; source_files=7, loc=1395).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/00_studio_showcases/lusionltd__WebGL-Scroll-Sync",
+      "quarantine_path": "quarantine/low_depth/00_studio_showcases__lusionltd__WebGL-Scroll-Sync",
+      "scores": {
+        "shader_gpu_math": 9,
+        "scroll_camera_choreo": 4,
+        "dom_webgl_vec_type": 9,
+        "production_hygiene": 5,
+        "originality_signal": 12,
+        "total": 39
+      }
+    },
+    {
+      "bucket": "01_motion_engines",
+      "repo": "codrops__KineticTypePageTransition",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 35/100 < 50; source_files=7, loc=856).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/01_motion_engines/codrops__KineticTypePageTransition",
+      "quarantine_path": "quarantine/low_depth/01_motion_engines__codrops__KineticTypePageTransition",
+      "scores": {
+        "shader_gpu_math": 0,
+        "scroll_camera_choreo": 6,
+        "dom_webgl_vec_type": 5,
+        "production_hygiene": 12,
+        "originality_signal": 12,
+        "total": 35
+      }
+    },
+    {
+      "bucket": "01_motion_engines",
+      "repo": "mojs__mojs",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 44/100 < 50; source_files=29, loc=7079).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/01_motion_engines/mojs__mojs",
+      "quarantine_path": "quarantine/low_depth/01_motion_engines__mojs__mojs",
+      "scores": {
+        "shader_gpu_math": 3,
+        "scroll_camera_choreo": 7,
+        "dom_webgl_vec_type": 10,
+        "production_hygiene": 6,
+        "originality_signal": 18,
+        "total": 44
+      }
+    },
+    {
+      "bucket": "01_motion_engines",
+      "repo": "theatre-js__theatre",
+      "reason_category": "license_violation",
+      "hard_reason": "Non-permissive copyleft license detected on disk (AGPL: packages/studio/LICENSE & packages/app/LICENSE are AGPL-3.0-only; also contains .env files).",
+      "verified_spdx": "AGPL",
+      "original_path": "raw/01_motion_engines/theatre-js__theatre",
+      "quarantine_path": "quarantine/license_violation/01_motion_engines__theatre-js__theatre",
+      "scores": {
+        "shader_gpu_math": 16,
+        "scroll_camera_choreo": 17,
+        "dom_webgl_vec_type": 20,
+        "production_hygiene": 18,
+        "originality_signal": 20,
+        "total": 91
+      }
+    },
+    {
+      "bucket": "02_scroll_transitions",
+      "repo": "argyleink__transition.css",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 41/100 < 50; source_files=65, loc=818).",
+      "verified_spdx": "Apache-2.0",
+      "original_path": "raw/02_scroll_transitions/argyleink__transition.css",
+      "quarantine_path": "quarantine/low_depth/02_scroll_transitions__argyleink__transition.css",
+      "scores": {
+        "shader_gpu_math": 3,
+        "scroll_camera_choreo": 11,
+        "dom_webgl_vec_type": 0,
+        "production_hygiene": 13,
+        "originality_signal": 14,
+        "total": 41
+      }
+    },
+    {
+      "bucket": "02_scroll_transitions",
+      "repo": "bramus__sda-utilities",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 33/100 < 50; source_files=7, loc=520).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/02_scroll_transitions/bramus__sda-utilities",
+      "quarantine_path": "quarantine/low_depth/02_scroll_transitions__bramus__sda-utilities",
+      "scores": {
+        "shader_gpu_math": 0,
+        "scroll_camera_choreo": 10,
+        "dom_webgl_vec_type": 5,
+        "production_hygiene": 6,
+        "originality_signal": 12,
+        "total": 33
+      }
+    },
+    {
+      "bucket": "02_scroll_transitions",
+      "repo": "codrops__astro-shop-view-transitions",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 30/100 < 50; source_files=9, loc=353).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/02_scroll_transitions/codrops__astro-shop-view-transitions",
+      "quarantine_path": "quarantine/low_depth/02_scroll_transitions__codrops__astro-shop-view-transitions",
+      "scores": {
+        "shader_gpu_math": 0,
+        "scroll_camera_choreo": 4,
+        "dom_webgl_vec_type": 4,
+        "production_hygiene": 15,
+        "originality_signal": 7,
+        "total": 30
+      }
+    },
+    {
+      "bucket": "02_scroll_transitions",
+      "repo": "swup__swup",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 45/100 < 50; source_files=29, loc=2552).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/02_scroll_transitions/swup__swup",
+      "quarantine_path": "quarantine/low_depth/02_scroll_transitions__swup__swup",
+      "scores": {
+        "shader_gpu_math": 0,
+        "scroll_camera_choreo": 9,
+        "dom_webgl_vec_type": 9,
+        "production_hygiene": 13,
+        "originality_signal": 14,
+        "total": 45
+      }
+    },
+    {
+      "bucket": "03_3d_webgl_webgpu",
+      "repo": "shader-park__shader-park-core",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 42/100 < 50; source_files=26, loc=10627).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/03_3d_webgl_webgpu/shader-park__shader-park-core",
+      "quarantine_path": "quarantine/low_depth/03_3d_webgl_webgpu__shader-park__shader-park-core",
+      "scores": {
+        "shader_gpu_math": 13,
+        "scroll_camera_choreo": 0,
+        "dom_webgl_vec_type": 9,
+        "production_hygiene": 2,
+        "originality_signal": 18,
+        "total": 42
+      }
+    },
+    {
+      "bucket": "03_3d_webgl_webgpu",
+      "repo": "splinetool__r3f-spline",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 23/100 < 50; source_files=7, loc=167).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/03_3d_webgl_webgpu/splinetool__r3f-spline",
+      "quarantine_path": "quarantine/low_depth/03_3d_webgl_webgpu__splinetool__r3f-spline",
+      "scores": {
+        "shader_gpu_math": 0,
+        "scroll_camera_choreo": 4,
+        "dom_webgl_vec_type": 4,
+        "production_hygiene": 11,
+        "originality_signal": 4,
+        "total": 23
+      }
+    },
+    {
+      "bucket": "03_3d_webgl_webgpu",
+      "repo": "splinetool__react-spline",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 36/100 < 50; source_files=11, loc=742).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/03_3d_webgl_webgpu/splinetool__react-spline",
+      "quarantine_path": "quarantine/low_depth/03_3d_webgl_webgpu__splinetool__react-spline",
+      "scores": {
+        "shader_gpu_math": 0,
+        "scroll_camera_choreo": 0,
+        "dom_webgl_vec_type": 6,
+        "production_hygiene": 20,
+        "originality_signal": 10,
+        "total": 36
+      }
+    },
+    {
+      "bucket": "04_shaders_postfx",
+      "repo": "PavelDoGreat__WebGL-Fluid-Simulation",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 41/100 < 50; source_files=2, loc=1870).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/04_shaders_postfx/PavelDoGreat__WebGL-Fluid-Simulation",
+      "quarantine_path": "quarantine/low_depth/04_shaders_postfx__PavelDoGreat__WebGL-Fluid-Simulation",
+      "scores": {
+        "shader_gpu_math": 10,
+        "scroll_camera_choreo": 4,
+        "dom_webgl_vec_type": 9,
+        "production_hygiene": 4,
+        "originality_signal": 14,
+        "total": 41
+      }
+    },
+    {
+      "bucket": "04_shaders_postfx",
+      "repo": "pmndrs__lamina",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 49/100 < 50; source_files=56, loc=3437).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/04_shaders_postfx/pmndrs__lamina",
+      "quarantine_path": "quarantine/low_depth/04_shaders_postfx__pmndrs__lamina",
+      "scores": {
+        "shader_gpu_math": 13,
+        "scroll_camera_choreo": 6,
+        "dom_webgl_vec_type": 6,
+        "production_hygiene": 8,
+        "originality_signal": 16,
+        "total": 49
+      }
+    },
+    {
+      "bucket": "05_dataviz_maps",
+      "repo": "d3__d3-force",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 26/100 < 50; source_files=15, loc=783).",
+      "verified_spdx": "ISC",
+      "original_path": "raw/05_dataviz_maps/d3__d3-force",
+      "quarantine_path": "quarantine/low_depth/05_dataviz_maps__d3__d3-force",
+      "scores": {
+        "shader_gpu_math": 3,
+        "scroll_camera_choreo": 4,
+        "dom_webgl_vec_type": 0,
+        "production_hygiene": 12,
+        "originality_signal": 7,
+        "total": 26
+      }
+    },
+    {
+      "bucket": "05_dataviz_maps",
+      "repo": "d3__d3-geo",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 46/100 < 50; source_files=61, loc=3391).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/05_dataviz_maps/d3__d3-geo",
+      "quarantine_path": "quarantine/low_depth/05_dataviz_maps__d3__d3-geo",
+      "scores": {
+        "shader_gpu_math": 7,
+        "scroll_camera_choreo": 4,
+        "dom_webgl_vec_type": 9,
+        "production_hygiene": 12,
+        "originality_signal": 14,
+        "total": 46
+      }
+    },
+    {
+      "bucket": "05_dataviz_maps",
+      "repo": "d3__d3-transition",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 25/100 < 50; source_files=32, loc=1053).",
+      "verified_spdx": "ISC",
+      "original_path": "raw/05_dataviz_maps/d3__d3-transition",
+      "quarantine_path": "quarantine/low_depth/05_dataviz_maps__d3__d3-transition",
+      "scores": {
+        "shader_gpu_math": 0,
+        "scroll_camera_choreo": 4,
+        "dom_webgl_vec_type": 0,
+        "production_hygiene": 12,
+        "originality_signal": 9,
+        "total": 25
+      }
+    },
+    {
+      "bucket": "06_2d_canvas_creative",
+      "repo": "javierbyte__pintr",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 47/100 < 50; source_files=30, loc=2955).",
+      "verified_spdx": "BSD-3-Clause",
+      "original_path": "raw/06_2d_canvas_creative/javierbyte__pintr",
+      "quarantine_path": "quarantine/low_depth/06_2d_canvas_creative__javierbyte__pintr",
+      "scores": {
+        "shader_gpu_math": 5,
+        "scroll_camera_choreo": 0,
+        "dom_webgl_vec_type": 11,
+        "production_hygiene": 15,
+        "originality_signal": 16,
+        "total": 47
+      }
+    },
+    {
+      "bucket": "07_physics_math",
+      "repo": "d3__d3-ease",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 23/100 < 50; source_files=15, loc=362).",
+      "verified_spdx": "BSD-3-Clause",
+      "original_path": "raw/07_physics_math/d3__d3-ease",
+      "quarantine_path": "quarantine/low_depth/07_physics_math__d3__d3-ease",
+      "scores": {
+        "shader_gpu_math": 0,
+        "scroll_camera_choreo": 4,
+        "dom_webgl_vec_type": 0,
+        "production_hygiene": 12,
+        "originality_signal": 7,
+        "total": 23
+      }
+    },
+    {
+      "bucket": "07_physics_math",
+      "repo": "jwagner__simplex-noise.js",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 29/100 < 50; source_files=6, loc=671).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/07_physics_math/jwagner__simplex-noise.js",
+      "quarantine_path": "quarantine/low_depth/07_physics_math__jwagner__simplex-noise.js",
+      "scores": {
+        "shader_gpu_math": 4,
+        "scroll_camera_choreo": 0,
+        "dom_webgl_vec_type": 8,
+        "production_hygiene": 7,
+        "originality_signal": 10,
+        "total": 29
+      }
+    },
+    {
+      "bucket": "08_vector_rive_svg_type",
+      "repo": "codrops__CircularTextEffect",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 42/100 < 50; source_files=11, loc=1022).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/08_vector_rive_svg_type/codrops__CircularTextEffect",
+      "quarantine_path": "quarantine/low_depth/08_vector_rive_svg_type__codrops__CircularTextEffect",
+      "scores": {
+        "shader_gpu_math": 0,
+        "scroll_camera_choreo": 6,
+        "dom_webgl_vec_type": 6,
+        "production_hygiene": 18,
+        "originality_signal": 12,
+        "total": 42
+      }
+    },
+    {
+      "bucket": "08_vector_rive_svg_type",
+      "repo": "codrops__DistortedLinkEffects",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 38/100 < 50; source_files=4, loc=544).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/08_vector_rive_svg_type/codrops__DistortedLinkEffects",
+      "quarantine_path": "quarantine/low_depth/08_vector_rive_svg_type__codrops__DistortedLinkEffects",
+      "scores": {
+        "shader_gpu_math": 0,
+        "scroll_camera_choreo": 4,
+        "dom_webgl_vec_type": 9,
+        "production_hygiene": 15,
+        "originality_signal": 10,
+        "total": 38
+      }
+    },
+    {
+      "bucket": "08_vector_rive_svg_type",
+      "repo": "codrops__DistortedMenuLinkEffects",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 44/100 < 50; source_files=9, loc=1004).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/08_vector_rive_svg_type/codrops__DistortedMenuLinkEffects",
+      "quarantine_path": "quarantine/low_depth/08_vector_rive_svg_type__codrops__DistortedMenuLinkEffects",
+      "scores": {
+        "shader_gpu_math": 0,
+        "scroll_camera_choreo": 4,
+        "dom_webgl_vec_type": 11,
+        "production_hygiene": 15,
+        "originality_signal": 14,
+        "total": 44
+      }
+    },
+    {
+      "bucket": "08_vector_rive_svg_type",
+      "repo": "codrops__GooeyTextHoverEffect",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 43/100 < 50; source_files=14, loc=863).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/08_vector_rive_svg_type/codrops__GooeyTextHoverEffect",
+      "quarantine_path": "quarantine/low_depth/08_vector_rive_svg_type__codrops__GooeyTextHoverEffect",
+      "scores": {
+        "shader_gpu_math": 0,
+        "scroll_camera_choreo": 6,
+        "dom_webgl_vec_type": 11,
+        "production_hygiene": 12,
+        "originality_signal": 14,
+        "total": 43
+      }
+    },
+    {
+      "bucket": "08_vector_rive_svg_type",
+      "repo": "maxwellito__vivus",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 46/100 < 50; source_files=4, loc=1746).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/08_vector_rive_svg_type/maxwellito__vivus",
+      "quarantine_path": "quarantine/low_depth/08_vector_rive_svg_type__maxwellito__vivus",
+      "scores": {
+        "shader_gpu_math": 5,
+        "scroll_camera_choreo": 4,
+        "dom_webgl_vec_type": 12,
+        "production_hygiene": 9,
+        "originality_signal": 16,
+        "total": 46
+      }
+    },
+    {
+      "bucket": "08_vector_rive_svg_type",
+      "repo": "mjohnsullivan__rive-by-example",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 37/100 < 50; source_files=23, loc=643).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/08_vector_rive_svg_type/mjohnsullivan__rive-by-example",
+      "quarantine_path": "quarantine/low_depth/08_vector_rive_svg_type__mjohnsullivan__rive-by-example",
+      "scores": {
+        "shader_gpu_math": 0,
+        "scroll_camera_choreo": 0,
+        "dom_webgl_vec_type": 17,
+        "production_hygiene": 6,
+        "originality_signal": 14,
+        "total": 37
+      }
+    },
+    {
+      "bucket": "09_audio_reactive",
+      "repo": "goldfire__howler.js",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 46/100 < 50; source_files=21, loc=5585).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/09_audio_reactive/goldfire__howler.js",
+      "quarantine_path": "quarantine/low_depth/09_audio_reactive__goldfire__howler.js",
+      "scores": {
+        "shader_gpu_math": 6,
+        "scroll_camera_choreo": 5,
+        "dom_webgl_vec_type": 10,
+        "production_hygiene": 7,
+        "originality_signal": 18,
+        "total": 46
+      }
+    },
+    {
+      "bucket": "09_audio_reactive",
+      "repo": "mdn__voice-change-o-matic",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 41/100 < 50; source_files=6, loc=1109).",
+      "verified_spdx": "CC0-1.0",
+      "original_path": "raw/09_audio_reactive/mdn__voice-change-o-matic",
+      "quarantine_path": "quarantine/low_depth/09_audio_reactive__mdn__voice-change-o-matic",
+      "scores": {
+        "shader_gpu_math": 3,
+        "scroll_camera_choreo": 0,
+        "dom_webgl_vec_type": 9,
+        "production_hygiene": 17,
+        "originality_signal": 12,
+        "total": 41
+      }
+    },
+    {
+      "bucket": "09_audio_reactive",
+      "repo": "michaelbromley__soundcloud-visualizer",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 30/100 < 50; source_files=4, loc=1322).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/09_audio_reactive/michaelbromley__soundcloud-visualizer",
+      "quarantine_path": "quarantine/low_depth/09_audio_reactive__michaelbromley__soundcloud-visualizer",
+      "scores": {
+        "shader_gpu_math": 5,
+        "scroll_camera_choreo": 0,
+        "dom_webgl_vec_type": 9,
+        "production_hygiene": 4,
+        "originality_signal": 12,
+        "total": 30
+      }
+    },
+    {
+      "bucket": "09_audio_reactive",
+      "repo": "unkleho__reactronica",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 49/100 < 50; source_files=32, loc=3811).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/09_audio_reactive/unkleho__reactronica",
+      "quarantine_path": "quarantine/low_depth/09_audio_reactive__unkleho__reactronica",
+      "scores": {
+        "shader_gpu_math": 6,
+        "scroll_camera_choreo": 4,
+        "dom_webgl_vec_type": 5,
+        "production_hygiene": 20,
+        "originality_signal": 14,
+        "total": 49
+      }
+    },
+    {
+      "bucket": "09_audio_reactive",
+      "repo": "wayou__HTML5_Audio_Visualizer",
+      "reason_category": "low_depth",
+      "hard_reason": "Failed Gate 3 Technique Depth threshold (score 30/100 < 50; source_files=4, loc=592).",
+      "verified_spdx": "MIT",
+      "original_path": "raw/09_audio_reactive/wayou__HTML5_Audio_Visualizer",
+      "quarantine_path": "quarantine/low_depth/09_audio_reactive__wayou__HTML5_Audio_Visualizer",
+      "scores": {
+        "shader_gpu_math": 3,
+        "scroll_camera_choreo": 0,
+        "dom_webgl_vec_type": 5,
+        "production_hygiene": 15,
+        "originality_signal": 7,
+        "total": 30
+      }
+    }
+  ]
+}

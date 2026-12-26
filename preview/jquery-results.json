@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-25T02:18:02.775Z",
+  "browser": "159.0.8154.113",
+  "pages": {
+    "FluidSimulation/dist/index.html": {
+      "listeners": [],
+      "violations": [],
+      "errors": [],
+      "extensions": [
+        "Using WebGL 2.0 context.",
+        "16 textures max.",
+        "Loaded extension: EXT_color_buffer_float.",
+        "Loaded extension: OES_texture_float_linear."
+      ],
+      "scripts": [
+        {
+          "url": "http://127.0.0.1:4818/dist/main.js?forge=my2cm3hb.26s",
+          "status": 200,
+          "cache": "no-store"
+        }
+      ],
+      "htmlCache": "no-store",
+      "selectorCheck": "not exposed",
+      "url": "http://127.0.0.1:4818/dist/index.html",
+      "canvases": 1,
+      "graphics": 2
+    },
+    "echarts/test/bar.html": {
+      "listeners": [
+        "pagehide Error\n    at EventTarget.addEventListener (<anonymous>:6:54)\n    at ga.setDocument (http://127.0.0.1:4832/test/lib/jquery.min.js?forge=my2apn49.4yg:2:8662)\n    at http://127.0.0.1:4832/test/lib/jquery.min.js?forge=my2apn49.4yg:2:22042\n    at http://127.0.0.1:4832/test/lib/jquery.min.js?forge=my2apn49.4yg:2:22762\n    at http://127.0.0.1:4832/test/lib/jquery.min.js?forge=my2apn49.4yg:2:207\n    at http://127.0.0.1:4832/test/lib/jquery.min.js?forge=my2apn49.4yg:2:212",
+        "pagehide Error\n    at EventTarget.addEventListener (<anonymous>:6:54)\n    at ga.setDocument (http://127.0.0.1:4832/test/lib/jquery.min.js?forge=my2apn49.4yg:2:8662)\n    at eval (eval at evaluate (:377:30), <anonymous>:8:18)\n    at UtilityScript.evaluate (<anonymous>:379:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:47)",
+        "pagehide Error\n    at EventTarget.addEventListener (<anonymous>:6:54)\n    at ga.setDocument (http://127.0.0.1:4832/test/lib/jquery.min.js?forge=my2apn49.4yg:2:8662)\n    at eval (eval at evaluate (:377:30), <anonymous>:12:18)\n    at UtilityScript.evaluate (<anonymous>:379:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:47)"
+      ],
+      "violations": [],
+      "errors": [],
+      "extensions": [],
+      "scripts": [
+        {
+          "url": "http://127.0.0.1:4832/test/lib/jquery.min.js?forge=my2apn49.4yg",
+          "status": 200,
+          "cache": "no-store"
+        }
+      ],
+      "htmlCache": "no-store",
+      "selectorCheck": "ok",
+      "url": "http://127.0.0.1:4832/test/bar.html",
+      "version": "1.11.3",
+      "canvases": 1,
+      "graphics": 1
+    },
+    "echarts-gl/test/surface.html": {
+      "listeners": [
+        "pagehide Error\n    at EventTarget.addEventListener (<anonymous>:6:54)\n    at ga.setDocument (http://127.0.0.1:4839/test/lib/jquery.min.js?forge=my2apn49.cv:2:8861)\n    at eval (eval at evaluate (:377:30), <anonymous>:8:18)\n    at UtilityScript.evaluate (<anonymous>:379:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:47)"
+      ],
+      "violations": [],
+      "errors": [],
+      "extensions": [],
+      "scripts": [
+        {
+          "url": "http://127.0.0.1:4839/test/lib/jquery.min.js?forge=my2apn49.cv",
+          "status": 200,
+          "cache": "no-store"
+        }
+      ],
+      "htmlCache": "no-store",
+      "selectorCheck": "ok",
+      "url": "http://127.0.0.1:4839/test/surface.html",
+      "version": "3.1.1",
+      "canvases": 1,
+      "graphics": 1
+    },
+    "matter-js/demo/index.html": {
+      "listeners": [],
+      "violations": [],
+      "errors": [],
+      "extensions": [],
+      "scripts": [
+        {
+          "url": "http://127.0.0.1:4868/demo/matter-demo.bundle.js?forge=my2cm3di.7v",
+          "status": 200,
+          "cache": "no-store"
+        }
+      ],
+      "htmlCache": "no-store",
+      "selectorCheck": "not exposed",
+      "url": "http://127.0.0.1:4868/demo/index.html#mixed",
+      "canvases": 1,
+      "graphics": 8
+    },
+    "butterchurn/examples/demo.html": {
+      "listeners": [
+        "pagehide Error\n    at EventTarget.addEventListener (<anonymous>:6:54)\n    at ga.setDocument (http://127.0.0.1:4891/vendor/jquery-3.1.1.min.js?forge=my2apn4n.79o:2:8861)\n    at eval (eval at evaluate (:377:30), <anonymous>:8:18)\n    at UtilityScript.evaluate (<anonymous>:379:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:47)"
+      ],
+      "violations": [],
+      "errors": [],
+      "extensions": [],
+      "scripts": [
+        {
+          "url": "http://127.0.0.1:4891/vendor/jquery-3.1.1.min.js?forge=my2apn4n.79o",
+          "status": 200,
+          "cache": "no-store"
+        }
+      ],
+      "htmlCache": "no-store",
+      "selectorCheck": "ok",
+      "url": "http://127.0.0.1:4891/examples/demo.html",
+      "version": "3.1.1",
+      "canvases": 1,
+      "graphics": 1
+    },
+    "audio-visualizer-wallpaper/src/Media Parallax/index.html": {
+      "listeners": [
+        "pagehide Error\n    at EventTarget.addEventListener (<anonymous>:6:54)\n    at ga.setDocument (http://127.0.0.1:4894/src/Media%20Parallax/js/jquery.min.js?forge=my2apn4o.4e7:2:8861)\n    at eval (eval at evaluate (:377:30), <anonymous>:8:18)\n    at UtilityScript.evaluate (<anonymous>:379:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:47)"
+      ],
+      "violations": [],
+      "errors": [],
+      "extensions": [],
+      "scripts": [
+        {
+          "url": "http://127.0.0.1:4894/src/Media%20Parallax/js/jquery.min.js?forge=my2apn4o.4e7",
+          "status": 200,
+          "cache": "no-store"
+        }
+      ],
+      "htmlCache": "no-store",
+      "selectorCheck": "ok",
+      "url": "http://127.0.0.1:4894/src/Media%20Parallax/index.html",
+      "version": "3.1.1",
+      "canvases": 1,
+      "graphics": 4
+    },
+    "audio-visualizer-wallpaper/src/Music Tunnel/index.html": {
+      "listeners": [
+        "pagehide Error\n    at EventTarget.addEventListener (<anonymous>:6:54)\n    at ga.setDocument (http://127.0.0.1:4894/src/Music%20Tunnel/js/jquery.min.js?forge=my2apn4o.9vn:2:8861)\n    at eval (eval at evaluate (:377:30), <anonymous>:8:18)\n    at UtilityScript.evaluate (<anonymous>:379:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:47)"
+      ],
+      "violations": [],
+      "errors": [],
+      "extensions": [],
+      "scripts": [
+        {
+          "url": "http://127.0.0.1:4894/src/Music%20Tunnel/js/jquery.min.js?forge=my2apn4o.9vn",
+          "status": 200,
+          "cache": "no-store"
+        }
+      ],
+      "htmlCache": "no-store",
+      "selectorCheck": "ok",
+      "url": "http://127.0.0.1:4894/src/Music%20Tunnel/index.html",
+      "version": "3.1.1",
+      "canvases": 1,
+      "graphics": 2
+    }
+  }
+}

@@ -1,0 +1,1959 @@
+[
+  {
+    "name": "DistortedPixels",
+    "path": "index.html",
+    "url": "http://127.0.0.1:4761/index.html",
+    "http": 200,
+    "bytes": 2290,
+    "nodes": 48,
+    "errors": []
+  },
+  {
+    "name": "DistortedPixels",
+    "path": "index2.html",
+    "url": "http://127.0.0.1:4761/index2.html",
+    "http": 200,
+    "bytes": 2361,
+    "nodes": 48,
+    "errors": []
+  },
+  {
+    "name": "DistortedPixels",
+    "path": "index3.html",
+    "url": "http://127.0.0.1:4761/index3.html",
+    "http": 200,
+    "bytes": 2332,
+    "nodes": 48,
+    "errors": []
+  },
+  {
+    "name": "DistortedPixels",
+    "path": "index4.html",
+    "url": "http://127.0.0.1:4761/index4.html",
+    "http": 200,
+    "bytes": 2199,
+    "nodes": 46,
+    "errors": []
+  },
+  {
+    "name": "videoTransitions",
+    "path": "index.html",
+    "url": "http://127.0.0.1:4762/index.html",
+    "http": 200,
+    "bytes": 7683,
+    "nodes": 39,
+    "errors": []
+  },
+  {
+    "name": "videoTransitions",
+    "path": "index2.html",
+    "url": "http://127.0.0.1:4762/index2.html",
+    "http": 200,
+    "bytes": 8515,
+    "nodes": 39,
+    "errors": []
+  },
+  {
+    "name": "videoTransitions",
+    "path": "index3.html",
+    "url": "http://127.0.0.1:4762/index3.html",
+    "http": 200,
+    "bytes": 7549,
+    "nodes": 39,
+    "errors": []
+  },
+  {
+    "name": "videoTransitions",
+    "path": "index4.html",
+    "url": "http://127.0.0.1:4762/index4.html",
+    "http": 200,
+    "bytes": 9997,
+    "nodes": 39,
+    "errors": []
+  },
+  {
+    "name": "videoTransitions",
+    "path": "index5.html",
+    "url": "http://127.0.0.1:4762/index5.html",
+    "http": 200,
+    "bytes": 7616,
+    "nodes": 39,
+    "errors": []
+  },
+  {
+    "name": "LineTextHoverAnimations",
+    "path": "index.html",
+    "url": "http://127.0.0.1:4764/index.html",
+    "http": 200,
+    "bytes": 9101,
+    "nodes": 683,
+    "errors": []
+  },
+  {
+    "name": "LineTextHoverAnimations",
+    "path": "index2.html",
+    "url": "http://127.0.0.1:4764/index2.html",
+    "http": 200,
+    "bytes": 8439,
+    "nodes": 683,
+    "errors": []
+  },
+  {
+    "name": "LineTextHoverAnimations",
+    "path": "index3.html",
+    "url": "http://127.0.0.1:4764/index3.html",
+    "http": 200,
+    "bytes": 7294,
+    "nodes": 683,
+    "errors": []
+  },
+  {
+    "name": "LineTextHoverAnimations",
+    "path": "index4.html",
+    "url": "http://127.0.0.1:4764/index4.html",
+    "http": 200,
+    "bytes": 5861,
+    "nodes": 491,
+    "errors": []
+  },
+  {
+    "name": "Scroll3DGrid",
+    "path": "index.html",
+    "url": "http://127.0.0.1:4765/index.html",
+    "http": 200,
+    "bytes": 31739,
+    "nodes": 536,
+    "errors": []
+  },
+  {
+    "name": "ScrollAnimationsGrid",
+    "path": "index.html",
+    "url": "http://127.0.0.1:4766/index.html",
+    "http": 200,
+    "bytes": 12266,
+    "nodes": 124,
+    "errors": []
+  },
+  {
+    "name": "ScrollAnimationsGrid",
+    "path": "index2.html",
+    "url": "http://127.0.0.1:4766/index2.html",
+    "http": 200,
+    "bytes": 12868,
+    "nodes": 131,
+    "errors": []
+  },
+  {
+    "name": "ScrollAnimationsGrid",
+    "path": "index3.html",
+    "url": "http://127.0.0.1:4766/index3.html",
+    "http": 200,
+    "bytes": 11999,
+    "nodes": 119,
+    "errors": []
+  },
+  {
+    "name": "ScrollAnimationsGrid",
+    "path": "index4.html",
+    "url": "http://127.0.0.1:4766/index4.html",
+    "http": 200,
+    "bytes": 11963,
+    "nodes": 119,
+    "errors": []
+  },
+  {
+    "name": "ScrollAnimationsGrid",
+    "path": "index5.html",
+    "url": "http://127.0.0.1:4766/index5.html",
+    "http": 200,
+    "bytes": 12011,
+    "nodes": 119,
+    "errors": []
+  },
+  {
+    "name": "ScrollAnimationsGrid",
+    "path": "index6.html",
+    "url": "http://127.0.0.1:4766/index6.html",
+    "http": 200,
+    "bytes": 11919,
+    "nodes": 119,
+    "errors": []
+  },
+  {
+    "name": "ScrollAnimationsGrid",
+    "path": "index7.html",
+    "url": "http://127.0.0.1:4766/index7.html",
+    "http": 200,
+    "bytes": 12851,
+    "nodes": 132,
+    "errors": []
+  },
+  {
+    "name": "ScrollAnimationsGrid",
+    "path": "index8.html",
+    "url": "http://127.0.0.1:4766/index8.html",
+    "http": 200,
+    "bytes": 12788,
+    "nodes": 131,
+    "errors": []
+  },
+  {
+    "name": "ScrollAnimationsGrid",
+    "path": "index9.html",
+    "url": "http://127.0.0.1:4766/index9.html",
+    "http": 200,
+    "bytes": 12947,
+    "nodes": 132,
+    "errors": []
+  },
+  {
+    "name": "ScrollAnimationsGrid",
+    "path": "index10.html",
+    "url": "http://127.0.0.1:4766/index10.html",
+    "http": 200,
+    "bytes": 13661,
+    "nodes": 137,
+    "errors": []
+  },
+  {
+    "name": "ScrollAnimationsGrid",
+    "path": "index11.html",
+    "url": "http://127.0.0.1:4766/index11.html",
+    "http": 200,
+    "bytes": 13741,
+    "nodes": 137,
+    "errors": []
+  },
+  {
+    "name": "ScrollAnimationsGrid",
+    "path": "index12.html",
+    "url": "http://127.0.0.1:4766/index12.html",
+    "http": 200,
+    "bytes": 13741,
+    "nodes": 137,
+    "errors": []
+  },
+  {
+    "name": "ScrollBasedLayoutAnimations",
+    "path": "index.html",
+    "url": "http://127.0.0.1:4767/index.html",
+    "http": 200,
+    "bytes": 25880,
+    "nodes": 247,
+    "errors": []
+  },
+  {
+    "name": "ScrollBasedLayoutAnimations",
+    "path": "index2.html",
+    "url": "http://127.0.0.1:4767/index2.html",
+    "http": 200,
+    "bytes": 33843,
+    "nodes": 339,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index.html",
+    "url": "http://127.0.0.1:4768/index.html",
+    "http": 200,
+    "bytes": 8505,
+    "nodes": 67,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index2.html",
+    "url": "http://127.0.0.1:4768/index2.html",
+    "http": 200,
+    "bytes": 8515,
+    "nodes": 67,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index3.html",
+    "url": "http://127.0.0.1:4768/index3.html",
+    "http": 200,
+    "bytes": 8527,
+    "nodes": 67,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index4.html",
+    "url": "http://127.0.0.1:4768/index4.html",
+    "http": 200,
+    "bytes": 8568,
+    "nodes": 67,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index5.html",
+    "url": "http://127.0.0.1:4768/index5.html",
+    "http": 200,
+    "bytes": 8515,
+    "nodes": 67,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index6.html",
+    "url": "http://127.0.0.1:4768/index6.html",
+    "http": 200,
+    "bytes": 8443,
+    "nodes": 67,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index7.html",
+    "url": "http://127.0.0.1:4768/index7.html",
+    "http": 200,
+    "bytes": 8522,
+    "nodes": 67,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index8.html",
+    "url": "http://127.0.0.1:4768/index8.html",
+    "http": 200,
+    "bytes": 8538,
+    "nodes": 67,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index9.html",
+    "url": "http://127.0.0.1:4768/index9.html",
+    "http": 200,
+    "bytes": 8427,
+    "nodes": 67,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index10.html",
+    "url": "http://127.0.0.1:4768/index10.html",
+    "http": 200,
+    "bytes": 8565,
+    "nodes": 67,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index11.html",
+    "url": "http://127.0.0.1:4768/index11.html",
+    "http": 200,
+    "bytes": 8118,
+    "nodes": 64,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index12.html",
+    "url": "http://127.0.0.1:4768/index12.html",
+    "http": 200,
+    "bytes": 8318,
+    "nodes": 66,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index13.html",
+    "url": "http://127.0.0.1:4768/index13.html",
+    "http": 200,
+    "bytes": 8292,
+    "nodes": 65,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index14.html",
+    "url": "http://127.0.0.1:4768/index14.html",
+    "http": 200,
+    "bytes": 8519,
+    "nodes": 67,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index15.html",
+    "url": "http://127.0.0.1:4768/index15.html",
+    "http": 200,
+    "bytes": 8636,
+    "nodes": 69,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index16.html",
+    "url": "http://127.0.0.1:4768/index16.html",
+    "http": 200,
+    "bytes": 8817,
+    "nodes": 73,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index17.html",
+    "url": "http://127.0.0.1:4768/index17.html",
+    "http": 200,
+    "bytes": 8910,
+    "nodes": 68,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index18.html",
+    "url": "http://127.0.0.1:4768/index18.html",
+    "http": 200,
+    "bytes": 8938,
+    "nodes": 68,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index19.html",
+    "url": "http://127.0.0.1:4768/index19.html",
+    "http": 200,
+    "bytes": 8864,
+    "nodes": 68,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index20.html",
+    "url": "http://127.0.0.1:4768/index20.html",
+    "http": 200,
+    "bytes": 8997,
+    "nodes": 68,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index21.html",
+    "url": "http://127.0.0.1:4768/index21.html",
+    "http": 200,
+    "bytes": 8887,
+    "nodes": 68,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index22.html",
+    "url": "http://127.0.0.1:4768/index22.html",
+    "http": 200,
+    "bytes": 8856,
+    "nodes": 68,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index23.html",
+    "url": "http://127.0.0.1:4768/index23.html",
+    "http": 200,
+    "bytes": 8548,
+    "nodes": 67,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index24.html",
+    "url": "http://127.0.0.1:4768/index24.html",
+    "http": 200,
+    "bytes": 8464,
+    "nodes": 67,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index25.html",
+    "url": "http://127.0.0.1:4768/index25.html",
+    "http": 200,
+    "bytes": 8578,
+    "nodes": 67,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index26.html",
+    "url": "http://127.0.0.1:4768/index26.html",
+    "http": 200,
+    "bytes": 8425,
+    "nodes": 92,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index27.html",
+    "url": "http://127.0.0.1:4768/index27.html",
+    "http": 200,
+    "bytes": 8537,
+    "nodes": 77,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index28.html",
+    "url": "http://127.0.0.1:4768/index28.html",
+    "http": 200,
+    "bytes": 8568,
+    "nodes": 87,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index29.html",
+    "url": "http://127.0.0.1:4768/index29.html",
+    "http": 200,
+    "bytes": 8517,
+    "nodes": 67,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index30.html",
+    "url": "http://127.0.0.1:4768/index30.html",
+    "http": 200,
+    "bytes": 8497,
+    "nodes": 77,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index31.html",
+    "url": "http://127.0.0.1:4768/index31.html",
+    "http": 200,
+    "bytes": 8521,
+    "nodes": 68,
+    "errors": []
+  },
+  {
+    "name": "SlideshowAnimations",
+    "path": "index32.html",
+    "url": "http://127.0.0.1:4768/index32.html",
+    "http": 200,
+    "bytes": 8328,
+    "nodes": 67,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "001-repetition-hover-effect-round/index.html",
+    "url": "http://127.0.0.1:4769/001-repetition-hover-effect-round/index.html",
+    "http": 200,
+    "bytes": 1827,
+    "nodes": 21,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "002-repetition-hover-effect-square/index.html",
+    "url": "http://127.0.0.1:4769/002-repetition-hover-effect-square/index.html",
+    "http": 200,
+    "bytes": 1936,
+    "nodes": 19,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "003-repetition-hover-effect-rotated/index.html",
+    "url": "http://127.0.0.1:4769/003-repetition-hover-effect-rotated/index.html",
+    "http": 200,
+    "bytes": 2006,
+    "nodes": 21,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "004-repetition-hover-effect-filter/index.html",
+    "url": "http://127.0.0.1:4769/004-repetition-hover-effect-filter/index.html",
+    "http": 200,
+    "bytes": 1970,
+    "nodes": 21,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "005-image-motion-trail-opaque/index.html",
+    "url": "http://127.0.0.1:4769/005-image-motion-trail-opaque/index.html",
+    "http": 200,
+    "bytes": 1745,
+    "nodes": 16,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "006-image-motion-trail-semitransparent/index.html",
+    "url": "http://127.0.0.1:4769/006-image-motion-trail-semitransparent/index.html",
+    "http": 200,
+    "bytes": 1774,
+    "nodes": 20,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "007-image-motion-trail-rotation/index.html",
+    "url": "http://127.0.0.1:4769/007-image-motion-trail-rotation/index.html",
+    "http": 200,
+    "bytes": 1751,
+    "nodes": 20,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "008-image-motion-trail-circle/index.html",
+    "url": "http://127.0.0.1:4769/008-image-motion-trail-circle/index.html",
+    "http": 200,
+    "bytes": 1745,
+    "nodes": 29,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "009-image-motion-trail-perspective/index.html",
+    "url": "http://127.0.0.1:4769/009-image-motion-trail-perspective/index.html",
+    "http": 200,
+    "bytes": 1760,
+    "nodes": 21,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "010-image-motion-trail-perspective/index.html",
+    "url": "http://127.0.0.1:4769/010-image-motion-trail-perspective/index.html",
+    "http": 200,
+    "bytes": 1760,
+    "nodes": 31,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "011-custom-cursor-filled-circle/index.html",
+    "url": "http://127.0.0.1:4769/011-custom-cursor-filled-circle/index.html",
+    "http": 200,
+    "bytes": 1958,
+    "nodes": 15,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "012-custom-cursor-two-circles/index.html",
+    "url": "http://127.0.0.1:4769/012-custom-cursor-two-circles/index.html",
+    "http": 200,
+    "bytes": 2218,
+    "nodes": 17,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "013-custom-cursor-filter/index.html",
+    "url": "http://127.0.0.1:4769/013-custom-cursor-filter/index.html",
+    "http": 200,
+    "bytes": 2542,
+    "nodes": 22,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "014-custom-cursor-filter-2/index.html",
+    "url": "http://127.0.0.1:4769/014-custom-cursor-filter-2/index.html",
+    "http": 200,
+    "bytes": 2603,
+    "nodes": 22,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "015-custom-cursor-filter-3/index.html",
+    "url": "http://127.0.0.1:4769/015-custom-cursor-filter-3/index.html",
+    "http": 200,
+    "bytes": 3636,
+    "nodes": 34,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "016-custom-cursor-filter-4/index.html",
+    "url": "http://127.0.0.1:4769/016-custom-cursor-filter-4/index.html",
+    "http": 200,
+    "bytes": 2406,
+    "nodes": 20,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "017-custom-cursor-filter-5/index.html",
+    "url": "http://127.0.0.1:4769/017-custom-cursor-filter-5/index.html",
+    "http": 200,
+    "bytes": 2430,
+    "nodes": 20,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "018-custom-cursor-filter-6/index.html",
+    "url": "http://127.0.0.1:4769/018-custom-cursor-filter-6/index.html",
+    "http": 200,
+    "bytes": 2595,
+    "nodes": 22,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "019-image-motion-svg-filter/index.html",
+    "url": "http://127.0.0.1:4769/019-image-motion-svg-filter/index.html",
+    "http": 200,
+    "bytes": 2287,
+    "nodes": 16,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "020-image-motion-svg-filter-2/index.html",
+    "url": "http://127.0.0.1:4769/020-image-motion-svg-filter-2/index.html",
+    "http": 200,
+    "bytes": 2288,
+    "nodes": 16,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "021-svg-path-page-transition-vertical/index.html",
+    "url": "http://127.0.0.1:4769/021-svg-path-page-transition-vertical/index.html",
+    "http": 200,
+    "bytes": 2287,
+    "nodes": 15,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "022-svg-path-page-transition-horizontal/index.html",
+    "url": "http://127.0.0.1:4769/022-svg-path-page-transition-horizontal/index.html",
+    "http": 200,
+    "bytes": 2296,
+    "nodes": 15,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "023-theme-picker/index.html",
+    "url": "http://127.0.0.1:4769/023-theme-picker/index.html",
+    "http": 200,
+    "bytes": 54146,
+    "nodes": 979,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "024-infinite-loop-scrolling/index.html",
+    "url": "http://127.0.0.1:4769/024-infinite-loop-scrolling/index.html",
+    "http": 200,
+    "bytes": 2374,
+    "nodes": 25,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "025-infinite-loop-scrolling-horizontal/index.html",
+    "url": "http://127.0.0.1:4769/025-infinite-loop-scrolling-horizontal/index.html",
+    "http": 200,
+    "bytes": 2134,
+    "nodes": 19,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "026-infinite-loop-scrolling-animation/index.html",
+    "url": "http://127.0.0.1:4769/026-infinite-loop-scrolling-animation/index.html",
+    "http": 200,
+    "bytes": 2461,
+    "nodes": 22,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "027-infinite-loop-scrolling-animation-2/index.html",
+    "url": "http://127.0.0.1:4769/027-infinite-loop-scrolling-animation-2/index.html",
+    "http": 200,
+    "bytes": 2481,
+    "nodes": 22,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "028-infinite-loop-scrolling-animation-3/index.html",
+    "url": "http://127.0.0.1:4769/028-infinite-loop-scrolling-animation-3/index.html",
+    "http": 200,
+    "bytes": 2479,
+    "nodes": 22,
+    "errors": []
+  },
+  {
+    "name": "codrops-sketches",
+    "path": "029-infinite-loop-scrolling-animation-4/index.html",
+    "url": "http://127.0.0.1:4769/029-infinite-loop-scrolling-animation-4/index.html",
+    "http": 200,
+    "bytes": 2565,
+    "nodes": 24,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/additive-creature/index.html",
+    "url": "http://127.0.0.1:4781/examples/additive-creature/index.html",
+    "http": 200,
+    "bytes": 1275,
+    "nodes": 172,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/additive-fireflies/index.html",
+    "url": "http://127.0.0.1:4781/examples/additive-fireflies/index.html",
+    "http": 200,
+    "bytes": 2145,
+    "nodes": 228,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/advanced-grid-staggering/index.html",
+    "url": "http://127.0.0.1:4781/examples/advanced-grid-staggering/index.html",
+    "http": 200,
+    "bytes": 1243,
+    "nodes": 1684,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/animatable-follow-cursor/index.html",
+    "url": "http://127.0.0.1:4781/examples/animatable-follow-cursor/index.html",
+    "http": 200,
+    "bytes": 1247,
+    "nodes": 443,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/animejs-v4-logo-animation/index.html",
+    "url": "http://127.0.0.1:4781/examples/animejs-v4-logo-animation/index.html",
+    "http": 200,
+    "bytes": 37316,
+    "nodes": 74,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/auto-layout/accordion/index.html",
+    "url": "http://127.0.0.1:4781/examples/auto-layout/accordion/index.html",
+    "http": 200,
+    "bytes": 8403,
+    "nodes": 42,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/auto-layout/cards/index.html",
+    "url": "http://127.0.0.1:4781/examples/auto-layout/cards/index.html",
+    "http": 200,
+    "bytes": 2499,
+    "nodes": 68,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/auto-layout/code/index.html",
+    "url": "http://127.0.0.1:4781/examples/auto-layout/code/index.html",
+    "http": 200,
+    "bytes": 1807,
+    "nodes": 88,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/auto-layout/grid-columns/index.html",
+    "url": "http://127.0.0.1:4781/examples/auto-layout/grid-columns/index.html",
+    "http": 200,
+    "bytes": 1908,
+    "nodes": 56,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/auto-layout/nav/index.html",
+    "url": "http://127.0.0.1:4781/examples/auto-layout/nav/index.html",
+    "http": 200,
+    "bytes": 4937,
+    "nodes": 46,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/auto-layout/onscroll/index.html",
+    "url": "http://127.0.0.1:4781/examples/auto-layout/onscroll/index.html",
+    "http": 200,
+    "bytes": 1828,
+    "nodes": 99,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/auto-layout/periodic-table/index.html",
+    "url": "http://127.0.0.1:4781/examples/auto-layout/periodic-table/index.html",
+    "http": 200,
+    "bytes": 5894,
+    "nodes": 956,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/auto-layout/planets/index.html",
+    "url": "http://127.0.0.1:4781/examples/auto-layout/planets/index.html",
+    "http": 200,
+    "bytes": 9660,
+    "nodes": 67,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/auto-layout/todo-list/index.html",
+    "url": "http://127.0.0.1:4781/examples/auto-layout/todo-list/index.html",
+    "http": 200,
+    "bytes": 4666,
+    "nodes": 17,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/canvas-2d/index.html",
+    "url": "http://127.0.0.1:4781/examples/canvas-2d/index.html",
+    "http": 200,
+    "bytes": 761,
+    "nodes": 2,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/clock-playback-controls/index.html",
+    "url": "http://127.0.0.1:4781/examples/clock-playback-controls/index.html",
+    "http": 200,
+    "bytes": 4213,
+    "nodes": 116,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/draggable-infinite-auto-carousel/index.html",
+    "url": "http://127.0.0.1:4781/examples/draggable-infinite-auto-carousel/index.html",
+    "http": 200,
+    "bytes": 1678,
+    "nodes": 11,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/draggable-mouse-scroll-snap-carousel/index.html",
+    "url": "http://127.0.0.1:4781/examples/draggable-mouse-scroll-snap-carousel/index.html",
+    "http": 200,
+    "bytes": 1906,
+    "nodes": 11,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/draggable-playground/index.html",
+    "url": "http://127.0.0.1:4781/examples/draggable-playground/index.html",
+    "http": 200,
+    "bytes": 20451,
+    "nodes": 135,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/irregular-playback-typewriter/index.html",
+    "url": "http://127.0.0.1:4781/examples/irregular-playback-typewriter/index.html",
+    "http": 200,
+    "bytes": 1664,
+    "nodes": 37,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/layered-css-transforms/index.html",
+    "url": "http://127.0.0.1:4781/examples/layered-css-transforms/index.html",
+    "http": 200,
+    "bytes": 2048,
+    "nodes": 14,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/onscroll-responsive-scope/index.html",
+    "url": "http://127.0.0.1:4781/examples/onscroll-responsive-scope/index.html",
+    "http": 200,
+    "bytes": 4146,
+    "nodes": 60,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/onscroll-sticky/index.html",
+    "url": "http://127.0.0.1:4781/examples/onscroll-sticky/index.html",
+    "http": 200,
+    "bytes": 6922,
+    "nodes": 225,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/stagger/index.html",
+    "url": "http://127.0.0.1:4781/examples/stagger/index.html",
+    "http": 200,
+    "bytes": 552,
+    "nodes": 1001,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/svg-graph/index.html",
+    "url": "http://127.0.0.1:4781/examples/svg-graph/index.html",
+    "http": 200,
+    "bytes": 3134,
+    "nodes": 18,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/svg-line-drawing/index.html",
+    "url": "http://127.0.0.1:4781/examples/svg-line-drawing/index.html",
+    "http": 200,
+    "bytes": 677,
+    "nodes": 155,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/text/hover-effects/index.html",
+    "url": "http://127.0.0.1:4781/examples/text/hover-effects/index.html",
+    "http": 200,
+    "bytes": 2958,
+    "nodes": 225,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/text/scramble-tl/index.html",
+    "url": "http://127.0.0.1:4781/examples/text/scramble-tl/index.html",
+    "http": 200,
+    "bytes": 3118,
+    "nodes": 55,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/text/scramble/index.html",
+    "url": "http://127.0.0.1:4781/examples/text/scramble/index.html",
+    "http": 200,
+    "bytes": 3238,
+    "nodes": 167,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/text/split-effects/index.html",
+    "url": "http://127.0.0.1:4781/examples/text/split-effects/index.html",
+    "http": 200,
+    "bytes": 3486,
+    "nodes": 310,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/text/split-playground/index.html",
+    "url": "http://127.0.0.1:4781/examples/text/split-playground/index.html",
+    "http": 200,
+    "bytes": 4002,
+    "nodes": 383,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/threejs/transforms/index.html",
+    "url": "http://127.0.0.1:4781/examples/threejs/transforms/index.html",
+    "http": 200,
+    "bytes": 918,
+    "nodes": 37,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/timeline-50K-stars/index.html",
+    "url": "http://127.0.0.1:4781/examples/timeline-50K-stars/index.html",
+    "http": 200,
+    "bytes": 3236,
+    "nodes": 9,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/timeline-refresh-starlings/index.html",
+    "url": "http://127.0.0.1:4781/examples/timeline-refresh-starlings/index.html",
+    "http": 200,
+    "bytes": 835,
+    "nodes": 2501,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/timeline-seamless-loop/index.html",
+    "url": "http://127.0.0.1:4781/examples/timeline-seamless-loop/index.html",
+    "http": 200,
+    "bytes": 1400,
+    "nodes": 502,
+    "errors": []
+  },
+  {
+    "name": "anime",
+    "path": "examples/timeline-stress-test/index.html",
+    "url": "http://127.0.0.1:4781/examples/timeline-stress-test/index.html",
+    "http": 200,
+    "bytes": 691,
+    "nodes": 2025,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/a-buffer/index.html",
+    "url": "http://127.0.0.1:4813/sample/a-buffer/index.html",
+    "http": 200,
+    "bytes": 1566,
+    "nodes": 13,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/animometer/index.html",
+    "url": "http://127.0.0.1:4813/sample/animometer/index.html",
+    "http": 200,
+    "bytes": 1568,
+    "nodes": 26,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/bitonicSort/index.html",
+    "url": "http://127.0.0.1:4813/sample/bitonicSort/index.html",
+    "http": 200,
+    "bytes": 1569,
+    "nodes": 159,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/blending/index.html",
+    "url": "http://127.0.0.1:4813/sample/blending/index.html",
+    "http": 200,
+    "bytes": 2111,
+    "nodes": 187,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/cameras/index.html",
+    "url": "http://127.0.0.1:4813/sample/cameras/index.html",
+    "http": 200,
+    "bytes": 1565,
+    "nodes": 13,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/computeBoids/index.html",
+    "url": "http://127.0.0.1:4813/sample/computeBoids/index.html",
+    "http": 200,
+    "bytes": 1570,
+    "nodes": 43,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/cornell/index.html",
+    "url": "http://127.0.0.1:4813/sample/cornell/index.html",
+    "http": 200,
+    "bytes": 1565,
+    "nodes": 18,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/cubemap/index.html",
+    "url": "http://127.0.0.1:4813/sample/cubemap/index.html",
+    "http": 200,
+    "bytes": 1565,
+    "nodes": 1,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/deferredRendering/index.html",
+    "url": "http://127.0.0.1:4813/sample/deferredRendering/index.html",
+    "http": 200,
+    "bytes": 1575,
+    "nodes": 21,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/fractalCube/index.html",
+    "url": "http://127.0.0.1:4813/sample/fractalCube/index.html",
+    "http": 200,
+    "bytes": 1569,
+    "nodes": 1,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/gameOfLife/index.html",
+    "url": "http://127.0.0.1:4813/sample/gameOfLife/index.html",
+    "http": 200,
+    "bytes": 1568,
+    "nodes": 38,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/generateMipmap/index.html",
+    "url": "http://127.0.0.1:4813/sample/generateMipmap/index.html",
+    "http": 200,
+    "bytes": 2223,
+    "nodes": 7,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/helloTriangle/index.html",
+    "url": "http://127.0.0.1:4813/sample/helloTriangle/index.html",
+    "http": 200,
+    "bytes": 1571,
+    "nodes": 1,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/helloTriangleMSAA/index.html",
+    "url": "http://127.0.0.1:4813/sample/helloTriangleMSAA/index.html",
+    "http": 200,
+    "bytes": 1575,
+    "nodes": 11,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/imageBlur/index.html",
+    "url": "http://127.0.0.1:4813/sample/imageBlur/index.html",
+    "http": 200,
+    "bytes": 1567,
+    "nodes": 22,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/instancedCube/index.html",
+    "url": "http://127.0.0.1:4813/sample/instancedCube/index.html",
+    "http": 200,
+    "bytes": 1571,
+    "nodes": 1,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/multipleCanvases/index.html",
+    "url": "http://127.0.0.1:4813/sample/multipleCanvases/index.html",
+    "http": 200,
+    "bytes": 1941,
+    "nodes": 601,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/normalMap/index.html",
+    "url": "http://127.0.0.1:4813/sample/normalMap/index.html",
+    "http": 200,
+    "bytes": 1567,
+    "nodes": 86,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/occlusionQuery/index.html",
+    "url": "http://127.0.0.1:4813/sample/occlusionQuery/index.html",
+    "http": 200,
+    "bytes": 1767,
+    "nodes": 12,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/packedIntegerDotProduct/index.html",
+    "url": "http://127.0.0.1:4813/sample/packedIntegerDotProduct/index.html",
+    "http": 200,
+    "bytes": 703,
+    "nodes": 70,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/particles/index.html",
+    "url": "http://127.0.0.1:4813/sample/particles/index.html",
+    "http": 200,
+    "bytes": 1573,
+    "nodes": 35,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/points/index.html",
+    "url": "http://127.0.0.1:4813/sample/points/index.html",
+    "http": 200,
+    "bytes": 1564,
+    "nodes": 24,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/primitivePicking/index.html",
+    "url": "http://127.0.0.1:4813/sample/primitivePicking/index.html",
+    "http": 200,
+    "bytes": 1574,
+    "nodes": 18,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/renderBundles/index.html",
+    "url": "http://127.0.0.1:4813/sample/renderBundles/index.html",
+    "http": 200,
+    "bytes": 1571,
+    "nodes": 19,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/resizeCanvas/index.html",
+    "url": "http://127.0.0.1:4813/sample/resizeCanvas/index.html",
+    "http": 200,
+    "bytes": 1605,
+    "nodes": 1,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/resizeObserverHDDPI/index.html",
+    "url": "http://127.0.0.1:4813/sample/resizeObserverHDDPI/index.html",
+    "http": 200,
+    "bytes": 1829,
+    "nodes": 47,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/reversedZ/index.html",
+    "url": "http://127.0.0.1:4813/sample/reversedZ/index.html",
+    "http": 200,
+    "bytes": 1567,
+    "nodes": 14,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/rotatingCube/index.html",
+    "url": "http://127.0.0.1:4813/sample/rotatingCube/index.html",
+    "http": 200,
+    "bytes": 1570,
+    "nodes": 1,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/samplerParameters/index.html",
+    "url": "http://127.0.0.1:4813/sample/samplerParameters/index.html",
+    "http": 200,
+    "bytes": 1575,
+    "nodes": 124,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/shadowMapping/index.html",
+    "url": "http://127.0.0.1:4813/sample/shadowMapping/index.html",
+    "http": 200,
+    "bytes": 1571,
+    "nodes": 1,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/skinnedMesh/index.html",
+    "url": "http://127.0.0.1:4813/sample/skinnedMesh/index.html",
+    "http": 200,
+    "bytes": 1569,
+    "nodes": 48,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/stencilMask/index.html",
+    "url": "http://127.0.0.1:4813/sample/stencilMask/index.html",
+    "http": 200,
+    "bytes": 1598,
+    "nodes": 1,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/textRenderingMsdf/index.html",
+    "url": "http://127.0.0.1:4813/sample/textRenderingMsdf/index.html",
+    "http": 200,
+    "bytes": 1575,
+    "nodes": 1,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/texturedCube/index.html",
+    "url": "http://127.0.0.1:4813/sample/texturedCube/index.html",
+    "http": 200,
+    "bytes": 1570,
+    "nodes": 1,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/timestampQuery/index.html",
+    "url": "http://127.0.0.1:4813/sample/timestampQuery/index.html",
+    "http": 200,
+    "bytes": 1814,
+    "nodes": 3,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/transparentCanvas/index.html",
+    "url": "http://127.0.0.1:4813/sample/transparentCanvas/index.html",
+    "http": 200,
+    "bytes": 3449,
+    "nodes": 6,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/twoCubes/index.html",
+    "url": "http://127.0.0.1:4813/sample/twoCubes/index.html",
+    "http": 200,
+    "bytes": 1566,
+    "nodes": 1,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/videoUploading/index.html",
+    "url": "http://127.0.0.1:4813/sample/videoUploading/index.html",
+    "http": 200,
+    "bytes": 1533,
+    "nodes": 29,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/volumeRenderingTexture3D/index.html",
+    "url": "http://127.0.0.1:4813/sample/volumeRenderingTexture3D/index.html",
+    "http": 200,
+    "bytes": 1801,
+    "nodes": 36,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/wireframe/index.html",
+    "url": "http://127.0.0.1:4813/sample/wireframe/index.html",
+    "http": 200,
+    "bytes": 1567,
+    "nodes": 47,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/worker/index.html",
+    "url": "http://127.0.0.1:4813/sample/worker/index.html",
+    "http": 200,
+    "bytes": 1564,
+    "nodes": 1,
+    "errors": []
+  },
+  {
+    "name": "webgpu-samples",
+    "path": "sample/workloadSimulator/index.html",
+    "url": "http://127.0.0.1:4813/sample/workloadSimulator/index.html",
+    "http": 200,
+    "bytes": 54766,
+    "nodes": 149,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-add-impulse-at-position.html",
+    "url": "http://127.0.0.1:4866/examples/example-add-impulse-at-position.html",
+    "http": 200,
+    "bytes": 471,
+    "nodes": 166,
+    "errors": [
+      "http://127.0.0.1:4866/vite.svg"
+    ]
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-angular-damping.html",
+    "url": "http://127.0.0.1:4866/examples/example-angular-damping.html",
+    "http": 200,
+    "bytes": 455,
+    "nodes": 160,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-cast-ray-vs-shape.html",
+    "url": "http://127.0.0.1:4866/examples/example-cast-ray-vs-shape.html",
+    "http": 200,
+    "bytes": 315,
+    "nodes": 51,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-cast-ray.html",
+    "url": "http://127.0.0.1:4866/examples/example-cast-ray.html",
+    "http": 200,
+    "bytes": 323,
+    "nodes": 213,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-cast-shape-vs-shape.html",
+    "url": "http://127.0.0.1:4866/examples/example-cast-shape-vs-shape.html",
+    "http": 200,
+    "bytes": 334,
+    "nodes": 86,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-cast-shape.html",
+    "url": "http://127.0.0.1:4866/examples/example-cast-shape.html",
+    "http": 200,
+    "bytes": 327,
+    "nodes": 209,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-ccd.html",
+    "url": "http://127.0.0.1:4866/examples/example-ccd.html",
+    "http": 200,
+    "bytes": 464,
+    "nodes": 160,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-cluster.html",
+    "url": "http://127.0.0.1:4866/examples/example-cluster.html",
+    "http": 200,
+    "bytes": 410,
+    "nodes": 160,
+    "errors": [
+      "http://127.0.0.1:4866/favicon.svg"
+    ]
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-collide-point-vs-shape.html",
+    "url": "http://127.0.0.1:4866/examples/example-collide-point-vs-shape.html",
+    "http": 200,
+    "bytes": 325,
+    "nodes": 38,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-collide-point.html",
+    "url": "http://127.0.0.1:4866/examples/example-collide-point.html",
+    "http": 200,
+    "bytes": 450,
+    "nodes": 160,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-collide-shape-vs-shape.html",
+    "url": "http://127.0.0.1:4866/examples/example-collide-shape-vs-shape.html",
+    "http": 200,
+    "bytes": 325,
+    "nodes": 52,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-collide-shape.html",
+    "url": "http://127.0.0.1:4866/examples/example-collide-shape.html",
+    "http": 200,
+    "bytes": 450,
+    "nodes": 160,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-collision-filtering.html",
+    "url": "http://127.0.0.1:4866/examples/example-collision-filtering.html",
+    "http": 200,
+    "bytes": 462,
+    "nodes": 160,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-constraints-motors.html",
+    "url": "http://127.0.0.1:4866/examples/example-constraints-motors.html",
+    "http": 200,
+    "bytes": 489,
+    "nodes": 161,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-constraints.html",
+    "url": "http://127.0.0.1:4866/examples/example-constraints.html",
+    "http": 200,
+    "bytes": 447,
+    "nodes": 160,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-convex-hull-builder.html",
+    "url": "http://127.0.0.1:4866/examples/example-convex-hull-builder.html",
+    "http": 200,
+    "bytes": 334,
+    "nodes": 71,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-conveyor-belt.html",
+    "url": "http://127.0.0.1:4866/examples/example-conveyor-belt.html",
+    "http": 200,
+    "bytes": 451,
+    "nodes": 160,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-cube-heap.html",
+    "url": "http://127.0.0.1:4866/examples/example-cube-heap.html",
+    "http": 200,
+    "bytes": 443,
+    "nodes": 166,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-debug.html",
+    "url": "http://127.0.0.1:4866/examples/example-debug.html",
+    "http": 200,
+    "bytes": 444,
+    "nodes": 2,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-floating-character-controller.html",
+    "url": "http://127.0.0.1:4866/examples/example-floating-character-controller.html",
+    "http": 200,
+    "bytes": 483,
+    "nodes": 332,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-friction.html",
+    "url": "http://127.0.0.1:4866/examples/example-friction.html",
+    "http": 200,
+    "bytes": 441,
+    "nodes": 160,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-get-supporting-face.html",
+    "url": "http://127.0.0.1:4866/examples/example-get-supporting-face.html",
+    "http": 200,
+    "bytes": 334,
+    "nodes": 35,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-gjk.html",
+    "url": "http://127.0.0.1:4866/examples/example-gjk.html",
+    "http": 200,
+    "bytes": 302,
+    "nodes": 67,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-gravity-factor.html",
+    "url": "http://127.0.0.1:4866/examples/example-gravity-factor.html",
+    "http": 200,
+    "bytes": 453,
+    "nodes": 160,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-hinge-motor.html",
+    "url": "http://127.0.0.1:4866/examples/example-hinge-motor.html",
+    "http": 200,
+    "bytes": 447,
+    "nodes": 166,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-kcc-stress-test.html",
+    "url": "http://127.0.0.1:4866/examples/example-kcc-stress-test.html",
+    "http": 200,
+    "bytes": 455,
+    "nodes": 170,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-kcc.html",
+    "url": "http://127.0.0.1:4866/examples/example-kcc.html",
+    "http": 200,
+    "bytes": 458,
+    "nodes": 214,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-kinematic.html",
+    "url": "http://127.0.0.1:4866/examples/example-kinematic.html",
+    "http": 200,
+    "bytes": 419,
+    "nodes": 160,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-linear-damping.html",
+    "url": "http://127.0.0.1:4866/examples/example-linear-damping.html",
+    "http": 200,
+    "bytes": 453,
+    "nodes": 160,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-mass-properties.html",
+    "url": "http://127.0.0.1:4866/examples/example-mass-properties.html",
+    "http": 200,
+    "bytes": 455,
+    "nodes": 160,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-object-layer-filtering.html",
+    "url": "http://127.0.0.1:4866/examples/example-object-layer-filtering.html",
+    "http": 200,
+    "bytes": 468,
+    "nodes": 160,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-pointer-ray.html",
+    "url": "http://127.0.0.1:4866/examples/example-pointer-ray.html",
+    "http": 200,
+    "bytes": 422,
+    "nodes": 160,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-ragdoll.html",
+    "url": "http://127.0.0.1:4866/examples/example-ragdoll.html",
+    "http": 200,
+    "bytes": 409,
+    "nodes": 160,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-raycast-vehicle.html",
+    "url": "http://127.0.0.1:4866/examples/example-raycast-vehicle.html",
+    "http": 200,
+    "bytes": 455,
+    "nodes": 250,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-restitution.html",
+    "url": "http://127.0.0.1:4866/examples/example-restitution.html",
+    "http": 200,
+    "bytes": 447,
+    "nodes": 160,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-sensor.html",
+    "url": "http://127.0.0.1:4866/examples/example-sensor.html",
+    "http": 200,
+    "bytes": 437,
+    "nodes": 164,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-shapes.html",
+    "url": "http://127.0.0.1:4866/examples/example-shapes.html",
+    "http": 200,
+    "bytes": 437,
+    "nodes": 172,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-static-compound.html",
+    "url": "http://127.0.0.1:4866/examples/example-static-compound.html",
+    "http": 200,
+    "bytes": 455,
+    "nodes": 172,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-test-scenarios.html",
+    "url": "http://127.0.0.1:4866/examples/example-test-scenarios.html",
+    "http": 200,
+    "bytes": 450,
+    "nodes": 355,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-triangle-mesh.html",
+    "url": "http://127.0.0.1:4866/examples/example-triangle-mesh.html",
+    "http": 200,
+    "bytes": 451,
+    "nodes": 172,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-voxel-custom-shape.html",
+    "url": "http://127.0.0.1:4866/examples/example-voxel-custom-shape.html",
+    "http": 200,
+    "bytes": 461,
+    "nodes": 172,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/example-voxel-triangle-mesh.html",
+    "url": "http://127.0.0.1:4866/examples/example-voxel-triangle-mesh.html",
+    "http": 200,
+    "bytes": 450,
+    "nodes": 172,
+    "errors": []
+  },
+  {
+    "name": "crashcat",
+    "path": "examples/index.html",
+    "url": "http://127.0.0.1:4866/examples/index.html",
+    "http": 200,
+    "bytes": 21182,
+    "nodes": 304,
+    "errors": []
+  },
+  {
+    "name": "DistortedMenuLinkEffects",
+    "path": "src/index.html",
+    "url": "http://127.0.0.1:4879/src/index.html",
+    "http": 200,
+    "bytes": 4272,
+    "nodes": 62,
+    "errors": []
+  },
+  {
+    "name": "DistortedMenuLinkEffects",
+    "path": "src/index2.html",
+    "url": "http://127.0.0.1:4879/src/index2.html",
+    "http": 200,
+    "bytes": 4395,
+    "nodes": 62,
+    "errors": []
+  },
+  {
+    "name": "DistortedMenuLinkEffects",
+    "path": "src/index3.html",
+    "url": "http://127.0.0.1:4879/src/index3.html",
+    "http": 200,
+    "bytes": 4264,
+    "nodes": 62,
+    "errors": []
+  },
+  {
+    "name": "DistortedMenuLinkEffects",
+    "path": "src/index4.html",
+    "url": "http://127.0.0.1:4879/src/index4.html",
+    "http": 200,
+    "bytes": 4317,
+    "nodes": 62,
+    "errors": []
+  },
+  {
+    "name": "DistortedMenuLinkEffects",
+    "path": "src/index5.html",
+    "url": "http://127.0.0.1:4879/src/index5.html",
+    "http": 200,
+    "bytes": 4314,
+    "nodes": 62,
+    "errors": []
+  },
+  {
+    "name": "DistortedMenuLinkEffects",
+    "path": "src/index6.html",
+    "url": "http://127.0.0.1:4879/src/index6.html",
+    "http": 200,
+    "bytes": 4259,
+    "nodes": 62,
+    "errors": []
+  },
+  {
+    "name": "ScrollBlurTypography",
+    "path": "index.html",
+    "url": "http://127.0.0.1:4882/index.html",
+    "http": 200,
+    "bytes": 5707,
+    "nodes": 792,
+    "errors": []
+  }
+]

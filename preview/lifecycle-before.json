@@ -1,0 +1,77 @@
+{
+  "http://127.0.0.1:4818/dist/index.html": {
+    "at": "2026-12-25T02:03:23.831Z",
+    "browser": "159.0.8154.113",
+    "listeners": [
+      "unload Error\n    at EventTarget.addEventListener (<anonymous>:7:86)\n    at Object.bind (http://127.0.0.1:4818/dist/main.js?forge=my2apn48.pi:1:22355)\n    at e.set (http://127.0.0.1:4818/dist/main.js?forge=my2apn48.pi:1:48058)\n    at new e (http://127.0.0.1:4818/dist/main.js?forge=my2apn48.pi:1:48309)\n    at 906 (http://127.0.0.1:4818/dist/main.js?forge=my2apn48.pi:1:109319)\n    at "
+    ],
+    "warnings": [],
+    "errors": [],
+    "saved": false
+  },
+  "http://127.0.0.1:4868/demo/index.html": {
+    "at": "2026-12-25T02:03:25.062Z",
+    "browser": "159.0.8154.113",
+    "listeners": [],
+    "warnings": [],
+    "errors": [
+      "frame.waitForURL: Timeout 7000ms exceeded."
+    ]
+  },
+  "http://127.0.0.1:4846/examples/leaflet.html": {
+    "at": "2026-12-25T02:03:32.337Z",
+    "browser": "159.0.8154.113",
+    "listeners": [],
+    "warnings": [],
+    "errors": [],
+    "saved": false
+  },
+  "http://127.0.0.1:4817/index.html": {
+    "at": "2026-12-25T02:03:33.502Z",
+    "browser": "159.0.8154.113",
+    "listeners": [
+      "unload Error\n    at EventTarget.addEventListener (<anonymous>:7:86)\n    at Object.bind (http://127.0.0.1:4817/dat.gui.min.js:13:18595)\n    at e.set (http://127.0.0.1:4817/dat.gui.min.js:13:42564)\n    at new e (http://127.0.0.1:4817/dat.gui.min.js:13:42802)\n    at startGUI (http://127.0.0.1:4817/script.js:209:15)\n    at http://127.0.0.1:4817/script.js:116:1"
+    ],
+    "warnings": [],
+    "errors": [],
+    "saved": false
+  },
+  "http://127.0.0.1:4790/src/events/index.html": {
+    "at": "2026-12-25T02:03:35.713Z",
+    "browser": "159.0.8154.113",
+    "listeners": [
+      "pagehide Error\n    at EventTarget.addEventListener (<anonymous>:7:86)\n    at http://127.0.0.1:4790/src/events/index.html:25:10",
+      "unload Error\n    at EventTarget.addEventListener (<anonymous>:7:86)\n    at http://127.0.0.1:4790/src/events/index.html:26:10"
+    ],
+    "warnings": [
+      "Permissions policy violation: unload is not allowed in this document."
+    ],
+    "errors": [],
+    "pagehideCount": 1
+  },
+  "http://127.0.0.1:4790/src/events/prerender.html": {
+    "at": "2026-12-25T02:03:36.870Z",
+    "browser": "159.0.8154.113",
+    "listeners": [
+      "pagehide Error\n    at EventTarget.addEventListener (<anonymous>:7:86)\n    at http://127.0.0.1:4790/src/events/prerender.html:25:10",
+      "unload Error\n    at EventTarget.addEventListener (<anonymous>:7:86)\n    at http://127.0.0.1:4790/src/events/prerender.html:26:10"
+    ],
+    "warnings": [
+      "Permissions policy violation: unload is not allowed in this document."
+    ],
+    "errors": [],
+    "pagehideCount": 1
+  },
+  "http://127.0.0.1:4834/documentation/demos/qtip-extension/index.html": {
+    "at": "2026-12-25T02:03:38.009Z",
+    "browser": "159.0.8154.113",
+    "listeners": [
+      "unload Error\n    at EventTarget.addEventListener (<anonymous>:7:86)\n    at fb.setDocument (http://ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js:2:8647)\n    at http://ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js:2:21975\n    at http://ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js:2:22695\n    at http://ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js:2:207\n  "
+    ],
+    "warnings": [
+      "Permissions policy violation: unload is not allowed in this document."
+    ],
+    "errors": [],
+    "tooltip": true
+  }
+}

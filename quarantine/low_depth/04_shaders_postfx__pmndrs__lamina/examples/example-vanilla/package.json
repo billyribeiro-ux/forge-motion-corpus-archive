@@ -1,0 +1,18 @@
+{
+  "name": "lamina-example",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  },
+  "dependencies": {
+    "@types/three": "^0.177.0",
+    "three": "^0.177.0"
+  }
+}

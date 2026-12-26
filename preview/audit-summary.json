@@ -1,0 +1,17 @@
+{
+  "projects": 136,
+  "html": 3463,
+  "disabled": 3,
+  "uniqueURLs": 3522,
+  "unload": [],
+  "jquery": 526,
+  "starts": {
+    "Loaded": 136
+  },
+  "examples": {
+    "Loaded": 3061,
+    "Failed": 307,
+    "Inconclusive": 66,
+    "Warning": 26
+  }
+}

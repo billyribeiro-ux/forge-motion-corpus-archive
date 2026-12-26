@@ -1,0 +1,215 @@
+{
+  "uikit/examples/dashboard/index.html": [
+    "No matching export in \"preview/node_modules/.pnpm/@react-three+uikit@0.8.21_@react-three+fiber@8.18.0_@types+react@19.3.4_react-dom@18.3._c8991a951679029c153f83e5383cd439/node_modules/@react-three/uikit/dist/index.js\" for import \"readReactive\"",
+    "No matching export in \"preview/node_modules/.pnpm/@react-three+uikit@0.8.21_@react-three+fiber@8.18.0_@types+react@19.3.4_react-dom@18.3._c8991a951679029c153f83e5383cd439/node_modules/@react-three/uikit/dist/index.js\" for import \"VanillaComponent\""
+  ],
+  "uikit/examples/default/index.html": [
+    "No matching export in \"preview/node_modules/.pnpm/@react-three+uikit-default@0.8.21_@react-three+fiber@8.18.0_@types+react@19.3.4_react-d_413ddb74339b523f4dd5c82e35665630/node_modules/@react-three/uikit-default/dist/index.js\" for import \"AccordionTriggerIcon\""
+  ],
+  "uikit/examples/horizon/index.html": [
+    "Could not resolve \"@react-three/uikit-horizon\"",
+    "Could not resolve \"@pmndrs/msdfonts/fira-code\"",
+    "Could not resolve \"@react-three/uikit-horizon\""
+  ],
+  "uikit/examples/market/index.html": [
+    "No matching export in \"preview/node_modules/.pnpm/@react-three+uikit-default@0.8.21_@react-three+fiber@8.18.0_@types+react@19.3.4_react-d_413ddb74339b523f4dd5c82e35665630/node_modules/@react-three/uikit-default/dist/index.js\" for import \"defaults\"",
+    "No matching export in \"preview/node_modules/.pnpm/@react-three+uikit-default@0.8.21_@react-three+fiber@8.18.0_@types+react@19.3.4_react-d_413ddb74339b523f4dd5c82e35665630/node_modules/@react-three/uikit-default/dist/index.js\" for import \"Menubar\"",
+    "No matching export in \"preview/node_modules/.pnpm/@react-three+uikit-default@0.8.21_@react-three+fiber@8.18.0_@types+react@19.3.4_react-d_413ddb74339b523f4dd5c82e35665630/node_modules/@react-three/uikit-default/dist/index.js\" for import \"MenubarMenu\""
+  ],
+  "uikit/examples/ttf-react/index.html": [
+    "No matching export in \"preview/node_modules/.pnpm/@react-three+uikit@0.8.21_@react-three+fiber@8.18.0_@types+react@19.3.4_react-dom@18.3._c8991a951679029c153f83e5383cd439/node_modules/@react-three/uikit/dist/index.js\" for import \"useTTF\""
+  ],
+  "uikit/examples/ttf-vanilla/index.html": [
+    "Could not resolve \"/Users/billyribeiro/forge-motion-corpus/preview/node_modules/three/addons/loaders/SVGLoader.js\" (originally \"three/addons/loaders/SVGLoader.js\")",
+    "Could not resolve \"@pmndrs/pointer-events\""
+  ],
+  "uikit/examples/vanilla/index.html": [
+    "Could not resolve \"/Users/billyribeiro/forge-motion-corpus/preview/node_modules/three/addons/loaders/SVGLoader.js\" (originally \"three/addons/loaders/SVGLoader.js\")",
+    "Could not resolve \"@pmndrs/uikit-lucide\"",
+    "Could not resolve \"@pmndrs/pointer-events\""
+  ],
+  "deck.gl/examples/basemap-browser/index.html": [
+    "Cannot read directory \"preview/node_modules/.pnpm/@deck.gl+core@9.4.3_@luma.gl+webgpu@9.4.2_@luma.gl+core@10.0.7_apache-arrow@21.2.0__@lu_992133d118843f8f674d1be60b0486d3/node_modules/@luma.gl/core/dist/index.js\": not a directory",
+    "Could not resolve \"/Users/billyribeiro/forge-motion-corpus/preview/node_modules/.pnpm/@deck.gl+core@9.4.3_@luma.gl+webgpu@9.4.2_@luma.gl+core@10.0.7_apache-arrow@21.2.0__@lu_992133d118843f8f674d1be60b0486d3/node_modules/@luma.gl/core/dist/index.js/webgl\" (originally \"@luma.gl/core/webgl\")",
+    "Could not resolve \"@math.gl/geospatial/web-mercator\""
+  ],
+  "deck.gl/examples/experimental/bezier/index.html": [
+    "No matching export in \"preview/node_modules/.pnpm/@luma.gl+core@9.4.3/node_modules/@luma.gl/core/dist/index.js\" for import \"Model\"",
+    "No matching export in \"preview/node_modules/.pnpm/@luma.gl+core@9.4.3/node_modules/@luma.gl/core/dist/index.js\" for import \"Geometry\""
+  ],
+  "deck.gl/examples/experimental/projection-domains/index.html": [
+    "Could not resolve \"@ateliercartographie/geoarrow-deck-stream\"",
+    "Could not resolve \"@ateliercartographie/geoarrow-deck-stream/worker\"",
+    "Could not resolve \"@ateliercartographie/geoarrow-deck-stream/worker\""
+  ],
+  "deck.gl/examples/experimental/tfjs/index.html": [
+    "Could not resolve \"@tensorflow/tfjs\"",
+    "Could not resolve \"@luma.gl/gltools\"",
+    "Could not resolve \"@tensorflow/tfjs\""
+  ],
+  "deck.gl/examples/get-started/pure-js/arcgis/index.html": [
+    "Cannot read directory \"preview/node_modules/.pnpm/@deck.gl+core@9.4.3_@luma.gl+webgpu@9.4.2_@luma.gl+core@10.0.7_apache-arrow@21.2.0__@lu_992133d118843f8f674d1be60b0486d3/node_modules/@luma.gl/core/dist/index.js\": not a directory",
+    "Could not resolve \"@arcgis/core/Map\"",
+    "Could not resolve \"@arcgis/core/views/MapView\""
+  ],
+  "deck.gl/examples/get-started/pure-js/carto/index.html": [
+    "Could not resolve \"@math.gl/geospatial/web-mercator\"",
+    "Could not resolve \"earcut\"",
+    "Could not resolve \"@loaders.gl/compression/gzip-decompressor-fflate\""
+  ],
+  "deck.gl/examples/get-started/pure-js/google-maps/index.html": [
+    "Cannot read directory \"preview/node_modules/.pnpm/@deck.gl+core@9.4.3_@luma.gl+webgpu@9.4.2_@luma.gl+core@10.0.7_apache-arrow@21.2.0__@lu_992133d118843f8f674d1be60b0486d3/node_modules/@luma.gl/core/dist/index.js\": not a directory",
+    "Could not resolve \"@googlemaps/js-api-loader\"",
+    "Could not resolve \"/Users/billyribeiro/forge-motion-corpus/preview/node_modules/.pnpm/@deck.gl+core@9.4.3_@luma.gl+webgpu@9.4.2_@luma.gl+core@10.0.7_apache-arrow@21.2.0__@lu_992133d118843f8f674d1be60b0486d3/node_modules/@luma.gl/core/dist/index.js/webgl\" (originally \"@luma.gl/core/webgl\")"
+  ],
+  "deck.gl/examples/get-started/pure-js/harp.gl/index.html": [
+    "Could not resolve \"@here/harp-geoutils\"",
+    "Could not resolve \"@here/harp-mapview\"",
+    "Could not resolve \"@here/harp-omv-datasource\""
+  ],
+  "deck.gl/examples/get-started/pure-js/leaflet/index.html": [
+    "Could not resolve \"deck.gl-leaflet\""
+  ],
+  "deck.gl/examples/get-started/pure-js/mapbox/index.html": [
+    "Could not resolve \"@math.gl/geospatial/web-mercator\""
+  ],
+  "deck.gl/examples/get-started/pure-js/maplibre-globe/index.html": [
+    "No matching export in \"preview/node_modules/.pnpm/maplibre-gl@6.20.0_@types+react@19.3.4_react@18.3.1_use-sync-external-store@1.7.0_react@18.3.1_/node_modules/maplibre-gl/dist/maplibre-gl.mjs\" for import \"default\""
+  ],
+  "deck.gl/examples/get-started/react/arcgis/index.html": [
+    "Cannot read directory \"preview/node_modules/.pnpm/@deck.gl+core@9.4.3_@luma.gl+webgpu@9.4.2_@luma.gl+core@10.0.7_apache-arrow@21.2.0__@lu_992133d118843f8f674d1be60b0486d3/node_modules/@luma.gl/core/dist/index.js\": not a directory",
+    "Could not resolve \"@esri/react-arcgis\"",
+    "Could not resolve \"/Users/billyribeiro/forge-motion-corpus/preview/node_modules/.pnpm/@deck.gl+core@9.4.3_@luma.gl+webgpu@9.4.2_@luma.gl+core@10.0.7_apache-arrow@21.2.0__@lu_992133d118843f8f674d1be60b0486d3/node_modules/@luma.gl/core/dist/index.js/webgl\" (originally \"@luma.gl/core/webgl\")"
+  ],
+  "deck.gl/examples/get-started/react/basic/index.html": [
+    "Could not resolve \"/Users/billyribeiro/forge-motion-corpus/preview/node_modules/@deck.gl/react/legacy\" (originally \"@deck.gl/react/legacy\")"
+  ],
+  "deck.gl/examples/get-started/react/google-maps/index.html": [
+    "Cannot read directory \"preview/node_modules/.pnpm/@deck.gl+core@9.4.3_@luma.gl+webgpu@9.4.2_@luma.gl+core@10.0.7_apache-arrow@21.2.0__@lu_992133d118843f8f674d1be60b0486d3/node_modules/@luma.gl/core/dist/index.js\": not a directory",
+    "Could not resolve \"/Users/billyribeiro/forge-motion-corpus/preview/node_modules/.pnpm/@deck.gl+core@9.4.3_@luma.gl+webgpu@9.4.2_@luma.gl+core@10.0.7_apache-arrow@21.2.0__@lu_992133d118843f8f674d1be60b0486d3/node_modules/@luma.gl/core/dist/index.js/webgl\" (originally \"@luma.gl/core/webgl\")",
+    "Could not resolve \"/Users/billyribeiro/forge-motion-corpus/preview/node_modules/@deck.gl/react/legacy\" (originally \"@deck.gl/react/legacy\")"
+  ],
+  "deck.gl/examples/get-started/react/mapbox/index.html": [
+    "Could not resolve \"/Users/billyribeiro/forge-motion-corpus/preview/node_modules/@deck.gl/react/legacy\" (originally \"@deck.gl/react/legacy\")",
+    "Could not resolve \"@math.gl/geospatial/web-mercator\""
+  ],
+  "deck.gl/examples/get-started/react/maplibre/index.html": [
+    "Could not resolve \"/Users/billyribeiro/forge-motion-corpus/preview/node_modules/@deck.gl/react/legacy\" (originally \"@deck.gl/react/legacy\")"
+  ],
+  "deck.gl/examples/layer-browser/index.html": [
+    "Cannot read directory \"preview/node_modules/.pnpm/@deck.gl+core@9.4.3_@luma.gl+webgpu@9.4.2_@luma.gl+core@10.0.7_apache-arrow@21.2.0__@lu_992133d118843f8f674d1be60b0486d3/node_modules/@luma.gl/engine/dist/index.js\": not a directory",
+    "Could not resolve \"/Users/billyribeiro/forge-motion-corpus/preview/node_modules/.pnpm/@deck.gl+core@9.4.3_@luma.gl+webgpu@9.4.2_@luma.gl+core@10.0.7_apache-arrow@21.2.0__@lu_992133d118843f8f674d1be60b0486d3/node_modules/@luma.gl/engine/dist/index.js/effects\" (originally \"@luma.gl/engine/effects\")",
+    "Could not resolve \"colorbrewer\""
+  ],
+  "deck.gl/examples/playground/index.html": [
+    "Could not resolve \"react-virtualized-auto-sizer\"",
+    "Could not resolve \"@deck.gl/json\"",
+    "Could not resolve \"@monaco-editor/react\""
+  ],
+  "deck.gl/examples/pydeck/index.html": [
+    "Could not resolve \"split.js\"",
+    "Could not resolve \"react-virtualized-auto-sizer\"",
+    "Could not resolve \"@monaco-editor/react\""
+  ],
+  "deck.gl/examples/website/3d-tiles/index.html": [
+    "Could not resolve \"@loaders.gl/tiles-3d/3d-tiles\""
+  ],
+  "deck.gl/examples/website/carto-sql/index.html": [
+    "Could not resolve \"@math.gl/geospatial/web-mercator\"",
+    "Could not resolve \"earcut\"",
+    "Could not resolve \"@loaders.gl/compression/gzip-decompressor-fflate\""
+  ],
+  "deck.gl/examples/website/collision-filter/index.html": [
+    "Could not resolve \"@turf/turf\""
+  ],
+  "deck.gl/examples/website/data-filter/index.html": [
+    "Could not resolve \"@material-ui/icons/PlayArrow\"",
+    "Could not resolve \"@material-ui/icons/Pause\""
+  ],
+  "deck.gl/examples/website/globe/index.html": [
+    "Could not resolve \"@material-ui/icons/PlayArrow\"",
+    "Could not resolve \"@material-ui/icons/Pause\""
+  ],
+  "deck.gl/examples/website/google-3d/index.html": [
+    "Cannot read directory \"preview/node_modules/.pnpm/@deck.gl+core@9.4.3_@luma.gl+webgpu@9.4.2_@luma.gl+core@10.0.7_apache-arrow@21.2.0__@lu_992133d118843f8f674d1be60b0486d3/node_modules/@luma.gl/core/dist/index.js\": not a directory",
+    "Could not resolve \"@googlemaps/js-api-loader\"",
+    "Could not resolve \"@turf/rhumb-distance\""
+  ],
+  "deck.gl/examples/website/i3s/index.html": [
+    "Could not resolve \"@loaders.gl/tiles-3d/i3s\""
+  ],
+  "deck.gl/examples/website/icon/index.html": [
+    "Could not resolve \"supercluster\""
+  ],
+  "deck.gl/examples/website/mapbox/index.html": [
+    "Could not resolve \"@math.gl/geospatial/web-mercator\""
+  ],
+  "deck.gl/examples/website/maplibre/index.html": [
+    "Could not resolve \"@material-ui/icons/PlayArrow\"",
+    "Could not resolve \"@material-ui/icons/Pause\""
+  ],
+  "deck.gl/examples/website/mask-extension/index.html": [
+    "Could not resolve \"@material-ui/icons/PlayArrow\"",
+    "Could not resolve \"@material-ui/icons/Pause\""
+  ],
+  "deck.gl/examples/website/mesh/index.html": [
+    "Could not resolve \"@loaders.gl/scene/obj\""
+  ],
+  "deck.gl/examples/website/orthographic/index.html": [
+    "Could not resolve \"d3-array\""
+  ],
+  "deck.gl/examples/website/point-cloud/index.html": [
+    "Could not resolve \"@loaders.gl/pointclouds/las\""
+  ],
+  "deck.gl/examples/website/radio/index.html": [
+    "Could not resolve \"@material-ui/lab/Autocomplete\""
+  ],
+  "deck.gl/examples/website/scatterplot/index.html": [
+    "Cannot read directory \"preview/node_modules/.pnpm/@deck.gl+core@9.4.3_@luma.gl+webgpu@9.4.2_@luma.gl+core@10.0.7_apache-arrow@21.2.0__@lu_992133d118843f8f674d1be60b0486d3/node_modules/@luma.gl/core/dist/index.js\": not a directory",
+    "Could not resolve \"/Users/billyribeiro/forge-motion-corpus/preview/node_modules/.pnpm/@deck.gl+core@9.4.3_@luma.gl+webgpu@9.4.2_@luma.gl+core@10.0.7_apache-arrow@21.2.0__@lu_992133d118843f8f674d1be60b0486d3/node_modules/@luma.gl/core/dist/index.js/webgpu\" (originally \"@luma.gl/core/webgpu\")"
+  ],
+  "deck.gl/examples/website/treemap/index.html": [
+    "Could not resolve \"d3-hierarchy\"",
+    "Could not resolve \"d3-format\""
+  ],
+  "theatre/packages/playground/src/shared/camera/index.html": [
+    "Could not resolve \"stream\"",
+    "Could not resolve \"util\""
+  ],
+  "theatre/packages/playground/src/shared/custom-editable-components/index.html": [
+    "Could not resolve \"stream\"",
+    "Could not resolve \"util\""
+  ],
+  "theatre/packages/playground/src/shared/custom-raf-driver/index.html": [
+    "Could not resolve \"stream\"",
+    "Could not resolve \"util\""
+  ],
+  "theatre/packages/playground/src/shared/hello-world-extension-dataverse/index.html": [
+    "Could not resolve \"stream\"",
+    "Could not resolve \"util\""
+  ],
+  "theatre/packages/playground/src/shared/hello-world-extension-using-sheet-object/index.html": [
+    "Could not resolve \"stream\"",
+    "Could not resolve \"util\""
+  ],
+  "theatre/packages/playground/src/shared/hello-world-extension/index.html": [
+    "Could not resolve \"stream\"",
+    "Could not resolve \"util\""
+  ],
+  "theatre/packages/playground/src/shared/instances/index.html": [
+    "Could not resolve \"stream\"",
+    "Could not resolve \"util\""
+  ],
+  "theatre/packages/playground/src/shared/r3f-rocket/index.html": [
+    "Could not resolve \"stream\"",
+    "Could not resolve \"util\""
+  ],
+  "theatre/packages/playground/src/tests/r3f-dynamic-tree/index.html": [
+    "Could not resolve \"stream\"",
+    "Could not resolve \"util\""
+  ],
+  "theatre/packages/playground/src/tests/r3f-stress-test/index.html": [
+    "Could not resolve \"stream\"",
+    "Could not resolve \"util\""
+  ]
+}

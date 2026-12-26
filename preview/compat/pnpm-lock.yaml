@@ -1,0 +1,155 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      '@barba/css':
+        specifier: 2.1.16
+        version: 2.1.16
+      '@barba/prefetch':
+        specifier: 2.2.0
+        version: 2.2.0
+      '@barba/router':
+        specifier: 2.1.11
+        version: 2.1.11
+      '@studio-freight/lenis':
+        specifier: 0.2.28
+        version: 0.2.28
+      cytoscape-qtip:
+        specifier: 2.7.0
+        version: 2.7.0(cytoscape@3.35.1)
+      imagesloaded:
+        specifier: 4.1.4
+        version: 4.1.4
+      qtip2:
+        specifier: 3.0.3
+        version: 3.0.3
+      regenerator-runtime:
+        specifier: 0.14.1
+        version: 0.14.1
+      simplex-noise:
+        specifier: 2.4.0
+        version: 2.4.0
+      splitting:
+        specifier: 1.1.0
+        version: 1.1.0
+
+packages:
+
+  '@barba/css@2.1.16':
+    resolution: {integrity: sha512-R+umahxX+jiQeM5YGEx7x+iE4tLAZGmonWsQ2MHxe2MIuCUm6VF6XEAuIdAUUkrOw5IYtq1SKfbIB58yuAT8Rw==}
+
+  '@barba/prefetch@2.2.0':
+    resolution: {integrity: sha512-ql56K043GNsKhs9jCzr7et3f1MZpOkpbUN9rtVpSXJqH96Zr+l6JuGrXUgB2TvebtrFycaOOaBZys0oZenTCcg==}
+
+  '@barba/router@2.1.11':
+    resolution: {integrity: sha512-/s6bYUfp18krmgDoKS/UE3W+Y/E3y0iwJpRguyCMnl2t+gaFXLdEl+C5h3jcaimHaoplBqZsNeOPcyKDY6a/vw==}
+
+  '@studio-freight/lenis@0.2.28':
+    resolution: {integrity: sha512-obxWf3ZNtnLg9Rd2WPgkzq36N2NEmiwvdlNXlHIrrjCGltZp4+NtIQmXsF9/XtsJEhQ4Gd4u90zALRDgsr5W/g==}
+    deprecated: 'The ''@studio-freight/lenis'' package has been renamed to ''lenis''. Please update your dependencies: npm install lenis and visit the documentation: https://www.npmjs.com/package/lenis'
+
+  cytoscape-qtip@2.7.0:
+    resolution: {integrity: sha512-rPCbRxqIFhVa77iHm1++XGzwnynr21nOj9BYOdCdoXnHJKIBgUmjoD74AvrU3QIzMXRDUQWJG6oBbO1sj3rg9g==}
+    peerDependencies:
+      cytoscape: ^2.2.0 || ^3.0.0
+
+  cytoscape@3.35.1:
+    resolution: {integrity: sha512-Eq7vF+RzjDVmUrfm/FpgVHHhnHKEjHLhbLlvbLfsUnDYgQHZ3WoQzMUWPz5F5OCDSBmoobMmL5xGqvrPOmzcAg==}
+    engines: {node: '>=0.10'}
+
+  ev-emitter@1.1.1:
+    resolution: {integrity: sha512-ipiDYhdQSCZ4hSbX4rMW+XzNKMD1prg/sTvoVmSLkuQ1MVlwjJQQA+sW8tMYR3BLUr9KjodFV4pvzunvRhd33Q==}
+
+  ev-emitter@2.1.2:
+    resolution: {integrity: sha512-jQ5Ql18hdCQ4qS+RCrbLfz1n+Pags27q5TwMKvZyhp5hh2UULUYZUy1keqj6k6SYsdqIYjnmz7xyyEY0V67B8Q==}
+
+  imagesloaded@4.1.4:
+    resolution: {integrity: sha512-ltiBVcYpc/TYTF5nolkMNsnREHW+ICvfQ3Yla2Sgr71YFwQ86bDwV9hgpFhFtrGPuwEx5+LqOHIrdXBdoWwwsA==}
+
+  imagesloaded@5.0.0:
+    resolution: {integrity: sha512-/0JGSubc1MTCoDKVmonLHgbifBWHdyLkun+R/151E1c5n79hiSxcd7cB7mPXFgojYu8xnRZv7GYxzKoxW8BetQ==}
+
+  jquery@2.2.4:
+    resolution: {integrity: sha512-lBHj60ezci2u1v2FqnZIraShGgEXq35qCzMv4lITyHGppTnA13rwR0MgwyNJh9TnDs3aXUvd1xjAotfraMHX/Q==}
+    deprecated: This version is deprecated. Please upgrade to the latest version or find support at https://www.herodevs.com/support/jquery-nes or https://tuxcare.com/lp/click-jquery-support/.
+
+  jquery@4.1.0:
+    resolution: {integrity: sha512-tnN2N83S+xD3yhmdBP4nnJ1XOO0Fl586rG23FA5h/JAe8XN3W9a1zGwDMltBptn+UpcqEKicnO61+jQ0EiF2fw==}
+
+  qtip2@3.0.3:
+    resolution: {integrity: sha512-vfSEVYg1teA4g3RhT9fnBXzEQrkgyU5CrQE8j6WzZs5LBupG+Nq97mFq4BmDKcA6mGSMFiIqm70+ydvWW1KnGg==}
+
+  regenerator-runtime@0.14.1:
+    resolution: {integrity: sha512-dYnhHh0nJoMfnkZs6GmmhFknAGRrLznOu5nc9ML+EJxGvrx6H7teuevqVqCuPcPK//3eDrrjQhehXVx9cnkGdw==}
+
+  simplex-noise@2.4.0:
+    resolution: {integrity: sha512-OjyDWm/QZjVbMrPxDVi9b2as+SeNn9EBXlrWVRlFW+TSyWMSXouDryXkQN0vf5YP+QZKobrmkvx1eQYPLtuqfw==}
+
+  splitting@1.1.0:
+    resolution: {integrity: sha512-6Tj+4mvlSti4DUu1yl0PnkHIIoLchFYJHqz2DnwYkvEehXbjrR2epa4ds/xdto6ZdZsC+NP5IOOehi9VGjNlMQ==}
+
+  tiny-emitter@2.1.0:
+    resolution: {integrity: sha512-NB6Dk1A9xgQPMoGqC5CVXn123gWyte215ONT5Pp5a0yt4nlEoO1ZWeCwpncaekPHXO60i47ihFnZPiRPjRMq4Q==}
+
+  virtual-scroll@2.2.1:
+    resolution: {integrity: sha512-RvjcLxluh7B/6GPzLgQ9d0NYG4yqEguTc3MU7AvxyPVltuo2Cq5RokTL9RKUaZCMJ64in2hus0d03gTtoHp55g==}
+
+snapshots:
+
+  '@barba/css@2.1.16': {}
+
+  '@barba/prefetch@2.2.0': {}
+
+  '@barba/router@2.1.11': {}
+
+  '@studio-freight/lenis@0.2.28':
+    dependencies:
+      tiny-emitter: 2.1.0
+      virtual-scroll: 2.2.1
+
+  cytoscape-qtip@2.7.0(cytoscape@3.35.1):
+    dependencies:
+      cytoscape: 3.35.1
+      jquery: 2.2.4
+      qtip2: 3.0.3
+
+  cytoscape@3.35.1: {}
+
+  ev-emitter@1.1.1: {}
+
+  ev-emitter@2.1.2: {}
+
+  imagesloaded@4.1.4:
+    dependencies:
+      ev-emitter: 1.1.1
+
+  imagesloaded@5.0.0:
+    dependencies:
+      ev-emitter: 2.1.2
+
+  jquery@2.2.4: {}
+
+  jquery@4.1.0: {}
+
+  qtip2@3.0.3:
+    dependencies:
+      imagesloaded: 5.0.0
+      jquery: 4.1.0
+
+  regenerator-runtime@0.14.1: {}
+
+  simplex-noise@2.4.0: {}
+
+  splitting@1.1.0: {}
+
+  tiny-emitter@2.1.0: {}
+
+  virtual-scroll@2.2.1:
+    dependencies:
+      tiny-emitter: 2.1.0

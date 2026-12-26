@@ -1,0 +1,26 @@
+{
+  "SlideshowAnimations": {
+    "action": "click",
+    "changedPixels": 607836
+  },
+  "Chart.js": {
+    "action": "click",
+    "changedPixels": 95129
+  },
+  "d3-transition": {
+    "action": "wait",
+    "changedPixels": 14134
+  },
+  "three.js": {
+    "action": "wait",
+    "changedPixels": 127538
+  },
+  "pixijs": {
+    "action": "wait",
+    "changedPixels": 24883
+  },
+  "react-spring": {
+    "action": "click",
+    "changedPixels": 68479
+  }
+}

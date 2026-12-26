@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Map - Display a map</title>
+<link rel="stylesheet" href="/dat.gui.css">
+<link rel="stylesheet" href="https://unpkg.com/maptalks/dist/maptalks.css">
+<style type="text/css">
+  html, body {
+    margin: 0;
+    height: 100%;
+    width: 100%
+  }
+  .container {
+    width: 100%;
+    height: 100%;
+    background: #0074D9;
+  }
+</style>
+<body>
+
+<div id="map" class="container"></div>
+<script src="https://unpkg.com/maptalks/dist/maptalks.js"></script>
+<script src="https://unpkg.com/@maptalks/gl/dist/maptalksgl.js"></script>
+<script src="https://unpkg.com/axios/dist/axios.js"></script>
+<script src="/dat.gui.js"></script>
+<script src="../packages/maptalks/dist/maptalks-wind.js"></script>
+<!--<script src="https://cdn.jsdelivr.net/npm/@sakitam-gis/maptalks-wind/dist/maptalks-wind.js"></script>-->
+<script>
+  const key = 'pk.eyJ1IjoiZXhhbXBsZXMiLCJhIjoiY203eXd1a3ZzMGV1ejJrcHRvdnVoYng0NCJ9.NzlqpAcLHejzezQqazzI-w'
+  const map = new maptalks.Map('map', {
+    // center: [113.53450137499999, 34.44104525],
+    zoom: 2,
+    center: [34.371, 131.287].reverse(),
+    // zoom: 4
+    baseLayer: new maptalks.TileLayer('base', {
+      // urlTemplate: 'https://{s}.tiles.mapbox.com/v4/mapbox.satellite/{z}/{x}/{y}@2x.png?access_token=' + key,
+      // tileSize: 512,
+      urlTemplate: 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png',
+      // urlTemplate: 'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png',
+      subdomains: ['a', 'b', 'c', 'd'],
+    })
+  });
+
+  window.map = map;
+
+  const imageSource = new mtkWind.ImageSource('wind', {
+    decodeType: mtkWind.DecodeType.imageWithExif,
+    wrapX: false,
+    coordinates: [
+      [-180, 85.051129],
+      [180, 85.051129],
+      [180, -85.051129],
+      [-180, -85.051129],
+    ],
+
+    url: 'http://localhost:5000/2023111700/2023111703/0/0/0/wind-surface.jpeg',
+  });
+
+  const tileSource = new mtkWind.TileSource('wind', {
+    tileSize: 256,
+    minZoom: 0,
+    maxZoom: 4,
+    roundZoom: true,
+    decodeType: mtkWind.DecodeType.imageWithExif,
+    wrapX: false,
+    // tileBounds: [-78.120282611, -75.191804486, 132.453327310, 68.846393966],
+    url: 'http://localhost:5000/2023111700/2023111703/{z}/{x}/{y}/wind-surface.jpeg',
+  });
+
+  const color = {
+    temp: [[203,[115,70,105,1]],
+      [218,[202,172,195,1]],
+      [233,[162,70,145,1]],
+      [248,[143,89,169,1]],
+      [258,[157,219,217,1]],
+      [265,[106,191,181,1]],
+      [269,[100,166,189,1]],
+      [273.15,[93,133,198,1]],
+      [274,[68,125,99,1]],
+      [283,[128,147,24,1]],
+      [294,[243,183,4,1]],
+      [303,[232,83,25,1]],
+      [320,[71,14,0,1]]],
+    wind: [[0,[98,113,183,1]],
+      [1,[57,97,159,1]],
+      [3,[74,148,169,1]],
+      [5,[77,141,123,1]],
+      [7,[83,165,83,1]],
+      [9,[53,159,53,1]],
+      [11,[167,157,81,1]],
+      [13,[159,127,58,1]],
+      [15,[161,108,92,1]],
+      [17,[129,58,78,1]],
+      [19,[175,80,136,1]],
+      [21,[117,74,147,1]],
+      [24,[109,97,163,1]],
+      [27,[68,105,141,1]],
+      [29,[92,144,152,1]],
+      [36,[125,68,165,1]],
+      [46,[231,215,215,1]],
+      [51,[219,212,135,1]],
+      [77,[205,202,112,1]],
+      [104,[128,128,128,1]]]
+  };
+
+  const interpolateColor = color.wind.reduce((result, item, key) => result.concat(item[0] - 0/*273.15*/, 'rgba(' + item[1].join(',') + ')'), []);
+
+  const layer = new mtkWind.Layer('wind', tileSource, {
+    styleSpec: {
+      'fill-color': [
+        'interpolate',
+        ['step', 1],
+        ['get', 'value'],
+        ...interpolateColor
+      ],
+      'opacity': 1,
+    },
+    renderFrom: mtkWind.RenderFrom.rg,
+    widthSegments: 1,
+    heightSegments: 1,
+    displayRange: [0, 104],
+    renderType: mtkWind.RenderType.colorize,
+    picking: true,
+  });
+
+  const arrow = new mtkWind.Layer('arrow', tileSource, {
+    styleSpec: {
+      'fill-color': [
+        'interpolate',
+        ['step', 1],
+        ['get', 'value'],
+        ...interpolateColor
+        // 0, '#fff',
+        // 104, '#fff',
+      ],
+      'opacity': 1,
+      space: 20,
+      size: [12, 10],
+    },
+    renderFrom: mtkWind.RenderFrom.rg,
+    displayRange: [0, 104],
+    renderType: mtkWind.RenderType.arrow,
+    picking: true,
+    // mask: {
+    //   data: clip,
+    //   // type: mapboxWind.MaskType.outside,
+    //   type: mapboxWind.MaskType.inside, // 默认是 inside，即只显示范围内的
+    // }
+  });
+
+  // map.addLayer(layer);
+  // map.addLayer(arrow);
+
+  fetch('./data/china.geojson').then(res => res.json()).then(clip => {
+    layer.setClipMask({
+      data: clip,
+      // type: mtkWind.MaskType.outside,
+      type: mtkWind.MaskType.inside, // 默认是 inside，即只显示范围内的
+    })
+  });
+
+  const sceneConfig = {
+    postProcess: {
+      enable: true,
+      antialias: { enable: true },
+    },
+  };
+
+  const groupLayer = new maptalksgl.GroupGLLayer('group', [layer, arrow], { sceneConfig });
+  groupLayer.addTo(map);
+</script>
+</body>
+</html>

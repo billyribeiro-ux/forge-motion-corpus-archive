@@ -1,0 +1,432 @@
+{
+  "date": "2026-12-24T21:57:45.714Z",
+  "browser": "159.0.8154.113",
+  "pages": {
+    "DistortedPixels/index.html": {
+      "status": 200,
+      "content": {
+        "text": 110,
+        "canvas": 1,
+        "images": 1
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "DistortedPixels/index2.html": {
+      "status": 200,
+      "content": {
+        "text": 103,
+        "canvas": 1,
+        "images": 1
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "DistortedPixels/index3.html": {
+      "status": 200,
+      "content": {
+        "text": 102,
+        "canvas": 1,
+        "images": 1
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "DistortedPixels/index4.html": {
+      "status": 200,
+      "content": {
+        "text": 129,
+        "canvas": 1,
+        "images": 1
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "videoTransitions/index.html": {
+      "status": 200,
+      "playing": [
+        false,
+        true,
+        false
+      ],
+      "content": {
+        "text": 157,
+        "canvas": 1,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "videoTransitions/index2.html": {
+      "status": 200,
+      "playing": [
+        false,
+        true,
+        false
+      ],
+      "content": {
+        "text": 156,
+        "canvas": 1,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "videoTransitions/index3.html": {
+      "status": 200,
+      "playing": [
+        false,
+        true,
+        false
+      ],
+      "content": {
+        "text": 158,
+        "canvas": 1,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "videoTransitions/index4.html": {
+      "status": 200,
+      "playing": [
+        false,
+        true,
+        false
+      ],
+      "content": {
+        "text": 158,
+        "canvas": 1,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "videoTransitions/index5.html": {
+      "status": 200,
+      "playing": [
+        false,
+        true,
+        false
+      ],
+      "content": {
+        "text": 153,
+        "canvas": 1,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "folio-2019/src/index.html": {
+      "status": 200,
+      "content": {
+        "text": 0,
+        "canvas": 1,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": [],
+      "rechecked": "2026-12-24T21:59:45.854Z"
+    },
+    "codrops-sketches/001-repetition-hover-effect-round/index.html": {
+      "status": 200,
+      "content": {
+        "text": 57,
+        "canvas": 0,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/002-repetition-hover-effect-square/index.html": {
+      "status": 200,
+      "content": {
+        "text": 58,
+        "canvas": 0,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/003-repetition-hover-effect-rotated/index.html": {
+      "status": 200,
+      "content": {
+        "text": 59,
+        "canvas": 0,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/004-repetition-hover-effect-filter/index.html": {
+      "status": 200,
+      "content": {
+        "text": 58,
+        "canvas": 0,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/005-image-motion-trail-opaque/index.html": {
+      "status": 200,
+      "content": {
+        "text": 53,
+        "canvas": 0,
+        "images": 5
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/006-image-motion-trail-semitransparent/index.html": {
+      "status": 200,
+      "content": {
+        "text": 63,
+        "canvas": 0,
+        "images": 9
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/007-image-motion-trail-rotation/index.html": {
+      "status": 200,
+      "content": {
+        "text": 55,
+        "canvas": 0,
+        "images": 9
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/008-image-motion-trail-circle/index.html": {
+      "status": 200,
+      "content": {
+        "text": 53,
+        "canvas": 0,
+        "images": 18
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/009-image-motion-trail-perspective/index.html": {
+      "status": 200,
+      "content": {
+        "text": 58,
+        "canvas": 0,
+        "images": 10
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/010-image-motion-trail-perspective/index.html": {
+      "status": 200,
+      "content": {
+        "text": 58,
+        "canvas": 0,
+        "images": 20
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/011-custom-cursor-filled-circle/index.html": {
+      "status": 200,
+      "content": {
+        "text": 84,
+        "canvas": 0,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/012-custom-cursor-two-circles/index.html": {
+      "status": 200,
+      "content": {
+        "text": 91,
+        "canvas": 0,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/013-custom-cursor-filter/index.html": {
+      "status": 200,
+      "content": {
+        "text": 103,
+        "canvas": 0,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/014-custom-cursor-filter-2/index.html": {
+      "status": 200,
+      "content": {
+        "text": 104,
+        "canvas": 0,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/015-custom-cursor-filter-3/index.html": {
+      "status": 200,
+      "content": {
+        "text": 104,
+        "canvas": 0,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/016-custom-cursor-filter-4/index.html": {
+      "status": 200,
+      "content": {
+        "text": 101,
+        "canvas": 0,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/017-custom-cursor-filter-5/index.html": {
+      "status": 200,
+      "content": {
+        "text": 102,
+        "canvas": 0,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/018-custom-cursor-filter-6/index.html": {
+      "status": 200,
+      "content": {
+        "text": 106,
+        "canvas": 0,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/019-image-motion-svg-filter/index.html": {
+      "status": 200,
+      "content": {
+        "text": 61,
+        "canvas": 0,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/020-image-motion-svg-filter-2/index.html": {
+      "status": 200,
+      "content": {
+        "text": 61,
+        "canvas": 0,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/021-svg-path-page-transition-vertical/index.html": {
+      "status": 200,
+      "content": {
+        "text": 72,
+        "canvas": 0,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/022-svg-path-page-transition-horizontal/index.html": {
+      "status": 200,
+      "content": {
+        "text": 77,
+        "canvas": 0,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/023-theme-picker/index.html": {
+      "status": 200,
+      "content": {
+        "text": 103,
+        "canvas": 0,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/024-infinite-loop-scrolling/index.html": {
+      "status": 200,
+      "content": {
+        "text": 82,
+        "canvas": 0,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/025-infinite-loop-scrolling-horizontal/index.html": {
+      "status": 200,
+      "content": {
+        "text": 63,
+        "canvas": 0,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/026-infinite-loop-scrolling-animation/index.html": {
+      "status": 200,
+      "content": {
+        "text": 52,
+        "canvas": 0,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/027-infinite-loop-scrolling-animation-2/index.html": {
+      "status": 200,
+      "content": {
+        "text": 61,
+        "canvas": 0,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/028-infinite-loop-scrolling-animation-3/index.html": {
+      "status": 200,
+      "content": {
+        "text": 60,
+        "canvas": 0,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "codrops-sketches/029-infinite-loop-scrolling-animation-4/index.html": {
+      "status": 200,
+      "content": {
+        "text": 70,
+        "canvas": 0,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    },
+    "echarts/test/bar.html": {
+      "status": 200,
+      "content": {
+        "text": 12,
+        "canvas": 1,
+        "images": 0
+      },
+      "errors": [],
+      "tracking": []
+    }
+  }
+}

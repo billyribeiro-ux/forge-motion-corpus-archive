@@ -1,0 +1,37 @@
+{
+  "at": "2026-12-25T01:12:20.806Z",
+  "browser": "159.0.8154.113",
+  "address": "http://127.0.0.1:4818/dist/index.html?forge=check",
+  "visits": [
+    {
+      "log": [
+        "Using WebGL 2.0 context.",
+        "16 textures max.",
+        "Loaded extension: EXT_color_buffer_float.",
+        "Loaded extension: OES_texture_float_linear."
+      ],
+      "errors": [],
+      "scripts": [
+        "http://127.0.0.1:4818/dist/main.js?forge=my2apn48.pi"
+      ],
+      "changed": 16459,
+      "frames": 1,
+      "jquery": false
+    },
+    {
+      "log": [
+        "Using WebGL 2.0 context.",
+        "16 textures max.",
+        "Loaded extension: EXT_color_buffer_float.",
+        "Loaded extension: OES_texture_float_linear."
+      ],
+      "errors": [],
+      "scripts": [
+        "http://127.0.0.1:4818/dist/main.js?forge=my2apn48.pi"
+      ],
+      "changed": 16384,
+      "frames": 1,
+      "jquery": false
+    }
+  ]
+}
