@@ -1,0 +1,37 @@
+{
+  "name": "gl-react-tests",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "./test.sh"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.7",
+    "@babel/preset-env": "^7.29.7",
+    "@babel/preset-flow": "^8.0.1",
+    "@babel/preset-react": "^7.29.7",
+    "babel-jest": "^30.5.2",
+    "jest-environment-jsdom": "^30.5.2"
+  },
+  "jest": {
+    "testEnvironment": "jsdom"
+  },
+  "version": "5.2.1",
+  "dependencies": {
+    "gl-react": "workspace:^",
+    "gl-react-blur": "workspace:^",
+    "gl-react-headless": "workspace:^",
+    "gl-react-image": "workspace:^",
+    "gl-texture2d": "^2.1.0",
+    "invariant": "^2.2.4",
+    "jest": "^30.5.2",
+    "jest-cli": "^30.5.2",
+    "ndarray": "^1.0.19",
+    "promise-defer": "^1.0.0",
+    "prop-types": "^15.8.1",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "webgltexture-loader": "2.1.2",
+    "webgltexture-loader-ndarray": "2.1.2"
+  }
+}

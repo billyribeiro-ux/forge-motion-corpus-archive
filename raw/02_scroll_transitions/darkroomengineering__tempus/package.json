@@ -1,0 +1,81 @@
+{
+  "name": "tempus",
+  "version": "1.0.0",
+  "description": "one rAF to rule them all",
+  "type": "module",
+  "sideEffects": false,
+  "unpkg": "./dist/tempus.mjs",
+  "main": "./dist/tempus.mjs",
+  "module": "./dist/tempus.mjs",
+  "types": "./dist/tempus.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/tempus.d.ts",
+      "default": "./dist/tempus.mjs"
+    },
+    "./react": {
+      "types": "./dist/tempus-react.d.ts",
+      "default": "./dist/tempus-react.mjs"
+    },
+    "./profiler": {
+      "types": "./dist/tempus-profiler.d.ts",
+      "default": "./dist/tempus-profiler.mjs"
+    },
+    "./dist/*": "./dist/*"
+  },
+  "scripts": {
+    "build": "bun run build:core && bun run build:all",
+    "build:core": "tsup --config tsup.core.ts",
+    "build:all": "tsup",
+    "lint": "biome check packages",
+    "format": "biome format --write .",
+    "check": "biome check .",
+    "dev": "bun --filter playground dev",
+    "dev:build": "tsup --watch",
+    "readme": "node ./scripts/update-readme.js",
+    "version:dev": "bun pm version prerelease --preid dev --force --no-git-tag-version",
+    "version:patch": "bun pm version patch --force --no-git-tag-version",
+    "version:minor": "bun pm version minor --force --no-git-tag-version",
+    "version:major": "bun pm version major --force --no-git-tag-version",
+    "postversion": "bun run build && bun run readme",
+    "publish:main": "bun publish",
+    "publish:dev": "bun publish --tag dev"
+  },
+  "files": ["dist"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/darkroomengineering/tempus.git"
+  },
+  "keywords": ["raf", "ticker", "framerate", "fps"],
+  "author": "darkroom.engineering",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/darkroomengineering/tempus/issues"
+  },
+  "homepage": "https://github.com/darkroomengineering/tempus",
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/darkroomengineering"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "1.9.4",
+    "tsup": "^8.5.1",
+    "typescript": "^5.7.3"
+  },
+  "peerDependencies": {
+    "react": ">=17.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "workspaces": ["packages/*", "playground"],
+  "overrides": {
+    "yaml": ">=2.8.3",
+    "esbuild": ">=0.28.1"
+  }
+}
