@@ -1,0 +1,97 @@
+- table:
+  - rowgroup:
+    - row "Param Default Required Description":
+      - columnheader "Param"
+      - columnheader "Default"
+      - columnheader "Required"
+      - columnheader "Description"
+  - rowgroup:
+    - row "tickMarks boolean false no Show a vertical mark at each tick.":
+      - cell "tickMarks boolean":
+        - strong: tickMarks
+        - code: boolean
+      - cell "false":
+        - code: "false"
+      - cell "no"
+      - cell "Show a vertical mark at each tick."
+    - row "gridlines boolean true no Show gridlines extending into the chart area.":
+      - cell "gridlines boolean":
+        - strong: gridlines
+        - code: boolean
+      - cell "true":
+        - code: "true"
+      - cell "no"
+      - cell "Show gridlines extending into the chart area."
+    - row "tickMarkLength number 6 no The length of the tick mark.":
+      - cell "tickMarkLength number":
+        - strong: tickMarkLength
+        - code: number
+      - cell "6":
+        - code: "6"
+      - cell "no"
+      - cell "The length of the tick mark."
+    - row "showBaseline boolean false no Show a solid line along the top of the chart.":
+      - cell "showBaseline boolean":
+        - strong: showBaseline
+        - code: boolean
+      - cell "false":
+        - code: "false"
+      - cell "no"
+      - cell "Show a solid line along the top of the chart."
+    - row "snapLabels boolean false no Instead of centering the text labels on the first and the last items, align them to the edges of the chart.":
+      - cell "snapLabels boolean":
+        - strong: snapLabels
+        - code: boolean
+      - cell "false":
+        - code: "false"
+      - cell "no"
+      - cell "Instead of centering the text labels on the first and the last items, align them to the edges of the chart."
+    - 'row "format (d: any) => string None no Formats a tick value for display. Defaults to the scale''s tickFormat for time scales, otherwise d => d."':
+      - 'cell "format (d: any) => string"':
+        - strong: format
+        - code: "(d: any) => string"
+      - cell "None"
+      - cell "no"
+      - cell "Formats a tick value for display. Defaults to the scale's tickFormat for time scales, otherwise d => d."
+    - 'row "ticks (number | Array<any> | ((ticks: Array<any>) => Array<any>)) undefined no If this is a number, it passes that along to the d3Scale.ticks function. If this is an array, hardcodes the ticks to those values. If it''s a function, passes along the default tick values and expects an array of tick values in return. If nothing, it uses the default ticks supplied by the D3 function."':
+      - 'cell "ticks (number | Array<any> | ((ticks: Array<any>) => Array<any>))"':
+        - strong: ticks
+        - text: ""
+        - code: number
+        - text: ""
+        - code: Array<any>
+        - text: ""
+        - code: "((ticks: Array<any>) => Array<any>)"
+        - text: ""
+      - cell "undefined":
+        - code: undefined
+      - cell "no"
+      - cell "If this is a number, it passes that along to the d3Scale.ticks function. If this is an array, hardcodes the ticks to those values. If it's a function, passes along the default tick values and expects an array of tick values in return. If nothing, it uses the default ticks supplied by the D3 function.":
+        - text: If this is a number, it passes that along to the
+        - link "d3Scale.ticks":
+          - /url: https://github.com/d3/d3-scale
+        - text: function. If this is an array, hardcodes the ticks to those values. If it's a function, passes along the default tick values and expects an array of tick values in return. If nothing, it uses the default ticks supplied by the D3 function.
+    - row "tickGutter number 0 no The gap in pixels between the top of the chart area and the start of the tick.":
+      - cell "tickGutter number":
+        - strong: tickGutter
+        - code: number
+      - cell "0":
+        - code: "0"
+      - cell "no"
+      - cell "The gap in pixels between the top of the chart area and the start of the tick."
+    - row "dx number 0 no Horizontal offset of the label in pixels.":
+      - cell "dx number":
+        - strong: dx
+        - code: number
+      - cell "0":
+        - code: "0"
+      - cell "no"
+      - cell "Horizontal offset of the label in pixels."
+    - row "dy number -4 no Vertical offset of the label in pixels.":
+      - cell "dy number":
+        - strong: dy
+        - code: number
+      - cell "-4":
+        - code: "-4"
+      - cell "no"
+      - cell "Vertical offset of the label in pixels."

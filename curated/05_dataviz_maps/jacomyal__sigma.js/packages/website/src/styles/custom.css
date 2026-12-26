@@ -1,0 +1,103 @@
+/* sigma.js website — Starlight overrides (shared styles are in base.css) */
+
+/* Starlight theme overrides */
+:root {
+  --sl-font: "Public Sans", Lato, Arial, sans-serif;
+  --sl-font-system: "Public Sans", Lato, Arial, sans-serif;
+  --sl-font-mono: Cascadia, monospace;
+  --sl-text-base: 1.05rem;
+}
+:root[data-theme="dark"] {
+  --sl-color-accent-low: #3b1520;
+  --sl-color-accent: #e22653;
+  --sl-color-accent-high: #f5a3b8;
+  --sl-color-hairline-shade: var(--light-grey);
+  --sl-color-hairline: var(--light-grey);
+}
+:root[data-theme="light"] {
+  --sl-color-accent-low: #f9dce3;
+  --sl-color-accent: #c41e47;
+  --sl-color-accent-high: #5c0f22;
+  --sl-color-bg-inline-code: var(--cream);
+  --sl-color-hairline-shade: var(--light-grey);
+  --sl-color-hairline: var(--light-grey);
+}
+
+/* Hauora for sidebar group labels */
+.sidebar-content .top-level > li > details > summary {
+  font-family: Hauora, Roboto, Arial, sans-serif;
+}
+
+/* Smooth link transitions */
+.content-panel a {
+  transition: color ease-out 200ms;
+}
+
+/* Remove border between content panels */
+.content-panel + .content-panel {
+  border-top: none;
+}
+
+/* Cleaner pagination buttons */
+.pagination-links a {
+  border-radius: 0;
+  border-color: var(--light-grey);
+  box-shadow: none;
+}
+.pagination-links a:hover {
+  border-color: var(--sl-color-gray-3);
+}
+.pagination-links .link-title {
+  font-family: Hauora, Roboto, Arial, sans-serif;
+}
+
+/* Tighter logo-to-title spacing in header */
+.site-title {
+  gap: 0.3rem !important;
+}
+
+/* Color ".js" suffix grey in the site title */
+.site-title > span {
+  font-size: 0;
+}
+.site-title > span::before {
+  content: "sigma";
+  font-size: var(--sl-text-h4);
+  color: var(--sl-color-text-accent);
+}
+.site-title > span::after {
+  content: ".js";
+  font-size: var(--sl-text-h4);
+  color: var(--grey);
+}
+
+.sl-markdown-content :not(pre) > code {
+  white-space: nowrap;
+}
+
+/* Sharp search box, like the rest of the site */
+site-search button[data-open-modal],
+site-search dialog {
+  border-radius: 0 !important;
+}
+
+/* Pages without sidebar (homepage, 404): header blends into the page until scrolled */
+:root:not([data-has-sidebar]) .header {
+  background-color: var(--sl-color-bg);
+  border-bottom: 1px solid transparent;
+  transition:
+    background-color ease-out 200ms,
+    border-color ease-out 200ms;
+}
+:root:not([data-has-sidebar])[data-scrolled] .header {
+  background-color: color-mix(in srgb, var(--sl-color-bg) 80%, transparent);
+  border-bottom: var(--border);
+  backdrop-filter: blur(8px);
+}
+/* Same breakpoint as Starlight's field-like search button; icon only below */
+@media (min-width: 50rem) {
+  :root:not([data-has-sidebar]) site-search button[data-open-modal] {
+    border-color: transparent;
+    background-color: var(--sl-color-gray-7);
+  }
+}

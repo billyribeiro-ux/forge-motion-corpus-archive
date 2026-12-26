@@ -1,0 +1,71 @@
+{
+  "repo": "regl-project__regl",
+  "stripped_binaries_count": 10,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 3,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "example/img/implicit-surface.png",
+      "ext": ".png",
+      "size_kb": 317.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/assets/alpine_cliff_a_norm.png",
+      "ext": ".png",
+      "size_kb": 715.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/assets/rock_texture.png",
+      "ext": ".png",
+      "size_kb": 330.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/assets/8bitpeoples-bamboo-cactus.mp3",
+      "ext": ".mp3",
+      "size_kb": 3048.0,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "example/assets/ogd-oregon-360.jpg",
+      "ext": ".jpg",
+      "size_kb": 1257.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/assets/peppers.png",
+      "ext": ".png",
+      "size_kb": 526.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/assets/normaltexture.jpg",
+      "ext": ".jpg",
+      "size_kb": 464.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/assets/alpine_cliff_a_spec.png",
+      "ext": ".png",
+      "size_kb": 255.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "compare/cube/expected.png",
+      "ext": ".png",
+      "size_kb": 446.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "compare/cube/assets/peppers.png",
+      "ext": ".png",
+      "size_kb": 526.1,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

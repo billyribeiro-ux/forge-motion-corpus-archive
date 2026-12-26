@@ -1,0 +1,28 @@
+{
+  "repo": "darkroomengineering__elastica",
+  "stripped_binaries_count": 2,
+  "stripped_fonts_count": 1,
+  "stripped_bloat_items": 6,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "website/app/opengraph-image.jpg",
+      "ext": ".jpg",
+      "size_kb": 305.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "website/app/twitter-image.jpg",
+      "ext": ".jpg",
+      "size_kb": 305.0,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [
+    {
+      "path": "website/public/fonts/ServerMono/ServerMono-Regular.woff2",
+      "size_kb": 24.2
+    }
+  ],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

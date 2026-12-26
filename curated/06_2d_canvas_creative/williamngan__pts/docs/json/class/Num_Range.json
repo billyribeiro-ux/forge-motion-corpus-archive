@@ -1,0 +1,233 @@
+{
+  "name": "Range",
+  "source": [
+    [
+      "src/Num.ts",
+      987,
+      13
+    ]
+  ],
+  "kind": "Class",
+  "comment": "Range object keeps track of a Group of n-dimensional Pts to provide its minimum, maximum, and magnitude in each dimension.\nIt also provides convenient functions such as mapping the Group to another range. This class may be useful for visualizing data in charts.",
+  "constructor": [
+    {
+      "name": "constructor",
+      "source": [
+        [
+          "src/Num.ts",
+          998,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Construct a Range instance for a Group of Pts.",
+          "returns": "Range",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "g",
+              "comment": "a Group or an Iterable<Pt>",
+              "type": "PtIterable",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "accessors": [
+    {
+      "name": "magnitude",
+      "source": [
+        [
+          "src/Num.ts",
+          1020,
+          6
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "comment": "Get this Range's magnitude in each dimension.",
+      "getter": {
+        "type": "Pt"
+      },
+      "setter": false
+    },
+    {
+      "name": "max",
+      "source": [
+        [
+          "src/Num.ts",
+          1006,
+          6
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "comment": "Get this Range's maximum values per dimension.",
+      "getter": {
+        "type": "Pt"
+      },
+      "setter": false
+    },
+    {
+      "name": "min",
+      "source": [
+        [
+          "src/Num.ts",
+          1013,
+          6
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "comment": "Get this Range's minimum values per dimension.",
+      "getter": {
+        "type": "Pt"
+      },
+      "setter": false
+    }
+  ],
+  "methods": [
+    {
+      "name": "append",
+      "source": [
+        [
+          "src/Num.ts",
+          1084,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Add more Pts to this Range and recalculate its min and max values.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "pts",
+              "comment": "a Group or an Iterable<PtLike> to append to this Range",
+              "type": "PtLikeIterable",
+              "default": false
+            },
+            {
+              "name": "update",
+              "comment": "Optional. Set the parameter to `false` if you want to append without immediately updating this Range's min and max values. Default is `true`.",
+              "type": "boolean",
+              "default": "true"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "calc",
+      "source": [
+        [
+          "src/Num.ts",
+          1027,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Go through the group and find its min and max values. Usually you don't need to call this function directly.",
+          "returns": "Range | undefined",
+          "returns_comment": false,
+          "parameters": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "mapTo",
+      "source": [
+        [
+          "src/Num.ts",
+          1063,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Map this Range to another range of values.",
+          "returns": "Group",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "min",
+              "comment": "target range's minimum value",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "max",
+              "comment": "target range's maximum value",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "exclude",
+              "comment": "Optional boolean array where `true` means excluding the conversion in that specific dimension.",
+              "type": "boolean[]",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "ticks",
+      "source": [
+        [
+          "src/Num.ts",
+          1099,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create a number of evenly spaced \"ticks\" that span this Range's min and max value.",
+          "returns": "Group",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "count",
+              "comment": "number of subdivision. For example, 10 subdivision will return 11 tick values, which include first(min) and last(max) values.",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "variables": [],
+  "properties": [],
+  "flags": {},
+  "extends": [],
+  "implements": []
+}

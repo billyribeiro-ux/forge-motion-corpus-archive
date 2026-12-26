@@ -1,0 +1,23 @@
+{
+  "repo": "flo-bit__room",
+  "stripped_binaries_count": 2,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 3,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "static/og-image.jpg",
+      "ext": ".jpg",
+      "size_kb": 252.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "static/env/workshop.hdr",
+      "ext": ".hdr",
+      "size_kb": 1453.9,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

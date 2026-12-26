@@ -1,0 +1,83 @@
+{
+  "repo": "observablehq__plot",
+  "stripped_binaries_count": 12,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 3,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "img/tip-line.webp",
+      "ext": ".webp",
+      "size_kb": 371.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "img/line-slope.png",
+      "ext": ".png",
+      "size_kb": 333.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "img/link.png",
+      "ext": ".png",
+      "size_kb": 308.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "img/legend.png",
+      "ext": ".png",
+      "size_kb": 290.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "img/arrow.png",
+      "ext": ".png",
+      "size_kb": 292.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "img/crosshair-dot.webp",
+      "ext": ".webp",
+      "size_kb": 611.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "img/cell.png",
+      "ext": ".png",
+      "size_kb": 266.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "img/water-vapor.png",
+      "ext": ".png",
+      "size_kb": 734.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "img/pointer-text.webp",
+      "ext": ".webp",
+      "size_kb": 583.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "img/tree.png",
+      "ext": ".png",
+      "size_kb": 264.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "img/localhost.png",
+      "ext": ".png",
+      "size_kb": 366.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "img/image.png",
+      "ext": ".png",
+      "size_kb": 262.7,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

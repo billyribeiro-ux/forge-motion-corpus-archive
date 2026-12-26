@@ -1,0 +1,126 @@
+{
+  "repo": "rocksdanister__audio-visualizer-wallpaper",
+  "stripped_binaries_count": 17,
+  "stripped_fonts_count": 3,
+  "stripped_bloat_items": 5,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "src/Simple visualizer/ub3mqljo.gif",
+      "ext": ".gif",
+      "size_kb": 444.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/Ferrari 458/ub3mqljo.gif",
+      "ext": ".gif",
+      "size_kb": 1182.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/Ferrari 458/textures/venice_sunset_1k.hdr",
+      "ext": ".hdr",
+      "size_kb": 1365.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/Ferrari 458/models/ferrari.glb",
+      "ext": ".glb",
+      "size_kb": 1642.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/Music Tunnel/preview.gif",
+      "ext": ".gif",
+      "size_kb": 1608.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/Music Tunnel/media/background.jpg",
+      "ext": ".jpg",
+      "size_kb": 284.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/Living Room/2mlhvoxr.gif",
+      "ext": ".gif",
+      "size_kb": 1241.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/Living Room/textures/no_signal.webm",
+      "ext": ".webm",
+      "size_kb": 345.7,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "src/Living Room/models/Room.glb",
+      "ext": ".glb",
+      "size_kb": 6024.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/Media Parallax/txlls5dg.gif",
+      "ext": ".gif",
+      "size_kb": 1094.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/Media Parallax/res/background.jpg",
+      "ext": ".jpg",
+      "size_kb": 360.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/Media Parallax/res/record.gif",
+      "ext": ".gif",
+      "size_kb": 1498.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/Music TV/2mlhvoxr.gif",
+      "ext": ".gif",
+      "size_kb": 984.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/Music TV/textures/no_signal.webm",
+      "ext": ".webm",
+      "size_kb": 345.7,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "src/Music TV/textures/colorful_studio_1k.hdr",
+      "ext": ".hdr",
+      "size_kb": 1626.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/Music TV/models/screen_low.glb",
+      "ext": ".glb",
+      "size_kb": 6692.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/Music TV/models/screen_high.glb",
+      "ext": ".glb",
+      "size_kb": 35481.7,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [
+    {
+      "path": "src/Music Tunnel/fonts/Montserrat-Regular.otf",
+      "size_kb": 223.3
+    },
+    {
+      "path": "src/Living Room/fonts/DS-DIGIB.TTF",
+      "size_kb": 24.3
+    },
+    {
+      "path": "src/Media Parallax/fonts/Montserrat-Regular.otf",
+      "size_kb": 223.3
+    }
+  ],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

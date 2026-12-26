@@ -1,0 +1,39 @@
+{
+  "$schema": "https://turborepo.org/schema.json",
+  "globalPassThroughEnv": ["BASE_PATH"],
+  "tasks": {
+    "test": {
+      "cache": false
+    },
+    "package": {
+      "dependsOn": ["^package"],
+      "outputs": ["package/*"],
+      "cache": false
+    },
+    "cleanup": {
+      "cache": false,
+      "outputs": []
+    },
+    "prepare": {
+      "cache": false
+    },
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": ["build/**"],
+      "cache": false
+    },
+    "build:docs": {
+      "cache": false,
+      "env": ["BASE_PATH"]
+    },
+    "preview": {
+      "cache": false
+    },
+    "lint": {
+      "outputs": []
+    },
+    "dev": {
+      "cache": false
+    }
+  }
+}

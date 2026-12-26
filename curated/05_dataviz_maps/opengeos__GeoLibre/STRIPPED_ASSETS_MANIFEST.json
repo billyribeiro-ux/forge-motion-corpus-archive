@@ -1,0 +1,29 @@
+{
+  "repo": "opengeos__GeoLibre",
+  "stripped_binaries_count": 3,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 3,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "paper/figure.jpg",
+      "ext": ".jpg",
+      "size_kb": 357.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/assets/geolibre-app.png",
+      "ext": ".png",
+      "size_kb": 255.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "apps/geolibre-desktop/src-tauri/icons/ios/AppIcon-512@2x.png",
+      "ext": ".png",
+      "size_kb": 374.9,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

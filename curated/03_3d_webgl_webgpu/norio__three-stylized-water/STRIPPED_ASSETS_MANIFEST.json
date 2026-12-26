@@ -1,0 +1,89 @@
+{
+  "repo": "norio__three-stylized-water",
+  "stripped_binaries_count": 13,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 3,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "docs/showcase.png",
+      "ext": ".png",
+      "size_kb": 924.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "public/textures/water/noise6.png",
+      "ext": ".png",
+      "size_kb": 804.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "public/textures/water/noise7.png",
+      "ext": ".png",
+      "size_kb": 432.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "public/textures/water/normal2.png",
+      "ext": ".png",
+      "size_kb": 579.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "public/textures/water/normal3.png",
+      "ext": ".png",
+      "size_kb": 730.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "public/textures/water/normal1.png",
+      "ext": ".png",
+      "size_kb": 934.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "public/textures/water/noise8.png",
+      "ext": ".png",
+      "size_kb": 504.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "public/textures/scene/grass_color.png",
+      "ext": ".png",
+      "size_kb": 7524.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "public/textures/scene/sand_normal.png",
+      "ext": ".png",
+      "size_kb": 1814.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "public/textures/scene/sky_22_2k.png",
+      "ext": ".png",
+      "size_kb": 914.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "public/textures/scene/sand_color.png",
+      "ext": ".png",
+      "size_kb": 1631.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "public/textures/scene/grass_normal.png",
+      "ext": ".png",
+      "size_kb": 10288.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "public/terrain/heightmap-f32.bin",
+      "ext": ".bin",
+      "size_kb": 1028.0,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

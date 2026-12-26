@@ -1,0 +1,29 @@
+{
+  "repo": "codrops__codrops-sketches",
+  "stripped_binaries_count": 3,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 1,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "029-infinite-loop-scrolling-animation-4/img/2.jpg",
+      "ext": ".jpg",
+      "size_kb": 317.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "026-infinite-loop-scrolling-animation/img/5.jpg",
+      "ext": ".jpg",
+      "size_kb": 292.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "026-infinite-loop-scrolling-animation/img/6.jpg",
+      "ext": ".jpg",
+      "size_kb": 261.2,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

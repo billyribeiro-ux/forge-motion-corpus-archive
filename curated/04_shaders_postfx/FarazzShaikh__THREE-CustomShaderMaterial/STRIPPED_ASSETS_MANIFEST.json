@@ -1,0 +1,65 @@
+{
+  "repo": "FarazzShaikh__THREE-CustomShaderMaterial",
+  "stripped_binaries_count": 9,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 3,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "examples/public/Caustics/pooltiles/tlfmffydy_4K_Normal.jpg",
+      "ext": ".jpg",
+      "size_kb": 2083.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/public/Caustics/pooltiles/tlfmffydy_4K_Roughness.jpg",
+      "ext": ".jpg",
+      "size_kb": 1334.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/public/Caustics/pooltiles/tlfmffydy_4K_AO.jpg",
+      "ext": ".jpg",
+      "size_kb": 1555.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/public/Caustics/pooltiles/tlfmffydy_4K_Albedo.jpg",
+      "ext": ".jpg",
+      "size_kb": 1724.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/public/Bump/LeePerrySmith.glb",
+      "ext": ".glb",
+      "size_kb": 395.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/public/Bump/bumpMap.jpg",
+      "ext": ".jpg",
+      "size_kb": 734.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "assets/points-demo.png",
+      "ext": ".png",
+      "size_kb": 353.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "assets/caustics-demo.png",
+      "ext": ".png",
+      "size_kb": 1342.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "assets/waves-demo.png",
+      "ext": ".png",
+      "size_kb": 427.2,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

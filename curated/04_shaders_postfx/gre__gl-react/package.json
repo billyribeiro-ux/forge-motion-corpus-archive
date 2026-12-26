@@ -1,0 +1,47 @@
+{
+  "name": "gl-react-dev",
+  "version": "0.0.0",
+  "private": true,
+  "packageManager": "pnpm@10.34.3",
+  "license": "MIT",
+  "scripts": {
+    "preinstall": "node -e \"if (process.env.npm_execpath.indexOf('pnpm') === -1) { console.log('\u001b[31mPlease use pnpm\u001b[0m'); process.exit(1); }\"",
+    "build": "./scripts/build.sh",
+    "watch": "./scripts/watch.sh",
+    "prettier": "prettier --write 'packages/{gl-react,gl-react-dom,gl-react-expo,gl-react-headless,gl-react-native}/src/**/*.{ts,tsx}' 'packages/cookbook/src/**/*.{ts,tsx}'",
+    "cookbook": "pnpm --filter gl-react-cookbook dev",
+    "test": "pnpm --filter gl-react-tests test",
+    "test-rewrite-snapshots": "pnpm --filter gl-react-tests test -u",
+    "clean": "rm -rf node_modules packages/*/node_modules/ packages/*/lib",
+    "typecheck": "echo 'TODO: tsc -b (needs peerDep resolution for PnP)'",
+    "changeset": "changeset",
+    "release": "pnpm build && changeset publish"
+  },
+  "pnpm": {
+    "overrides": {
+      "@babel/plugin-transform-modules-systemjs": "^7.29.4",
+      "fast-uri": "^3.1.2",
+      "follow-redirects": "^1.16.0",
+      "ip-address": "^10.2.0",
+      "@xmldom/xmldom": "^0.8.13",
+      "qs": "^6.15.2",
+      "postcss": "^8.5.10",
+      "xcode>uuid": "^11.1.1",
+      "fast-xml-parser": "^5.7.0"
+    }
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.29.7",
+    "@babel/core": "^7.29.7",
+    "@babel/preset-env": "^7.29.7",
+    "@babel/preset-react": "^7.29.7",
+    "@babel/preset-typescript": "^7.29.7",
+    "@changesets/cli": "^3.0.3",
+    "@types/node": "^26.6.4",
+    "@types/react": "^19.2.18",
+    "browserify": "^17.0.1",
+    "browserify-shim": "^3.8.16",
+    "prettier": "^3.9.6",
+    "typescript": "^5.9.3"
+  }
+}

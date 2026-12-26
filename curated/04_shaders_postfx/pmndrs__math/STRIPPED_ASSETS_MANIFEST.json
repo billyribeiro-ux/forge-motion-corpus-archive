@@ -1,0 +1,56 @@
+{
+  "repo": "pmndrs__math",
+  "stripped_binaries_count": 6,
+  "stripped_fonts_count": 2,
+  "stripped_bloat_items": 4,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "examples/public/screenshots/example-simplex-2d-noise-terrain.png",
+      "ext": ".png",
+      "size_kb": 356.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/public/screenshots/example-circle-physics.png",
+      "ext": ".png",
+      "size_kb": 350.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/public/screenshots/example-color-wheel.png",
+      "ext": ".png",
+      "size_kb": 498.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/public/screenshots/example-contains-point.png",
+      "ext": ".png",
+      "size_kb": 271.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/public/screenshots/example-convex-hull-3d.png",
+      "ext": ".png",
+      "size_kb": 266.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "assets/readme-header.gif",
+      "ext": ".gif",
+      "size_kb": 342.3,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [
+    {
+      "path": "examples/src/assets/fonts/Geist-Variable.woff2",
+      "size_kb": 68.0
+    },
+    {
+      "path": "examples/src/assets/fonts/GeistMono-Variable.woff2",
+      "size_kb": 69.7
+    }
+  ],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

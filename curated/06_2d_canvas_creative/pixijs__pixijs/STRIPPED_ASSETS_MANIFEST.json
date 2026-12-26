@@ -1,0 +1,166 @@
+{
+  "repo": "pixijs__pixijs",
+  "stripped_binaries_count": 17,
+  "stripped_fonts_count": 13,
+  "stripped_bloat_items": 5,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "tests/utils/assets/video/white.mp4",
+      "ext": ".mp4",
+      "size_kb": 0.8,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "tests/utils/assets/video/white.webm",
+      "ext": ".webm",
+      "size_kb": 0.5,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "tests/utils/assets/video/park.mp4",
+      "ext": ".mp4",
+      "size_kb": 1290.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "tests/utils/assets/fonts/desyrel.png",
+      "ext": ".png",
+      "size_kb": 303.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "tests/visual/snapshots/bitmap-text-whitespace-scene-ts-webgl2.png",
+      "ext": ".png",
+      "size_kb": 266.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "tests/visual/snapshots/bitmap-text-whitespace-split-scene-ts-webgpu.png",
+      "ext": ".png",
+      "size_kb": 327.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "tests/visual/snapshots/bitmap-text-whitespace-scene-ts-webgl1.png",
+      "ext": ".png",
+      "size_kb": 266.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "tests/visual/snapshots/bitmap-text-whitespace-split-scene-ts-webgl2.png",
+      "ext": ".png",
+      "size_kb": 326.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "tests/visual/snapshots/bitmap-text-whitespace-split-scene-ts-webgl1.png",
+      "ext": ".png",
+      "size_kb": 326.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "tests/visual/snapshots/bitmap-text-whitespace-scene-ts-webgpu.png",
+      "ext": ".png",
+      "size_kb": 266.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "tests/visual/assets/sprite-sheet-trim.png",
+      "ext": ".png",
+      "size_kb": 532.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "tests/visual/assets/cloud-pot-pma.png",
+      "ext": ".png",
+      "size_kb": 349.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/assets/video.mp4",
+      "ext": ".mp4",
+      "size_kb": 2149.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "examples/assets/bitmap-font/desyrel.png",
+      "ext": ".png",
+      "size_kb": 303.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/assets/spritesheet/fighter.png",
+      "ext": ".png",
+      "size_kb": 1130.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/assets/spritesheet/mc.png",
+      "ext": ".png",
+      "size_kb": 899.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/__docs__/media/image-4.png",
+      "ext": ".png",
+      "size_kb": 349.4,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [
+    {
+      "path": "tests/utils/assets/fonts/outfit.woff2",
+      "size_kb": 34.3
+    },
+    {
+      "path": "tests/utils/assets/fonts/Herborn.ttf",
+      "size_kb": 44.8
+    },
+    {
+      "path": "tests/utils/assets/fonts/url with space.ttf",
+      "size_kb": 1.3
+    },
+    {
+      "path": "tests/visual/assets/fonts/outfit.woff2",
+      "size_kb": 34.3
+    },
+    {
+      "path": "tests/visual/assets/fonts/Crosterian.woff2",
+      "size_kb": 23.5
+    },
+    {
+      "path": "tests/visual/assets/fonts/Herborn.ttf",
+      "size_kb": 44.8
+    },
+    {
+      "path": "tests/visual/assets/fonts/msdf/pinyon/PinyonScript-Regular.ttf",
+      "size_kb": 145.5
+    },
+    {
+      "path": "examples/assets/webfont-loader/Crosterian.woff2",
+      "size_kb": 23.5
+    },
+    {
+      "path": "examples/assets/webfont-loader/Dotrice-Regular.woff",
+      "size_kb": 9.0
+    },
+    {
+      "path": "examples/assets/webfont-loader/PixelifySans.ttf",
+      "size_kb": 76.5
+    },
+    {
+      "path": "examples/assets/webfont-loader/Lineal.otf",
+      "size_kb": 46.0
+    },
+    {
+      "path": "examples/assets/webfont-loader/ChaChicle.ttf",
+      "size_kb": 18.2
+    },
+    {
+      "path": "examples/assets/webfont-loader/Grandstander-ExtraBold.ttf",
+      "size_kb": 103.3
+    }
+  ],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

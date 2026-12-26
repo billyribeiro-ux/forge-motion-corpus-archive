@@ -1,0 +1,31 @@
+{
+  "name": "ColorType",
+  "source": [
+    [
+      "src/Types.ts",
+      132,
+      12
+    ]
+  ],
+  "kind": "Typealias",
+  "comment": "Typescript type: ColorType represents a defined set of string values such as \"rgb\" and \"lab\".",
+  "constructor": [],
+  "accessors": [],
+  "methods": [],
+  "variables": [],
+  "properties": [],
+  "flags": {},
+  "extends": [],
+  "implements": [],
+  "type_alias": [
+    "rgb",
+    "hsl",
+    "hsb",
+    "lab",
+    "lch",
+    "luv",
+    "xyz",
+    "oklab",
+    "oklch"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "repo": "williamngan__pts",
+  "stripped_binaries_count": 13,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 8,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "demo/more/tfjs_posenet/img/sample.png",
+      "ext": ".png",
+      "size_kb": 540.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "demo/more/tfjs_posenet/img/a.png",
+      "ext": ".png",
+      "size_kb": 330.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "assets/nasa-magnetic-drum.mp3",
+      "ext": ".mp3",
+      "size_kb": 103.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "assets/pts-gif-10.gif",
+      "ext": ".gif",
+      "size_kb": 1168.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "assets/pts-gif-15.gif",
+      "ext": ".gif",
+      "size_kb": 1764.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "assets/drum.mp3",
+      "ext": ".mp3",
+      "size_kb": 63.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "assets/v1_changelog_pts.mp4",
+      "ext": ".mp4",
+      "size_kb": 3789.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "assets/v1_changelog_cli.mp4",
+      "ext": ".mp4",
+      "size_kb": 924.4,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "assets/pts_cover.png",
+      "ext": ".png",
+      "size_kb": 831.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "assets/spacetravel.mp3",
+      "ext": ".mp3",
+      "size_kb": 951.7,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "assets/card_thumbnail.png",
+      "ext": ".png",
+      "size_kb": 394.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "assets/flute.mp3",
+      "ext": ".mp3",
+      "size_kb": 92.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "assets/tambourine.mp3",
+      "ext": ".mp3",
+      "size_kb": 38.0,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

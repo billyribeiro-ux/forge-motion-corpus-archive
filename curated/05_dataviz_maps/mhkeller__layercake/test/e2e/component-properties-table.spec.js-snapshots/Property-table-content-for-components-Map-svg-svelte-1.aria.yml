@@ -1,0 +1,88 @@
+- table:
+  - rowgroup:
+    - row "Param Default Required Description":
+      - columnheader "Param"
+      - columnheader "Default"
+      - columnheader "Required"
+      - columnheader "Description"
+  - rowgroup:
+    - 'row "projection Function None yes A D3 projection function. Pass this in as an uncalled function, e.g. projection={geoAlbersUsa}."':
+      - cell "projection Function":
+        - strong: projection
+        - code: Function
+      - cell "None"
+      - cell "yes"
+      - 'cell "A D3 projection function. Pass this in as an uncalled function, e.g. projection={geoAlbersUsa}."':
+        - text: ""
+        - code: "projection={geoAlbersUsa}"
+        - text: ""
+    - row "fixedAspectRatio (number | undefined) None no By default, the map fills to fit the k.width and k.height. If instead you want a fixed-aspect ratio, like for a server-side rendered map, set that here.":
+      - cell "fixedAspectRatio (number | undefined)":
+        - strong: fixedAspectRatio
+        - text: ""
+        - code: number
+        - text: ""
+        - code: undefined
+        - text: ""
+      - cell "None"
+      - cell "no"
+      - cell "By default, the map fills to fit the k.width and k.height. If instead you want a fixed-aspect ratio, like for a server-side rendered map, set that here."
+    - row "fill (string | undefined) None no The shape's fill color. By default, the fill will be determined by the c-scale, unless this prop is set.":
+      - cell "fill (string | undefined)":
+        - strong: fill
+        - text: ""
+        - code: string
+        - text: ""
+        - code: undefined
+        - text: ""
+      - cell "None"
+      - cell "no"
+      - cell "The shape's fill color. By default, the fill will be determined by the c-scale, unless this prop is set."
+    - row /stroke string '#\d+' no The shape's stroke color\./:
+      - cell "stroke string":
+        - strong: stroke
+        - code: string
+      - cell /'#\d+'/:
+        - code: /'#\d+'/
+      - cell "no"
+      - cell "The shape's stroke color."
+    - row "strokeWidth number 0.5 no The shape's stroke width.":
+      - cell "strokeWidth number":
+        - strong: strokeWidth
+        - code: number
+      - cell "0.5":
+        - code: "0.5"
+      - cell "no"
+      - cell "The shape's stroke width."
+    - row "features (Array<Object> | undefined) None no A list of GeoJSON features. Use this if you want to draw a subset of the features in k.data while keeping the zoom on the whole GeoJSON feature set. By default, it plots everything in k.data.features if left unset.":
+      - cell "features (Array<Object> | undefined)":
+        - strong: features
+        - text: ""
+        - code: Array<Object>
+        - text: ""
+        - code: undefined
+        - text: ""
+      - cell "None"
+      - cell "no"
+      - cell "A list of GeoJSON features. Use this if you want to draw a subset of the features in k.data while keeping the zoom on the whole GeoJSON feature set. By default, it plots everything in k.data.features if left unset.":
+        - text: A list of GeoJSON features. Use this if you want to draw a subset of the features in
+        - code: k.data
+        - text: while keeping the zoom on the whole GeoJSON feature set. By default, it plots everything in
+        - code: k.data.features
+        - text: if left unset.
+    - 'row "onmousemove (e: MouseEvent, props: Object) => void () => {} no A function that gets called on mousemove events. The first argument is the event, and the second is the properties of the hovered feature."':
+      - 'cell "onmousemove (e: MouseEvent, props: Object) => void"':
+        - strong: onmousemove
+        - code: "(e: MouseEvent, props: Object) => void"
+      - 'cell "() => {}"':
+        - code: "() => {}"
+      - cell "no"
+      - cell "A function that gets called on mousemove events. The first argument is the event, and the second is the properties of the hovered feature."
+    - 'row "onmouseout (e: MouseEvent) => void () => {} no A function that gets called on mouseout events."':
+      - 'cell "onmouseout (e: MouseEvent) => void"':
+        - strong: onmouseout
+        - code: "(e: MouseEvent) => void"
+      - 'cell "() => {}"':
+        - code: "() => {}"
+      - cell "no"
+      - cell "A function that gets called on mouseout events."

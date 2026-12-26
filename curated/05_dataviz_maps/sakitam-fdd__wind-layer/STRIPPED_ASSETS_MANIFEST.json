@@ -1,0 +1,368 @@
+{
+  "repo": "sakitam-fdd__wind-layer",
+  "stripped_binaries_count": 46,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 3,
+  "redacted_files": [
+    {
+      "path": "playground/src/mapbox.ts",
+      "tokens_redacted": 1
+    },
+    {
+      "path": "docs/guide/mapbox-gl.md",
+      "tokens_redacted": 1
+    },
+    {
+      "path": "docs/playgrounds/mapbox-gl/colorize-image.vue",
+      "tokens_redacted": 1
+    },
+    {
+      "path": "docs/playgrounds/mapbox-gl/index.vue",
+      "tokens_redacted": 1
+    },
+    {
+      "path": "docs/playgrounds/mapbox-gl/arrow-tile.vue",
+      "tokens_redacted": 1
+    },
+    {
+      "path": "docs/playgrounds/mapbox-gl/arrow-image.vue",
+      "tokens_redacted": 1
+    },
+    {
+      "path": "docs/playgrounds/mapbox-gl/raster.vue",
+      "tokens_redacted": 1
+    },
+    {
+      "path": "docs/playgrounds/mapbox-gl/particles-image.vue",
+      "tokens_redacted": 1
+    },
+    {
+      "path": "docs/playgrounds/mapbox-gl/colorize-tile.vue",
+      "tokens_redacted": 1
+    },
+    {
+      "path": "docs/playgrounds/mapbox-gl/particles-tile.vue",
+      "tokens_redacted": 1
+    },
+    {
+      "path": "examples/wind-arrow-animate.html",
+      "tokens_redacted": 2
+    },
+    {
+      "path": "examples/poc.html",
+      "tokens_redacted": 1
+    },
+    {
+      "path": "examples/timeline-raster.html",
+      "tokens_redacted": 1
+    },
+    {
+      "path": "examples/wind-particles.html",
+      "tokens_redacted": 2
+    },
+    {
+      "path": "examples/wind-raster.html",
+      "tokens_redacted": 1
+    },
+    {
+      "path": "examples/timeline-pattern.html",
+      "tokens_redacted": 1
+    },
+    {
+      "path": "examples/maptalks-wind-arrow.html",
+      "tokens_redacted": 1
+    },
+    {
+      "path": "examples/mapbox.html",
+      "tokens_redacted": 1
+    },
+    {
+      "path": "examples/wind-arrow.html",
+      "tokens_redacted": 2
+    },
+    {
+      "path": "examples/mapbox-tile.html",
+      "tokens_redacted": 1
+    }
+  ],
+  "stripped_binaries": [
+    {
+      "path": "docs/public/particles-poc.mp4",
+      "ext": ".mp4",
+      "size_kb": 19951.8,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "docs/public/wind-animation.mp4",
+      "ext": ".mp4",
+      "size_kb": 7784.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "docs/public/mapbox.gif",
+      "ext": ".gif",
+      "size_kb": 2167.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/poc.mp4",
+      "ext": ".mp4",
+      "size_kb": 8207.8,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "docs/public/wind.png",
+      "ext": ".png",
+      "size_kb": 651.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/animation.mp4",
+      "ext": ".mp4",
+      "size_kb": 4422.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "docs/public/arrow.mp4",
+      "ext": ".mp4",
+      "size_kb": 658.8,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "docs/public/maptalks.gif",
+      "ext": ".gif",
+      "size_kb": 3173.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/particles.mp4",
+      "ext": ".mp4",
+      "size_kb": 17426.8,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "docs/public/wind.gif",
+      "ext": ".gif",
+      "size_kb": 2462.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/data/var_tmp.png",
+      "ext": ".png",
+      "size_kb": 354.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/data/float.png",
+      "ext": ".png",
+      "size_kb": 1435.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/data/var_ugrd-var_vgrd.png",
+      "ext": ".png",
+      "size_kb": 941.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/data/tiles/2023111700/2023111703/0/0/0/wind-surface.tiff",
+      "ext": ".tiff",
+      "size_kb": 512.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/data/tiles/2023111700/2023111703/1/0/0/wind-surface.tiff",
+      "ext": ".tiff",
+      "size_kb": 512.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/data/tiles/2023111700/2023111703/1/0/1/wind-surface.tiff",
+      "ext": ".tiff",
+      "size_kb": 512.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/data/tiles/2023111700/2023111703/1/1/0/wind-surface.tiff",
+      "ext": ".tiff",
+      "size_kb": 512.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/data/tiles/2023111700/2023111703/1/1/1/wind-surface.tiff",
+      "ext": ".tiff",
+      "size_kb": 512.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/data/tiles/2023111700/2023111703/2/0/0/wind-surface.tiff",
+      "ext": ".tiff",
+      "size_kb": 512.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/data/tiles/2023111700/2023111703/2/0/1/wind-surface.tiff",
+      "ext": ".tiff",
+      "size_kb": 512.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/data/tiles/2023111700/2023111703/2/0/3/wind-surface.tiff",
+      "ext": ".tiff",
+      "size_kb": 512.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/data/tiles/2023111700/2023111703/2/0/2/wind-surface.tiff",
+      "ext": ".tiff",
+      "size_kb": 512.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/data/tiles/2023111700/2023111703/2/1/0/wind-surface.tiff",
+      "ext": ".tiff",
+      "size_kb": 512.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/data/tiles/2023111700/2023111703/2/1/1/wind-surface.tiff",
+      "ext": ".tiff",
+      "size_kb": 512.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/data/tiles/2023111700/2023111703/2/1/3/wind-surface.tiff",
+      "ext": ".tiff",
+      "size_kb": 512.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/data/tiles/2023111700/2023111703/2/1/2/wind-surface.tiff",
+      "ext": ".tiff",
+      "size_kb": 512.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/data/tiles/2023111700/2023111703/2/3/0/wind-surface.tiff",
+      "ext": ".tiff",
+      "size_kb": 512.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/data/tiles/2023111700/2023111703/2/3/1/wind-surface.tiff",
+      "ext": ".tiff",
+      "size_kb": 512.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/data/tiles/2023111700/2023111703/2/3/3/wind-surface.tiff",
+      "ext": ".tiff",
+      "size_kb": 512.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/data/tiles/2023111700/2023111703/2/3/2/wind-surface.tiff",
+      "ext": ".tiff",
+      "size_kb": 512.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/data/tiles/2023111700/2023111703/2/2/0/wind-surface.tiff",
+      "ext": ".tiff",
+      "size_kb": 512.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/data/tiles/2023111700/2023111703/2/2/1/wind-surface.tiff",
+      "ext": ".tiff",
+      "size_kb": 512.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/data/tiles/2023111700/2023111703/2/2/3/wind-surface.tiff",
+      "ext": ".tiff",
+      "size_kb": 512.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/data/tiles/2023111700/2023111703/2/2/2/wind-surface.tiff",
+      "ext": ".tiff",
+      "size_kb": 512.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/data/wind-uv.png",
+      "ext": ".png",
+      "size_kb": 866.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/data/var_tmp.png",
+      "ext": ".png",
+      "size_kb": 354.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/data/uv.png",
+      "ext": ".png",
+      "size_kb": 791.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/data/wind-mc.png",
+      "ext": ".png",
+      "size_kb": 562.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/data/12.png",
+      "ext": ".png",
+      "size_kb": 1435.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/data/11.png",
+      "ext": ".png",
+      "size_kb": 339.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/data/var_ugrd-var_vgrd.png",
+      "ext": ".png",
+      "size_kb": 941.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/data/temp.png",
+      "ext": ".png",
+      "size_kb": 355.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/data/uv-mc.png",
+      "ext": ".png",
+      "size_kb": 565.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/data/3.png",
+      "ext": ".png",
+      "size_kb": 336.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/data/1.png",
+      "ext": ".png",
+      "size_kb": 842.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/data/temp.tiff",
+      "ext": ".tiff",
+      "size_kb": 4103.7,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

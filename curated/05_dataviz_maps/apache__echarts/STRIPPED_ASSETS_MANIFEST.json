@@ -1,0 +1,23 @@
+{
+  "repo": "apache__echarts",
+  "stripped_binaries_count": 2,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 13,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "test/data/hill-Kilimanjaro.png",
+      "ext": ".png",
+      "size_kb": 278.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/data/hill-Qomolangma.png",
+      "ext": ".png",
+      "size_kb": 1559.7,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

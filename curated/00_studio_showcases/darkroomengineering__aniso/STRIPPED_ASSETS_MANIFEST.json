@@ -1,0 +1,46 @@
+{
+  "repo": "darkroomengineering__aniso",
+  "stripped_binaries_count": 3,
+  "stripped_fonts_count": 4,
+  "stripped_bloat_items": 4,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "public/darkroom-move.glb",
+      "ext": ".glb",
+      "size_kb": 315.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "public/bust.glb",
+      "ext": ".glb",
+      "size_kb": 350.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "public/dragonfly.glb",
+      "ext": ".glb",
+      "size_kb": 875.8,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [
+    {
+      "path": "public/fonts/Non-Natural-Mono-Light/NONNaturalMono-Light.woff2",
+      "size_kb": 26.2
+    },
+    {
+      "path": "public/fonts/Mondwest-Regular/Mondwest-Regular.woff2",
+      "size_kb": 21.7
+    },
+    {
+      "path": "public/fonts/Non-Natural-Grotesk-Bold/NONNaturalGrotesk-Bold.woff2",
+      "size_kb": 20.4
+    },
+    {
+      "path": "public/fonts/Non-Natural-Grotesk-Regular/NONNaturalGrotesk-Regular.woff2",
+      "size_kb": 20.3
+    }
+  ],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

@@ -1,0 +1,1 @@
+A circle pack laid out by a [d3-force](https://github.com/d3/d3-force) simulation. Circles are sized by the `r` scale and pulled toward their category's x position, or toward the centre when grouping is off. For another force layout, see the [beeswarm force example](/example/BeeswarmForce).

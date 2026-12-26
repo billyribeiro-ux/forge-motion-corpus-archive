@@ -1,0 +1,23 @@
+{
+  "name": "AnimateCallbackFn",
+  "source": [
+    [
+      "src/Types.ts",
+      59,
+      12
+    ]
+  ],
+  "kind": "Typealias",
+  "comment": "Typescript type: AnimateCallbackFn represents a callback function for animation. It accepts parameters to keep track of current time, current frame-time, and current space instance.",
+  "constructor": [],
+  "accessors": [],
+  "methods": [],
+  "variables": [],
+  "properties": [],
+  "flags": {},
+  "extends": [],
+  "implements": [],
+  "type_alias": [
+    " Fn(time:number, frameTime:number, currentSpace:Space)"
+  ]
+}

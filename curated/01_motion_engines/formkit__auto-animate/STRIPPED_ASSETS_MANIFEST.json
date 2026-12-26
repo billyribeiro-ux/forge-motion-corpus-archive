@@ -1,0 +1,66 @@
+{
+  "repo": "formkit__auto-animate",
+  "stripped_binaries_count": 1,
+  "stripped_fonts_count": 12,
+  "stripped_bloat_items": 4,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "docs/assets/auto-animate-og.png",
+      "ext": ".png",
+      "size_kb": 582.3,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [
+    {
+      "path": "docs/assets/fonts/silka/silka-regular-webfont.woff2",
+      "size_kb": 25.9
+    },
+    {
+      "path": "docs/assets/fonts/silka/silka-medium-webfont.eot",
+      "size_kb": 78.9
+    },
+    {
+      "path": "docs/assets/fonts/silka/silka-regular-webfont.eot",
+      "size_kb": 29.6
+    },
+    {
+      "path": "docs/assets/fonts/silka/silka-semibold-webfont.woff2",
+      "size_kb": 27.4
+    },
+    {
+      "path": "docs/assets/fonts/silka/silka-semibold-webfont.ttf",
+      "size_kb": 79.4
+    },
+    {
+      "path": "docs/assets/fonts/silka/silka-medium-webfont.ttf",
+      "size_kb": 78.6
+    },
+    {
+      "path": "docs/assets/fonts/silka/silka-semibold-webfont.eot",
+      "size_kb": 31.5
+    },
+    {
+      "path": "docs/assets/fonts/silka/silka-regular-webfont.ttf",
+      "size_kb": 77.7
+    },
+    {
+      "path": "docs/assets/fonts/silka/silka-medium-webfont.woff2",
+      "size_kb": 27.2
+    },
+    {
+      "path": "docs/assets/fonts/silka/silka-regular-webfont.woff",
+      "size_kb": 37.0
+    },
+    {
+      "path": "docs/assets/fonts/silka/silka-semibold-webfont.woff",
+      "size_kb": 38.7
+    },
+    {
+      "path": "docs/assets/fonts/silka/silka-medium-webfont.woff",
+      "size_kb": 38.2
+    }
+  ],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

@@ -1,0 +1,101 @@
+{
+  "repo": "isaac-mason__crashcat",
+  "stripped_binaries_count": 15,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 3,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "website/assets.blend",
+      "ext": ".blend",
+      "size_kb": 2256.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "website/public/assets.glb",
+      "ext": ".glb",
+      "size_kb": 479.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/public/screenshots/example-cluster.png",
+      "ext": ".png",
+      "size_kb": 666.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/public/screenshots/example-cube-heap.png",
+      "ext": ".png",
+      "size_kb": 294.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/public/screenshots/example-ccd.png",
+      "ext": ".png",
+      "size_kb": 299.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/public/screenshots/example-voxel-triangle-mesh.png",
+      "ext": ".png",
+      "size_kb": 776.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/public/screenshots/example-pointer-ray.png",
+      "ext": ".png",
+      "size_kb": 396.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/public/screenshots/example-voxel-custom-shape.png",
+      "ext": ".png",
+      "size_kb": 809.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/public/screenshots/example-cast-ray.png",
+      "ext": ".png",
+      "size_kb": 386.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/public/models/track.blend",
+      "ext": ".blend",
+      "size_kb": 7840.7,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "examples/public/models/low_poly_environment_jungle_scene.glb",
+      "ext": ".glb",
+      "size_kb": 7889.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/public/models/suzi.glb",
+      "ext": ".glb",
+      "size_kb": 346.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/public/models/maxwell.glb",
+      "ext": ".glb",
+      "size_kb": 280.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/public/models/cat.gltf",
+      "ext": ".gltf",
+      "size_kb": 347.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/public/models/track.glb",
+      "ext": ".glb",
+      "size_kb": 5960.3,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

@@ -1,0 +1,45 @@
+{
+  "extends": "./tsconfig.base.json",
+  "files": [],
+  "references": [
+    {
+      "path": "./packages/browser-tests"
+    },
+    {
+      "path": "./packages/sigma"
+    },
+    {
+      "path": "./packages/layer-leaflet"
+    },
+    {
+      "path": "./packages/layer-maplibre"
+    },
+    {
+      "path": "./packages/layer-webgl"
+    },
+    {
+      "path": "./packages/layout-fa2-gpu"
+    },
+    {
+      "path": "./packages/node-border"
+    },
+    {
+      "path": "./packages/node-image"
+    },
+    {
+      "path": "./packages/node-piechart"
+    },
+    {
+      "path": "./packages/utils"
+    },
+    {
+      "path": "./packages/export-image"
+    }
+  ],
+  "watchOptions": {
+    "excludeDirectories": ["**/node_modules"]
+  },
+  "compilerOptions": {
+    "noFallthroughCasesInSwitch": false
+  }
+}

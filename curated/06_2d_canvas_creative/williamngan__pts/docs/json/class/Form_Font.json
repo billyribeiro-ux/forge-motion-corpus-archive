@@ -1,0 +1,207 @@
+{
+  "name": "Font",
+  "source": [
+    [
+      "src/Form.ts",
+      267,
+      13
+    ]
+  ],
+  "kind": "Class",
+  "comment": "Font class lets you create a specific font style with properties for its size and style. A font instance can be passed as parameter to set a form's font. For example, see [`CanvasForm.font`](#link).",
+  "constructor": [
+    {
+      "name": "constructor",
+      "source": [
+        [
+          "src/Form.ts",
+          283,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create a font style.",
+          "returns": "Font",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "size",
+              "comment": "font size. Defaults is 12px.",
+              "type": "number",
+              "default": "12"
+            },
+            {
+              "name": "face",
+              "comment": "Optional font-family, use css-like string such as \"Helvetica\" or \"Helvetica, sans-serif\". Default is \"sans-serif\".",
+              "type": "string",
+              "default": "\"sans-serif\""
+            },
+            {
+              "name": "weight",
+              "comment": "Optional font weight such as \"bold\". Default is \"\" (none).",
+              "type": "string",
+              "default": "\"\""
+            },
+            {
+              "name": "style",
+              "comment": "Optional font style such as \"italic\". Default is \"\" (none).",
+              "type": "string",
+              "default": "\"\""
+            },
+            {
+              "name": "lineHeight",
+              "comment": "Optional line height. Default is 1.5.",
+              "type": "number",
+              "default": "1.5"
+            }
+          ],
+          "tags": [
+            {
+              "tag": "example",
+              "text": "`new Font(12, \"Frutiger, sans-serif\", \"bold\", \"underline\", 1.5)`"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "accessors": [
+    {
+      "name": "value",
+      "source": [
+        [
+          "src/Form.ts",
+          300,
+          6
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "comment": "Get a string representing the font style, in css-like string such as \"italic bold 12px/1.5 sans-serif\".",
+      "getter": {
+        "type": "string"
+      },
+      "setter": false
+    }
+  ],
+  "methods": [
+    {
+      "name": "toString",
+      "source": [
+        [
+          "src/Form.ts",
+          309,
+          2
+        ]
+      ],
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Get a string representing the font style, in css-like string such as \"italic bold 12px/1.5 sans-serif\".",
+          "returns": "string",
+          "returns_comment": false,
+          "parameters": [],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "variables": [],
+  "properties": [
+    {
+      "name": "face",
+      "source": [
+        [
+          "src/Form.ts",
+          270,
+          9
+        ]
+      ],
+      "flags": {
+        "isPublic": true
+      },
+      "type": "string",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "lineHeight",
+      "source": [
+        [
+          "src/Form.ts",
+          269,
+          9
+        ]
+      ],
+      "flags": {
+        "isPublic": true
+      },
+      "type": "number",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "size",
+      "source": [
+        [
+          "src/Form.ts",
+          268,
+          9
+        ]
+      ],
+      "flags": {
+        "isPublic": true
+      },
+      "type": "number",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "style",
+      "source": [
+        [
+          "src/Form.ts",
+          271,
+          9
+        ]
+      ],
+      "flags": {
+        "isPublic": true
+      },
+      "type": "string",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "weight",
+      "source": [
+        [
+          "src/Form.ts",
+          272,
+          9
+        ]
+      ],
+      "flags": {
+        "isPublic": true
+      },
+      "type": "string",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    }
+  ],
+  "flags": {},
+  "extends": [],
+  "implements": []
+}

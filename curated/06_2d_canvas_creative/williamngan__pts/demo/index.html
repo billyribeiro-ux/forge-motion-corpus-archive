@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Pts.js Demos</title>
+
+    <meta charset="UTF-8" />
+    <script type="text/javascript" src="../dist/pts.min.js"></script>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1"
+    />
+    <meta
+      name="description"
+      content="Interactive demos of Pts. Pts is a javascript library that enables you to compose and visualize points in spaces."
+    />
+
+    <meta name="thumbnail" content="https://ptsjs.org/assets/thumbnail.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Pts.js" />
+    <meta
+      property="og:description"
+      content="Pts is a javascript library for visualization and creative-coding."
+    />
+    <meta
+      property="og:image"
+      content="https://ptsjs.org/assets/card_thumbnail.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:creator" content="@williamngan" />
+
+    <link href="/demo/css/style.css" rel="stylesheet" type="text/css" />
+    <script>
+      function validDemoName(value) {
+        return (
+          typeof value === "string" &&
+          value.length <= 50 &&
+          /^[a-zA-Z0-9_]+\.[a-zA-Z0-9_]+$/.test(value)
+        );
+      }
+
+      function showDemoError(message) {
+        var hint = document.querySelector("#hint");
+        var desc = document.querySelector("#description");
+        hint.textContent = message;
+        hint.classList.add("error");
+        desc.textContent = ": " + message;
+      }
+
+      var params = new URLSearchParams(window.location.search);
+      var requested = params.get("name");
+      var qfile = requested;
+      var loadError = "";
+      var src = null;
+
+      if (!requested) {
+        qfile = "circle.intersectCircle2D";
+        params.set("name", qfile);
+        window.history.replaceState(
+          null,
+          "",
+          window.location.pathname + "?" + params + window.location.hash,
+        );
+      } else if (!validDemoName(requested)) {
+        qfile = "";
+        loadError = "Invalid demo name.";
+      }
+
+      if (qfile) {
+        src = document.createElement("script");
+        src.id = "src";
+        src.src = "../demo/" + qfile + ".js";
+
+        var link = document.createElement("a");
+        var editUrl = new URL("edit/", src.src);
+        editUrl.searchParams.set("name", qfile);
+        link.className = "source-code";
+        link.href = editUrl.href;
+        link.textContent = "► view/edit code";
+
+        src.onload = function () {
+          var hint = document.querySelector("#hint");
+          hint.replaceChildren(link);
+          hint.classList.remove("error");
+
+          if (window.demoDescription) {
+            document.querySelector("#description").textContent =
+              ": " + window.demoDescription;
+          }
+        };
+
+        src.onerror = function () {
+          showDemoError("Could not load demo “" + qfile + "”.");
+        };
+      }
+    </script>
+  </head>
+  <body>
+    <div id="header">
+      <div id="pts">
+        <a href="../">Pts<span>.</span></a
+        >demos
+      </div>
+      <div id="topmenu">
+        <a href="../demo/index.html">demos</a>
+        <a href="../guide/Get-started-0100.html">guides</a>
+        <a href="../docs/">docs</a>
+        <a href="https://github.com/williamngan/pts">github</a>
+      </div>
+    </div>
+
+    <div id="board">
+      <div id="pt"></div>
+    </div>
+
+    <div id="page">
+      <h1><strong>Demo</strong><span id="description"></span></h1>
+
+      <div id="cover">
+        <!-- <p class="section">core demos</p>
+        <p class="section">&nbsp;</p> -->
+
+        <a class="demo" href="?name=pts.quickStart">
+          <span>Pts.</span><strong>quickStart</strong>
+        </a>
+        <a class="demo" href="?name=canvasspace.action">
+          <span>CanvasSpace.</span><strong>action</strong>
+        </a>
+        <a class="demo" href="?name=canvasspace.resize">
+          <span>CanvasSpace.</span><strong>resize</strong>
+        </a>
+        <a class="demo" href="?name=canvasform.textBox">
+          <span>CanvasForm.</span><strong>textBox</strong>
+        </a>
+        <a class="demo" href="?name=canvasform.gradient">
+          <span>CanvasForm.</span><strong>gradient</strong>
+        </a>
+        <a class="demo" href="?name=canvasform.composite">
+          <span>CanvasForm.</span><strong>composite</strong>
+        </a>
+        <a class="demo" href="?name=pt.extends">
+          <span>Pt.</span><strong>extends</strong>
+        </a>
+        <a class="demo" href="?name=pt.unit">
+          <span>Pt.</span><strong>unit</strong>
+        </a>
+        <a class="demo" href="?name=circle.intersectCircle2D">
+          <span>Circle.</span><strong>intersectCircle2D</strong>
+        </a>
+        <a class="demo" href="?name=circle.intersectLine2D">
+          <span>Circle.</span><strong>intersectLine2D</strong>
+        </a>
+        <a class="demo" href="?name=circle.withinBound">
+          <span>Circle.</span><strong>withinBound</strong>
+        </a>
+        <a class="demo" href="?name=color.HSLtoRGB">
+          <span>Color.</span><strong>HSLtoRGB</strong>
+        </a>
+        <a class="demo" href="?name=color.LABtoRGB">
+          <span>Color.</span><strong>LABtoRGB</strong>
+        </a>
+        <a class="demo" href="?name=curve.bezier">
+          <span>Curve.</span><strong>bezier</strong>
+        </a>
+        <a class="demo" href="?name=curve.cardinal">
+          <span>Curve.</span><strong>cardinal</strong>
+        </a>
+        <a class="demo" href="?name=curve.bspline">
+          <span>Curve.</span><strong>bspline</strong>
+        </a>
+        <a class="demo" href="?name=geom.interpolate">
+          <span>Geom.</span><strong>interpolate</strong>
+        </a>
+        <a class="demo" href="?name=geom.perpendicular">
+          <span>Geom.</span><strong>perpendicular</strong>
+        </a>
+        <a class="demo" href="?name=line.collinear">
+          <span>Line.</span><strong>collinear</strong>
+        </a>
+        <a class="demo" href="?name=line.perpendicularFromPt">
+          <span>Line.</span><strong>perpendicularFromPt</strong>
+        </a>
+        <a class="demo" href="?name=line.intersectLine2D">
+          <span>Line.</span><strong>intersectLine2D</strong>
+        </a>
+        <a class="demo" href="?name=polygon.convexHull">
+          <span>Polygon.</span><strong>convexHull</strong>
+        </a>
+        <a class="demo" href="?name=polygon.koch">
+          <span>Polygon.</span><strong>koch</strong>
+        </a>
+        <a class="demo" href="?name=path.crop">
+          <span>Path.</span><strong>crop</strong>
+        </a>
+        <a class="demo" href="?name=triangle.incircle">
+          <span>Triangle.</span><strong>incircle</strong>
+        </a>
+        <a class="demo" href="?name=shaping.linear">
+          <span>Shaping.</span><strong>linear</strong>
+        </a>
+        <a class="demo" href="?name=create.gridcells">
+          <span>Create.</span><strong>gridCells</strong>
+        </a>
+        <a class="demo" href="?name=create.noisePts">
+          <span>Create.</span><strong>noisePts</strong>
+        </a>
+        <a class="demo" href="?name=create.delaunay">
+          <span>Create.</span><strong>delaunay</strong>
+        </a>
+        <a class="demo" href="?name=create.flock">
+          <span>Create.</span><strong>flock</strong>
+        </a>
+        <a class="demo" href="?name=create.sampling">
+          <span>Create.</span><strong>sampling</strong>
+        </a>
+        <a class="demo" href="?name=physics.particles">
+          <span>Physics.</span><strong>particles</strong>
+        </a>
+        <a class="demo" href="?name=physics.shapes">
+          <span>Physics.</span><strong>shapes</strong>
+        </a>
+        <a class="demo" href="?name=sound.analyze">
+          <span>Sound.</span><strong>analyze</strong>
+        </a>
+        <a class="demo" href="?name=sound.timeDomain">
+          <span>Sound.</span><strong>timeDomain</strong>
+        </a>
+        <a class="demo" href="?name=sound.freqDomain">
+          <span>Sound.</span><strong>freqDomain</strong>
+        </a>
+        <a class="demo" href="?name=ui.track">
+          <span>UI.</span><strong>track</strong>
+        </a>
+        <a class="demo" href="?name=img.pixel">
+          <span>Img.</span><strong>pixel</strong>
+        </a>
+        <a class="demo" href="?name=img.pattern">
+          <span>Img.</span><strong>pattern</strong>
+        </a>
+        <a class="demo" href="?name=svgspace.getForm">
+          <span>SVGSpace.</span><strong>getForm</strong>
+        </a>
+
+        <p class="section">&nbsp;</p>
+        <p class="section">Others</p>
+
+        <a
+          class="demo"
+          href="https://github.com/williamngan/pts-starter-kit"
+          target="_blank"
+          rel="noopener"
+        >
+          <span>↗ npm/yarn example</span>
+        </a>
+        <a
+          class="demo"
+          href="https://github.com/williamngan/pts-react-example"
+          target="_blank"
+          rel="noopener"
+        >
+          <span>↗ React example</span>
+        </a>
+      </div>
+      <div id="hint"></div>
+    </div>
+
+    <script type="text/javascript">
+      if (loadError) showDemoError(loadError);
+      if (src) document.body.appendChild(src);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,137 @@
+{
+  "repo": "vasturiano__globe.gl",
+  "stripped_binaries_count": 21,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 3,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "example/day-night-cycle/preview.png",
+      "ext": ".png",
+      "size_kb": 323.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/world-cities/preview.png",
+      "ext": ".png",
+      "size_kb": 489.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/hexed-polygons/preview.png",
+      "ext": ".png",
+      "size_kb": 523.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/world-population/preview.png",
+      "ext": ".png",
+      "size_kb": 417.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/custom-globe-styling/preview.png",
+      "ext": ".png",
+      "size_kb": 676.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/earth-shield/preview.png",
+      "ext": ".png",
+      "size_kb": 486.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/satellites/preview.png",
+      "ext": ".png",
+      "size_kb": 445.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/volcanoes/preview.png",
+      "ext": ".png",
+      "size_kb": 577.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/clouds/preview.png",
+      "ext": ".png",
+      "size_kb": 422.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/clouds/clouds.png",
+      "ext": ".png",
+      "size_kb": 4915.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/volcanoes-heatmap/preview.png",
+      "ext": ".png",
+      "size_kb": 426.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/tiles/preview.png",
+      "ext": ".png",
+      "size_kb": 291.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/random-rings/preview.png",
+      "ext": ".png",
+      "size_kb": 668.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/custom-layer/preview.png",
+      "ext": ".png",
+      "size_kb": 252.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/countries-population/preview.png",
+      "ext": ".png",
+      "size_kb": 262.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/moon-landing-sites/lunar_surface.jpg",
+      "ext": ".jpg",
+      "size_kb": 4503.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/moon-landing-sites/preview.png",
+      "ext": ".png",
+      "size_kb": 497.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/heatmap/preview.png",
+      "ext": ".png",
+      "size_kb": 284.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/airline-routes/preview.png",
+      "ext": ".png",
+      "size_kb": 438.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/population-heatmap/preview.png",
+      "ext": ".png",
+      "size_kb": 552.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/earthquakes/preview.png",
+      "ext": ".png",
+      "size_kb": 317.5,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

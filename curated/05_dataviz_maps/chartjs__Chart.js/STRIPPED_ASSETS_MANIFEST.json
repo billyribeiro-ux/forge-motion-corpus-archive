@@ -1,0 +1,17 @@
+{
+  "repo": "chartjs__Chart.js",
+  "stripped_binaries_count": 1,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 3,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "docs/getting-started/usage-8.png",
+      "ext": ".png",
+      "size_kb": 341.3,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

@@ -1,0 +1,916 @@
+{
+  "repo": "mrdoob__three.js",
+  "stripped_binaries_count": 150,
+  "stripped_fonts_count": 1,
+  "stripped_bloat_items": 4,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "examples/textures/kinect.webm",
+      "ext": ".webm",
+      "size_kb": 3930.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "examples/textures/kandao3.jpg",
+      "ext": ".jpg",
+      "size_kb": 1234.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/uv_grid_opengl.jpg",
+      "ext": ".jpg",
+      "size_kb": 536.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/golfball.jpg",
+      "ext": ".jpg",
+      "size_kb": 484.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/lensdirt.png",
+      "ext": ".png",
+      "size_kb": 489.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/hardwood2_diffuse.jpg",
+      "ext": ".jpg",
+      "size_kb": 404.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/pano.mp4",
+      "ext": ".mp4",
+      "size_kb": 939.9,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "examples/textures/disturb.jpg",
+      "ext": ".jpg",
+      "size_kb": 408.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/memorial.exr",
+      "ext": ".exr",
+      "size_kb": 1110.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/kinect.mp4",
+      "ext": ".mp4",
+      "size_kb": 4002.0,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "examples/textures/memorial.hdr",
+      "ext": ".hdr",
+      "size_kb": 1312.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/MaryOculus.mp4",
+      "ext": ".mp4",
+      "size_kb": 511.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "examples/textures/sintel.mp4",
+      "ext": ".mp4",
+      "size_kb": 3253.9,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "examples/textures/uv_grid_directx.jpg",
+      "ext": ".jpg",
+      "size_kb": 553.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/piz_compressed.exr",
+      "ext": ".exr",
+      "size_kb": 1793.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/pano.webm",
+      "ext": ".webm",
+      "size_kb": 856.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "examples/textures/equirectangular.png",
+      "ext": ".png",
+      "size_kb": 521.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/land_ocean_ice_cloud_2048.jpg",
+      "ext": ".jpg",
+      "size_kb": 579.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/brick_diffuse.jpg",
+      "ext": ".jpg",
+      "size_kb": 1065.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/MaryOculus.webm",
+      "ext": ".webm",
+      "size_kb": 4695.5,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "examples/textures/brick_bump.jpg",
+      "ext": ".jpg",
+      "size_kb": 784.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/2294472375_24a3b8ef46_o.jpg",
+      "ext": ".jpg",
+      "size_kb": 731.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/water/Water_1_M_Normal.jpg",
+      "ext": ".jpg",
+      "size_kb": 396.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/water/Water_2_M_Normal.jpg",
+      "ext": ".jpg",
+      "size_kb": 427.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/ambientcg/Ice002_1K-JPG_Color.jpg",
+      "ext": ".jpg",
+      "size_kb": 1056.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/ambientcg/Ice002_1K-JPG_NormalGL.jpg",
+      "ext": ".jpg",
+      "size_kb": 1247.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/ambientcg/Ice003_1K-JPG_Color.jpg",
+      "ext": ".jpg",
+      "size_kb": 951.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/ambientcg/Ice002_1K-JPG_Roughness.jpg",
+      "ext": ".jpg",
+      "size_kb": 456.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/ambientcg/Ice002_1K-JPG_Displacement.jpg",
+      "ext": ".jpg",
+      "size_kb": 567.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/cube/sun_temple_stripe_stereo.jpg",
+      "ext": ".jpg",
+      "size_kb": 681.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/cube/sun_temple_stripe.jpg",
+      "ext": ".jpg",
+      "size_kb": 1742.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/cube/MilkyWay/dark-s_px.jpg",
+      "ext": ".jpg",
+      "size_kb": 260.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/cube/MilkyWay/dark-s_py.jpg",
+      "ext": ".jpg",
+      "size_kb": 384.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/cube/MilkyWay/dark-s_pz.jpg",
+      "ext": ".jpg",
+      "size_kb": 406.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/cube/MilkyWay/dark-s_nz.jpg",
+      "ext": ".jpg",
+      "size_kb": 363.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/cube/MilkyWay/dark-s_nx.jpg",
+      "ext": ".jpg",
+      "size_kb": 253.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/cube/MilkyWay/dark-s_ny.jpg",
+      "ext": ".jpg",
+      "size_kb": 340.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/cube/Park2/negz.jpg",
+      "ext": ".jpg",
+      "size_kb": 427.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/cube/Park2/negx.jpg",
+      "ext": ".jpg",
+      "size_kb": 527.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/cube/Park2/posy.jpg",
+      "ext": ".jpg",
+      "size_kb": 427.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/cube/Park2/posx.jpg",
+      "ext": ".jpg",
+      "size_kb": 435.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/cube/Park2/posz.jpg",
+      "ext": ".jpg",
+      "size_kb": 378.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/matcaps/040full.exr",
+      "ext": ".exr",
+      "size_kb": 1043.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/lava/lavatile.jpg",
+      "ext": ".jpg",
+      "size_kb": 545.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/terrain/grasslight-big.jpg",
+      "ext": ".jpg",
+      "size_kb": 2534.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/planets/earth_night_4096.jpg",
+      "ext": ".jpg",
+      "size_kb": 260.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/planets/earth_lights_2048.png",
+      "ext": ".png",
+      "size_kb": 400.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/planets/earth_atmos_2048.jpg",
+      "ext": ".jpg",
+      "size_kb": 500.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/planets/earth_bump_roughness_clouds_4096.jpg",
+      "ext": ".jpg",
+      "size_kb": 1473.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/planets/earth_normal_2048.jpg",
+      "ext": ".jpg",
+      "size_kb": 328.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/planets/earth_day_4096.jpg",
+      "ext": ".jpg",
+      "size_kb": 462.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/floors/FloorsCheckerboard_S_Normal.jpg",
+      "ext": ".jpg",
+      "size_kb": 288.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/pbr/Scratched_gold/Scratched_gold_01_1K_Normal.png",
+      "ext": ".png",
+      "size_kb": 1027.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/equirectangular/san_giuseppe_bridge_2k.hdr",
+      "ext": ".hdr",
+      "size_kb": 5864.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/equirectangular/moonless_golf_2k.hdr.jpg",
+      "ext": ".jpg",
+      "size_kb": 468.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/equirectangular/752-hdri-skies-com_1k.hdr",
+      "ext": ".hdr",
+      "size_kb": 1216.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/equirectangular/royal_esplanade_2k.hdr.jpg",
+      "ext": ".jpg",
+      "size_kb": 539.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/equirectangular/venice_sunset_1k.hdr",
+      "ext": ".hdr",
+      "size_kb": 1365.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/equirectangular/blouberg_sunrise_2_1k.hdr",
+      "ext": ".hdr",
+      "size_kb": 1503.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/equirectangular/spruit_sunrise_1k.hdr",
+      "ext": ".hdr",
+      "size_kb": 1465.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/equirectangular/spruit_sunrise_4k.hdr.jpg",
+      "ext": ".jpg",
+      "size_kb": 1744.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/equirectangular/moonless_golf_1k.hdr",
+      "ext": ".hdr",
+      "size_kb": 1633.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/equirectangular/lobe.hdr",
+      "ext": ".hdr",
+      "size_kb": 1624.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/equirectangular/ferndale_studio_04_1k.hdr",
+      "ext": ".hdr",
+      "size_kb": 1527.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/equirectangular/monochrome_studio_02_1k.hdr",
+      "ext": ".hdr",
+      "size_kb": 1525.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/equirectangular/quarry_01_1k.hdr",
+      "ext": ".hdr",
+      "size_kb": 1443.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/equirectangular/pedestrian_overpass_1k.hdr",
+      "ext": ".hdr",
+      "size_kb": 1478.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/textures/equirectangular/spruit_sunrise_2k.hdr.jpg",
+      "ext": ".jpg",
+      "size_kb": 459.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/obj/female02/female02_vertex_colors.obj",
+      "ext": ".obj",
+      "size_kb": 663.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/obj/female02/female02.obj",
+      "ext": ".obj",
+      "size_kb": 577.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/obj/ninja/ninjaHead_Low.obj",
+      "ext": ".obj",
+      "size_kb": 637.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/obj/ninja/normal.png",
+      "ext": ".png",
+      "size_kb": 534.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/obj/walt/WaltHead.obj",
+      "ext": ".obj",
+      "size_kb": 1046.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/obj/cerberus/Cerberus_M.jpg",
+      "ext": ".jpg",
+      "size_kb": 721.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/obj/cerberus/Cerberus_N.jpg",
+      "ext": ".jpg",
+      "size_kb": 1112.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/obj/cerberus/Cerberus.obj",
+      "ext": ".obj",
+      "size_kb": 2575.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/obj/cerberus/Cerberus_A.jpg",
+      "ext": ".jpg",
+      "size_kb": 810.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/obj/cerberus/Cerberus_R.jpg",
+      "ext": ".jpg",
+      "size_kb": 1507.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/obj/cerberus/Cerberus_RM.jpg",
+      "ext": ".jpg",
+      "size_kb": 907.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/obj/male02/male02.obj",
+      "ext": ".obj",
+      "size_kb": 453.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/fbx/stanford-bunny.fbx",
+      "ext": ".fbx",
+      "size_kb": 7878.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/fbx/mixamo.fbx",
+      "ext": ".fbx",
+      "size_kb": 3008.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/fbx/monkey_embedded_texture.fbx",
+      "ext": ".fbx",
+      "size_kb": 312.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/fbx/morph-translation.fbx",
+      "ext": ".fbx",
+      "size_kb": 741.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/fbx/Samba Dancing.fbx",
+      "ext": ".fbx",
+      "size_kb": 3595.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/fbx/Head_69.fbx",
+      "ext": ".fbx",
+      "size_kb": 2033.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/fbx/archer/ArcherRi01.png",
+      "ext": ".png",
+      "size_kb": 327.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/fbx/archer/ArcherRi01.fbx",
+      "ext": ".fbx",
+      "size_kb": 310.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/fbx/warrior/Warrior.fbx",
+      "ext": ".fbx",
+      "size_kb": 2004.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/fbx/warrior/100820_kl_npc_d_512.png",
+      "ext": ".png",
+      "size_kb": 292.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/collada/stormtrooper/Stormtrooper_D.jpg",
+      "ext": ".jpg",
+      "size_kb": 269.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/ShaderBall.glb",
+      "ext": ".glb",
+      "size_kb": 1405.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/ferrari.glb",
+      "ext": ".glb",
+      "size_kb": 1642.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/coffeeMug.glb",
+      "ext": ".glb",
+      "size_kb": 515.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/space_ship_hallway.glb",
+      "ext": ".glb",
+      "size_kb": 2828.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/kira.glb",
+      "ext": ".glb",
+      "size_kb": 960.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/facecap.glb",
+      "ext": ".glb",
+      "size_kb": 325.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/Michelle.glb",
+      "ext": ".glb",
+      "size_kb": 3200.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/coffeemat.glb",
+      "ext": ".glb",
+      "size_kb": 4668.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/CarbonFrameBike.glb",
+      "ext": ".glb",
+      "size_kb": 3315.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/SheenChair.glb",
+      "ext": ".glb",
+      "size_kb": 4293.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/PrimaryIonDrive.glb",
+      "ext": ".glb",
+      "size_kb": 5664.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/DragonAttenuation.glb",
+      "ext": ".glb",
+      "size_kb": 6412.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/dungeon_warkarma.glb",
+      "ext": ".glb",
+      "size_kb": 7803.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/bath_day.glb",
+      "ext": ".glb",
+      "size_kb": 792.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/LittlestTokyo.glb",
+      "ext": ".glb",
+      "size_kb": 4036.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/steampunk_camera.glb",
+      "ext": ".glb",
+      "size_kb": 3853.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/rolex.glb",
+      "ext": ".glb",
+      "size_kb": 1246.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/Xbot.blend",
+      "ext": ".blend",
+      "size_kb": 23534.0,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "examples/models/gltf/Soldier.glb",
+      "ext": ".glb",
+      "size_kb": 2109.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/AnisotropyBarnLamp.glb",
+      "ext": ".glb",
+      "size_kb": 5026.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/DispersionTest.glb",
+      "ext": ".glb",
+      "size_kb": 1350.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/BoomBox.glb",
+      "ext": ".glb",
+      "size_kb": 2215.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/readyplayer.me.glb",
+      "ext": ".glb",
+      "size_kb": 1795.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/Xbot.glb",
+      "ext": ".glb",
+      "size_kb": 2861.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/IridescenceLamp.glb",
+      "ext": ".glb",
+      "size_kb": 5167.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/ShadowmappableMesh.glb",
+      "ext": ".glb",
+      "size_kb": 372.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/venice_mask.glb",
+      "ext": ".glb",
+      "size_kb": 4181.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/tennyson-bust.glb",
+      "ext": ".glb",
+      "size_kb": 451.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/IridescentDishWithOlives.glb",
+      "ext": ".glb",
+      "size_kb": 3999.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/pool.glb",
+      "ext": ".glb",
+      "size_kb": 767.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/nemetona.glb",
+      "ext": ".glb",
+      "size_kb": 3720.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/DamagedHelmet/glTF/Default_normal.jpg",
+      "ext": ".jpg",
+      "size_kb": 505.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/DamagedHelmet/glTF/Default_albedo.jpg",
+      "ext": ".jpg",
+      "size_kb": 913.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/DamagedHelmet/glTF/DamagedHelmet.bin",
+      "ext": ".bin",
+      "size_kb": 545.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/DamagedHelmet/glTF/Default_metalRoughness.jpg",
+      "ext": ".jpg",
+      "size_kb": 1270.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/DamagedHelmet/glTF/Default_AO.jpg",
+      "ext": ".jpg",
+      "size_kb": 353.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/RobotExpressive/RobotExpressive.glb",
+      "ext": ".glb",
+      "size_kb": 453.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/Nefertiti/Nefertiti.glb",
+      "ext": ".glb",
+      "size_kb": 1204.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/AVIFTest/forest_house.glb",
+      "ext": ".glb",
+      "size_kb": 296.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/AnimatedMorphSphere/screenshot/screenshot.gif",
+      "ext": ".gif",
+      "size_kb": 932.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/LeePerrySmith/Infinite-Level_02_Disp_NoSmoothUV-4096.jpg",
+      "ext": ".jpg",
+      "size_kb": 734.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/LeePerrySmith/LeePerrySmith.glb",
+      "ext": ".glb",
+      "size_kb": 395.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/LeePerrySmith/Map-SPEC.jpg",
+      "ext": ".jpg",
+      "size_kb": 666.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/MaterialsVariantsShoe/glTF/MaterialsVariantsShoe.bin",
+      "ext": ".bin",
+      "size_kb": 689.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/MaterialsVariantsShoe/glTF/diffuseStreet.jpg",
+      "ext": ".jpg",
+      "size_kb": 304.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/MaterialsVariantsShoe/glTF/diffuseMidnight.jpg",
+      "ext": ".jpg",
+      "size_kb": 364.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/MaterialsVariantsShoe/glTF/occlusionRougnessMetalness.jpg",
+      "ext": ".jpg",
+      "size_kb": 411.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/MaterialsVariantsShoe/glTF/normal.jpg",
+      "ext": ".jpg",
+      "size_kb": 785.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/models/gltf/MaterialsVariantsShoe/glTF/diffuseBeach.jpg",
+      "ext": ".jpg",
+      "size_kb": 335.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/sounds/358232_j_s_song.ogg",
+      "ext": ".ogg",
+      "size_kb": 1784.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "examples/sounds/Project_Utopia.ogg",
+      "ext": ".ogg",
+      "size_kb": 230.7,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "examples/sounds/ping_pong.mp3",
+      "ext": ".mp3",
+      "size_kb": 2.4,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "examples/sounds/376737_Skullbeatz___Bad_Cat_Maste.mp3",
+      "ext": ".mp3",
+      "size_kb": 5736.8,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "examples/sounds/Project_Utopia.mp3",
+      "ext": ".mp3",
+      "size_kb": 287.6,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "examples/sounds/button-press.ogg",
+      "ext": ".ogg",
+      "size_kb": 5.8,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "examples/sounds/358232_j_s_song.mp3",
+      "ext": ".mp3",
+      "size_kb": 2144.8,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "examples/sounds/376737_Skullbeatz___Bad_Cat_Maste.ogg",
+      "ext": ".ogg",
+      "size_kb": 4546.6,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "examples/sounds/webgpu-audio-processing.mp3",
+      "ext": ".mp3",
+      "size_kb": 26.6,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "examples/sounds/button-release.ogg",
+      "ext": ".ogg",
+      "size_kb": 6.0,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    }
+  ],
+  "stripped_fonts": [
+    {
+      "path": "examples/fonts/ttf/kenpixel.ttf",
+      "size_kb": 17.6
+    }
+  ],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

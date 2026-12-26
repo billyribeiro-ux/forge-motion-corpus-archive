@@ -1,0 +1,42 @@
+{
+  "repo": "juliangarnier__anime",
+  "stripped_binaries_count": 3,
+  "stripped_fonts_count": 3,
+  "stripped_bloat_items": 4,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "assets/images/animejs-v4-logo-animation-dark.gif",
+      "ext": ".gif",
+      "size_kb": 1621.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "assets/images/usage-example-result.gif",
+      "ext": ".gif",
+      "size_kb": 294.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "assets/images/animejs-v4-logo-animation.gif",
+      "ext": ".gif",
+      "size_kb": 1088.4,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [
+    {
+      "path": "tests/assets/Altinn-DINExp.woff2",
+      "size_kb": 17.7
+    },
+    {
+      "path": "examples/assets/fonts/IoskeleyMono-Regular.woff2",
+      "size_kb": 467.2
+    },
+    {
+      "path": "examples/assets/fonts/IoskeleyMono-Bold.woff2",
+      "size_kb": 464.0
+    }
+  ],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

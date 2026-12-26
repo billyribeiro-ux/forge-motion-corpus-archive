@@ -1,0 +1,413 @@
+{
+  "repo": "Tonejs__Tone.js",
+  "stripped_binaries_count": 67,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 3,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "test/audio/name with space.wav",
+      "ext": ".wav",
+      "size_kb": 258.4,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/hh.wav",
+      "ext": ".wav",
+      "size_kb": 72.5,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/short_sine.wav",
+      "ext": ".wav",
+      "size_kb": 17.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/kick.mp3",
+      "ext": ".mp3",
+      "size_kb": 2.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/FWDL.wav",
+      "ext": ".wav",
+      "size_kb": 160.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/sine.wav",
+      "ext": ".wav",
+      "size_kb": 258.4,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/corrupt.wav",
+      "ext": ".wav",
+      "size_kb": 0.0,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/hh.mp3",
+      "ext": ".mp3",
+      "size_kb": 4.9,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/sineStereo.wav",
+      "ext": ".wav",
+      "size_kb": 258.4,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/param/curve_0.wav",
+      "ext": ".wav",
+      "size_kb": 21.6,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/membraneSynth2.wav",
+      "ext": ".wav",
+      "size_kb": 86.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/polySynth.wav",
+      "ext": ".wav",
+      "size_kb": 172.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/amSynth.wav",
+      "ext": ".wav",
+      "size_kb": 51.7,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/ampEnvelope.wav",
+      "ext": ".wav",
+      "size_kb": 86.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/autoFilter.wav",
+      "ext": ".wav",
+      "size_kb": 86.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/synth_basic.wav",
+      "ext": ".wav",
+      "size_kb": 68.9,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/oscillatorNode.wav",
+      "ext": ".wav",
+      "size_kb": 172.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/phaseShiftAllpass.wav",
+      "ext": ".wav",
+      "size_kb": 8.7,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/chorus.wav",
+      "ext": ".wav",
+      "size_kb": 172.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/tremolo.wav",
+      "ext": ".wav",
+      "size_kb": 43.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/bufferSource.wav",
+      "ext": ".wav",
+      "size_kb": 51.7,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/membraneSynth.wav",
+      "ext": ".wav",
+      "size_kb": 51.7,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/noiseSynth.wav",
+      "ext": ".wav",
+      "size_kb": 172.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/onePoleLowpass.wav",
+      "ext": ".wav",
+      "size_kb": 43.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/polySynth2.wav",
+      "ext": ".wav",
+      "size_kb": 172.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/ampEnvelope2.wav",
+      "ext": ".wav",
+      "size_kb": 86.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/pingPongDelay.wav",
+      "ext": ".wav",
+      "size_kb": 344.6,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/fatOscillator.wav",
+      "ext": ".wav",
+      "size_kb": 86.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/ampEnvelope3.wav",
+      "ext": ".wav",
+      "size_kb": 344.6,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/polySynth3.wav",
+      "ext": ".wav",
+      "size_kb": 172.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/stereoWidener.wav",
+      "ext": ".wav",
+      "size_kb": 172.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/fmSynth.wav",
+      "ext": ".wav",
+      "size_kb": 68.9,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/freeverb.wav",
+      "ext": ".wav",
+      "size_kb": 172.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/pluckSynth.wav",
+      "ext": ".wav",
+      "size_kb": 86.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/chebyshev.wav",
+      "ext": ".wav",
+      "size_kb": 86.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/gate.wav",
+      "ext": ".wav",
+      "size_kb": 172.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/oscillator.wav",
+      "ext": ".wav",
+      "size_kb": 43.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/bitCrusher.wav",
+      "ext": ".wav",
+      "size_kb": 43.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/pitchShift.wav",
+      "ext": ".wav",
+      "size_kb": 86.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/playerSyncLoop.wav",
+      "ext": ".wav",
+      "size_kb": 344.6,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/player.wav",
+      "ext": ".wav",
+      "size_kb": 43.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/onePoleHighpass.wav",
+      "ext": ".wav",
+      "size_kb": 43.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/duoSynth.wav",
+      "ext": ".wav",
+      "size_kb": 86.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/phaser.wav",
+      "ext": ".wav",
+      "size_kb": 172.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/pulseOscillator.wav",
+      "ext": ".wav",
+      "size_kb": 25.9,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/phaseShiftAllpass1.wav",
+      "ext": ".wav",
+      "size_kb": 8.7,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/omniOscillator.wav",
+      "ext": ".wav",
+      "size_kb": 43.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/distortion.wav",
+      "ext": ".wav",
+      "size_kb": 43.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/autoPanner.wav",
+      "ext": ".wav",
+      "size_kb": 172.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/noiseSynthRelease.wav",
+      "ext": ".wav",
+      "size_kb": 86.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/metalSynth.wav",
+      "ext": ".wav",
+      "size_kb": 51.7,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/grainPlayer.wav",
+      "ext": ".wav",
+      "size_kb": 51.7,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/pwmOscillator.wav",
+      "ext": ".wav",
+      "size_kb": 25.9,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/vibrato.wav",
+      "ext": ".wav",
+      "size_kb": 86.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/fmOscillator.wav",
+      "ext": ".wav",
+      "size_kb": 17.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/grainPlayer2.wav",
+      "ext": ".wav",
+      "size_kb": 137.9,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/monoSynth.wav",
+      "ext": ".wav",
+      "size_kb": 129.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/synth_melody.wav",
+      "ext": ".wav",
+      "size_kb": 86.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/reverseDelay.wav",
+      "ext": ".wav",
+      "size_kb": 172.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/amOscillator.wav",
+      "ext": ".wav",
+      "size_kb": 86.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/frequencyShifter.wav",
+      "ext": ".wav",
+      "size_kb": 43.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/autoWah.wav",
+      "ext": ".wav",
+      "size_kb": 129.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/jcReverb.wav",
+      "ext": ".wav",
+      "size_kb": 172.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/sampler.wav",
+      "ext": ".wav",
+      "size_kb": 172.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/noise.wav",
+      "ext": ".wav",
+      "size_kb": 51.7,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/feedbackDelay.wav",
+      "ext": ".wav",
+      "size_kb": 86.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "test/audio/compare/pluckSynth2.wav",
+      "ext": ".wav",
+      "size_kb": 86.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

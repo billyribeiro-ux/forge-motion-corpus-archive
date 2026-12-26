@@ -1,0 +1,31 @@
+{
+  "repo": "cytoscape__cytoscape.js",
+  "stripped_binaries_count": 0,
+  "stripped_fonts_count": 5,
+  "stripped_bloat_items": 6,
+  "redacted_files": [],
+  "stripped_binaries": [],
+  "stripped_fonts": [
+    {
+      "path": "documentation/font/FontAwesome.otf",
+      "size_kb": 122.1
+    },
+    {
+      "path": "documentation/font/fontawesome-webfont.woff2",
+      "size_kb": 70.2
+    },
+    {
+      "path": "documentation/font/fontawesome-webfont.ttf",
+      "size_kb": 149.2
+    },
+    {
+      "path": "documentation/font/fontawesome-webfont.woff",
+      "size_kb": 88.3
+    },
+    {
+      "path": "documentation/font/fontawesome-webfont.eot",
+      "size_kb": 74.7
+    }
+  ],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

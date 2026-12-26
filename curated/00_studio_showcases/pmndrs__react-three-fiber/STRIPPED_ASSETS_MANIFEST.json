@@ -1,0 +1,29 @@
+{
+  "repo": "pmndrs__react-three-fiber",
+  "stripped_binaries_count": 3,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 5,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "example/public/Stork.glb",
+      "ext": ".glb",
+      "size_kb": 302.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "example/public/Parrot.glb",
+      "ext": ".glb",
+      "size_kb": 325.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/basic-app.gif",
+      "ext": ".gif",
+      "size_kb": 312.2,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

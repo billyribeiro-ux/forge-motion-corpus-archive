@@ -1,0 +1,129 @@
+{
+  "Canvas": [
+    "CanvasForm",
+    "CanvasSpace"
+  ],
+  "Color": [
+    "Color"
+  ],
+  "Create": [
+    "Boid",
+    "Create",
+    "Delaunay",
+    "Flock",
+    "Noise",
+    "PoissonDisk"
+  ],
+  "Dom": [
+    "DOMSpace",
+    "HTMLForm",
+    "HTMLSpace"
+  ],
+  "Form": [
+    "Font",
+    "Form",
+    "VisualForm"
+  ],
+  "Image": [
+    "Img",
+    "ImgOptions"
+  ],
+  "LinearAlgebra": [
+    "Mat",
+    "Vec"
+  ],
+  "Num": [
+    "Geom",
+    "Num",
+    "Range",
+    "Shaping"
+  ],
+  "Op": [
+    "Circle",
+    "Curve",
+    "Line",
+    "Path",
+    "Polygon",
+    "Rectangle",
+    "Triangle"
+  ],
+  "Physics": [
+    "Body",
+    "Particle",
+    "World"
+  ],
+  "Play": [
+    "Sound",
+    "Tempo"
+  ],
+  "Pt": [
+    "Bound",
+    "Group",
+    "Pt"
+  ],
+  "Space": [
+    "MultiTouchSpace",
+    "Space"
+  ],
+  "Svg": [
+    "SVGContext2D",
+    "SVGForm",
+    "SVGSpace"
+  ],
+  "Typography": [
+    "Typography"
+  ],
+  "UI": [
+    "UI",
+    "UIButton",
+    "UIDragger",
+    "UIPointerAction",
+    "UIShapeTest",
+    "UIPointerActions",
+    "UIShape"
+  ],
+  "Util": [
+    "Util",
+    "Const"
+  ],
+  "uheprng": [
+    "default"
+  ],
+  "Types": [
+    "IPlayer",
+    "IPt",
+    "ISpacePlayers",
+    "ITimer",
+    "MultiTouchElement",
+    "AnimateCallbackFn",
+    "CanvasPatternRepetition",
+    "CanvasSpaceOptions",
+    "ColorType",
+    "DefaultFormStyle",
+    "DelaunayMesh",
+    "DelaunayShape",
+    "DOMFormContext",
+    "FlockBoundary",
+    "FlockOptions",
+    "GroupLike",
+    "IntersectContext",
+    "ISoundAnalyzer",
+    "ITempoListener",
+    "ITempoProgressFn",
+    "ITempoResponses",
+    "ITempoStartFn",
+    "PoissonDiskOptions",
+    "PolygonLike",
+    "PtIterable",
+    "PtLike",
+    "PtLikeIterable",
+    "RenderingContext2D",
+    "SoundType",
+    "TextMeasure",
+    "TextVerticalAlign",
+    "TouchPointsKey",
+    "UIActionEvent",
+    "UIHandler",
+    "WarningType"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "repo": "gre__gl-react",
+  "stripped_binaries_count": 3,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 4,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "packages/cookbook-expo/assets/icon.png",
+      "ext": ".png",
+      "size_kb": 384.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/cookbook-expo-camera/assets/icon.png",
+      "ext": ".png",
+      "size_kb": 384.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/cookbook/public/assets/video.mp4",
+      "ext": ".mp4",
+      "size_kb": 6877.0,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

@@ -1,0 +1,17 @@
+{
+  "repo": "pmndrs__cannon-es",
+  "stripped_binaries_count": 1,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 4,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "examples/images/sunflower.jpg",
+      "ext": ".jpg",
+      "size_kb": 251.9,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

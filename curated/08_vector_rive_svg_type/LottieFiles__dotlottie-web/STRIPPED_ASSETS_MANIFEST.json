@@ -1,0 +1,54 @@
+{
+  "repo": "LottieFiles__dotlottie-web",
+  "stripped_binaries_count": 5,
+  "stripped_fonts_count": 3,
+  "stripped_bloat_items": 4,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "examples/web-node/demo.gif",
+      "ext": ".gif",
+      "size_kb": 511.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "assets/4.gif",
+      "ext": ".gif",
+      "size_kb": 364.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "assets/2.gif",
+      "ext": ".gif",
+      "size_kb": 531.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "assets/3.gif",
+      "ext": ".gif",
+      "size_kb": 841.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "assets/1.gif",
+      "ext": ".gif",
+      "size_kb": 295.2,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [
+    {
+      "path": "fixtures/fonts/Type-Tones - Arboria-Black.woff",
+      "size_kb": 36.6
+    },
+    {
+      "path": "fixtures/fonts/Type-Tones - Arboria-Bold.woff",
+      "size_kb": 37.1
+    },
+    {
+      "path": "fixtures/fonts/Impact.ttf",
+      "size_kb": 135.2
+    }
+  ],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

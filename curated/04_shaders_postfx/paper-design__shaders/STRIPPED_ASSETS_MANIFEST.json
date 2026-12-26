@@ -1,0 +1,23 @@
+{
+  "repo": "paper-design__shaders",
+  "stripped_binaries_count": 2,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 3,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "docs/public/images/image-filters/test.png",
+      "ext": ".png",
+      "size_kb": 648.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/public/images/image-filters/001.webp",
+      "ext": ".webp",
+      "size_kb": 263.9,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "OmarShehata__webgl-outlines",
+  "stripped_binaries_count": 2,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 5,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "threejs/public/terrain.glb",
+      "ext": ".glb",
+      "size_kb": 1416.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "threejs/public/Tugboat.glb",
+      "ext": ".glb",
+      "size_kb": 3160.4,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

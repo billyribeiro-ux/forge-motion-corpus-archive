@@ -1,0 +1,24 @@
+{
+  "name": "GroupLike",
+  "source": [
+    [
+      "src/Types.ts",
+      25,
+      12
+    ]
+  ],
+  "kind": "Typealias",
+  "comment": "Typescript type: GroupLike represents an array of Pt instances. It be a Group instance or an array of Pt. Unlike `PtIterable`, this type only allows arrays but not iterables.",
+  "constructor": [],
+  "accessors": [],
+  "methods": [],
+  "variables": [],
+  "properties": [],
+  "flags": {},
+  "extends": [],
+  "implements": [],
+  "type_alias": [
+    "Group",
+    "Pt[]"
+  ]
+}

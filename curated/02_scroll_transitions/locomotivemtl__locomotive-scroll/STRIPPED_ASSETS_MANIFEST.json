@@ -1,0 +1,31 @@
+{
+  "repo": "locomotivemtl__locomotive-scroll",
+  "stripped_binaries_count": 0,
+  "stripped_fonts_count": 5,
+  "stripped_bloat_items": 5,
+  "redacted_files": [],
+  "stripped_binaries": [],
+  "stripped_fonts": [
+    {
+      "path": "packages/landing/assets/static/fonts/HelveticaNowDisplay-Medium.woff2",
+      "size_kb": 48.8
+    },
+    {
+      "path": "packages/landing/assets/static/fonts/HelveticaNowDisplay-Regular.woff2",
+      "size_kb": 45.6
+    },
+    {
+      "path": "packages/landing/assets/static/fonts/PPLocomotiveNew-Light.woff2",
+      "size_kb": 65.9
+    },
+    {
+      "path": "packages/docs/static/fonts/HelveticaNowDisplay-Regular.woff2",
+      "size_kb": 40.7
+    },
+    {
+      "path": "packages/docs/static/fonts/PPLocomotiveNew-Light.woff2",
+      "size_kb": 65.7
+    }
+  ],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

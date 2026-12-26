@@ -1,0 +1,124 @@
+{
+  "repo": "rive-app__rive-wasm",
+  "stripped_binaries_count": 18,
+  "stripped_fonts_count": 1,
+  "stripped_bloat_items": 5,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "js/examples/_frameworks/neostream-events/public/audio/Wind.wav",
+      "ext": ".wav",
+      "size_kb": 495.6,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "js/examples/_frameworks/neostream-events/public/audio/KarateDodge.wav",
+      "ext": ".wav",
+      "size_kb": 157.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "js/examples/_frameworks/neostream-events/public/audio/Jumping1.wav",
+      "ext": ".wav",
+      "size_kb": 670.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "js/examples/_frameworks/neostream-events/public/audio/punch1.wav",
+      "ext": ".wav",
+      "size_kb": 342.5,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "js/examples/_frameworks/neostream-events/public/audio/FlameIntro.wav",
+      "ext": ".wav",
+      "size_kb": 2523.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "js/examples/_frameworks/neostream-events/public/audio/FireBall.wav",
+      "ext": ".wav",
+      "size_kb": 1477.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "js/examples/_frameworks/neostream-events/public/audio/BodyFallMat.wav",
+      "ext": ".wav",
+      "size_kb": 335.9,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "js/examples/_frameworks/neostream-events/public/audio/punch2.wav",
+      "ext": ".wav",
+      "size_kb": 398.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "js/examples/_frameworks/neostream-events/public/audio/punch3.wav",
+      "ext": ".wav",
+      "size_kb": 203.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "js/examples/_frameworks/neostream-events/public/audio/BodyFallWoodFloor.wav",
+      "ext": ".wav",
+      "size_kb": 483.7,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "js/examples/_frameworks/neostream-events/public/audio/punch4.wav",
+      "ext": ".wav",
+      "size_kb": 315.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "js/examples/_frameworks/neostream-events/public/audio/BodyFallCement.wav",
+      "ext": ".wav",
+      "size_kb": 284.9,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "js/examples/_frameworks/neostream-events/public/audio/BodyFall.wav",
+      "ext": ".wav",
+      "size_kb": 348.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "js/examples/_frameworks/out_of_band_example/assets/racket1-59343.wav",
+      "ext": ".wav",
+      "size_kb": 100.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "js/examples/_frameworks/out_of_band_example/assets/racket2-59344.wav",
+      "ext": ".wav",
+      "size_kb": 100.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "js/examples/_frameworks/out_of_band_example/assets/table-59328.wav",
+      "ext": ".wav",
+      "size_kb": 23.5,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "js/examples/_frameworks/spotify-player-app/src/lib/images/svelte-welcome.png",
+      "ext": ".png",
+      "size_kb": 352.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "assets/readme-code-sandbox.png",
+      "ext": ".png",
+      "size_kb": 274.5,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [
+    {
+      "path": "js/examples/_frameworks/vite_canvas_centered/NotoSansArabic-VariableFont_wdth,wght.ttf",
+      "size_kb": 823.2
+    }
+  ],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

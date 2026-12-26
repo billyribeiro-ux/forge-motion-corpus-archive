@@ -1,0 +1,119 @@
+{
+  "repo": "pmndrs__drei",
+  "stripped_binaries_count": 18,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 3,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": ".storybook/public/normal_floor.jpeg",
+      "ext": ".jpeg",
+      "size_kb": 1195.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": ".storybook/public/archer.glb",
+      "ext": ".glb",
+      "size_kb": 423.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": ".storybook/public/ybot.glb",
+      "ext": ".glb",
+      "size_kb": 2411.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": ".storybook/public/LittlestTokyo.glb",
+      "ext": ".glb",
+      "size_kb": 4036.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": ".storybook/public/roughness_floor.jpeg",
+      "ext": ".jpeg",
+      "size_kb": 532.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": ".storybook/public/cerberus.obj",
+      "ext": ".obj",
+      "size_kb": 2575.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": ".storybook/public/cyclops.png",
+      "ext": ".png",
+      "size_kb": 1833.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": ".storybook/public/gelatinous_cube.glb",
+      "ext": ".glb",
+      "size_kb": 649.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": ".storybook/public/textures/grassy_cobble/grassy_cobblestone_ao_2k.jpg",
+      "ext": ".jpg",
+      "size_kb": 497.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": ".storybook/public/textures/grassy_cobble/grassy_cobblestone_diff_2k.jpg",
+      "ext": ".jpg",
+      "size_kb": 340.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": ".storybook/public/textures/grassy_cobble/grassy_cobblestone_nor_gl_2k.jpg",
+      "ext": ".jpg",
+      "size_kb": 547.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": ".storybook/public/images/living-room-2.jpg",
+      "ext": ".jpg",
+      "size_kb": 961.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": ".storybook/public/images/living-room-1.jpg",
+      "ext": ".jpg",
+      "size_kb": 960.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": ".storybook/public/images/sintel-cover.jpg",
+      "ext": ".jpg",
+      "size_kb": 273.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": ".storybook/public/sounds/4.mp3",
+      "ext": ".mp3",
+      "size_kb": 354.7,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": ".storybook/public/sounds/1.mp3",
+      "ext": ".mp3",
+      "size_kb": 498.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": ".storybook/public/sounds/2.mp3",
+      "ext": ".mp3",
+      "size_kb": 398.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": ".storybook/public/sounds/3.mp3",
+      "ext": ".mp3",
+      "size_kb": 650.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

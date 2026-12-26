@@ -1,0 +1,195 @@
+{
+  "repo": "opentypejs__opentype.js",
+  "stripped_binaries_count": 0,
+  "stripped_fonts_count": 46,
+  "stripped_bloat_items": 3,
+  "redacted_files": [],
+  "stripped_binaries": [],
+  "stripped_fonts": [
+    {
+      "path": "test/fonts/HintingMutualRecursion.ttf",
+      "size_kb": 0.7
+    },
+    {
+      "path": "test/fonts/TestSVGmultiGlyphs.otf",
+      "size_kb": 10.6
+    },
+    {
+      "path": "test/fonts/source-gen.otf",
+      "size_kb": 203.0
+    },
+    {
+      "path": "test/fonts/TestGVAR-Composite-0.ttf",
+      "size_kb": 3.5
+    },
+    {
+      "path": "test/fonts/OpenMojiCOLRv0-subset.otf",
+      "size_kb": 386.2
+    },
+    {
+      "path": "test/fonts/TestItalicSwitch.ttf",
+      "size_kb": 103.6
+    },
+    {
+      "path": "test/fonts/TestCMAPMacTurkish.ttf",
+      "size_kb": 19.2
+    },
+    {
+      "path": "test/fonts/TestCMAP14.otf",
+      "size_kb": 1.6
+    },
+    {
+      "path": "test/fonts/Scheherazade-Bold.ttf",
+      "size_kb": 534.9
+    },
+    {
+      "path": "test/fonts/circular-composite.ttf",
+      "size_kb": 0.7
+    },
+    {
+      "path": "test/fonts/TestHVARTwo.ttf",
+      "size_kb": 3.9
+    },
+    {
+      "path": "test/fonts/TestCVARGVARTwo.ttf",
+      "size_kb": 12.0
+    },
+    {
+      "path": "test/fonts/TestGVAR-Composite-Missing.ttf",
+      "size_kb": 3.4
+    },
+    {
+      "path": "test/fonts/TestSVGgradientTransform.otf",
+      "size_kb": 47.2
+    },
+    {
+      "path": "test/fonts/HintingRecursiveCALL.ttf",
+      "size_kb": 0.7
+    },
+    {
+      "path": "test/fonts/NotoSansThai-Medium-Testing-v1.ttf",
+      "size_kb": 48.7
+    },
+    {
+      "path": "test/fonts/SourceSansPro-Regular.otf",
+      "size_kb": 124.5
+    },
+    {
+      "path": "test/fonts/HintingJMPRLoop.ttf",
+      "size_kb": 0.7
+    },
+    {
+      "path": "test/fonts/Jomhuria-Regular.ttf",
+      "size_kb": 167.2
+    },
+    {
+      "path": "test/fonts/TestCMAP13.ttf",
+      "size_kb": 7.9
+    },
+    {
+      "path": "test/fonts/AbrilFatface-Regular.otf",
+      "size_kb": 51.0
+    },
+    {
+      "path": "test/fonts/TestGVAROne.ttf",
+      "size_kb": 14.0
+    },
+    {
+      "path": "test/fonts/noto-emoji.ttf",
+      "size_kb": 848.3
+    },
+    {
+      "path": "test/fonts/Changa-Regular.ttf",
+      "size_kb": 144.4
+    },
+    {
+      "path": "test/fonts/FDArrayTest257.otf",
+      "size_kb": 141.8
+    },
+    {
+      "path": "test/fonts/sub5.ttf",
+      "size_kb": 7.5
+    },
+    {
+      "path": "test/fonts/FiraSansOT-Medium.otf",
+      "size_kb": 110.4
+    },
+    {
+      "path": "test/fonts/TestAVAR.ttf",
+      "size_kb": 1.6
+    },
+    {
+      "path": "test/fonts/badfont.otf",
+      "size_kb": 0.0
+    },
+    {
+      "path": "test/fonts/TestHVAROne.otf",
+      "size_kb": 3.9
+    },
+    {
+      "path": "test/fonts/TestGVARTwo.ttf",
+      "size_kb": 15.3
+    },
+    {
+      "path": "test/fonts/CFFRecursionTest.otf",
+      "size_kb": 0.6
+    },
+    {
+      "path": "test/fonts/TestGVARThree.ttf",
+      "size_kb": 14.0
+    },
+    {
+      "path": "test/fonts/Zycon.ttf",
+      "size_kb": 20.5
+    },
+    {
+      "path": "test/fonts/CFF1SingleLinePaintTypeTEST.otf",
+      "size_kb": 2.0
+    },
+    {
+      "path": "test/fonts/FiraSansMedium.woff",
+      "size_kb": 59.1
+    },
+    {
+      "path": "test/fonts/TestGVARFour.ttf",
+      "size_kb": 3.1
+    },
+    {
+      "path": "test/fonts/TestTracking3.ttf",
+      "size_kb": 50.2
+    },
+    {
+      "path": "test/fonts/TestSVGgzip.otf",
+      "size_kb": 3.0
+    },
+    {
+      "path": "test/fonts/Roboto-Black.ttf",
+      "size_kb": 167.5
+    },
+    {
+      "path": "test/fonts/VARTest.ttf",
+      "size_kb": 2.4
+    },
+    {
+      "path": "test/fonts/Changa-VariableFont_wght.ttf",
+      "size_kb": 135.7
+    },
+    {
+      "path": "test/fonts/TestCVARGVAROne.ttf",
+      "size_kb": 12.0
+    },
+    {
+      "path": "test/fonts/Vibur.woff",
+      "size_kb": 52.2
+    },
+    {
+      "path": "test/fonts/TestRVRN-CFF2.otf",
+      "size_kb": 4.8
+    },
+    {
+      "path": "docs/fonts/FiraSansMedium.woff",
+      "size_kb": 59.1
+    }
+  ],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

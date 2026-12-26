@@ -1,0 +1,41 @@
+{
+  "repo": "mhkeller__layercake",
+  "stripped_binaries_count": 5,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 4,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "test/e2e/chart-screenshots.spec.js-snapshots/Snapshot-for-landing-page-galleries-2-chromium-linux.png",
+      "ext": ".png",
+      "size_kb": 273.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/e2e/chart-screenshots.spec.js-snapshots/Snapshot-for-landing-page-galleries-1-chromium-linux.png",
+      "ext": ".png",
+      "size_kb": 398.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/e2e/chart-screenshots.spec.js-snapshots/Snapshot-for-landing-page-galleries-2-chromium-darwin.png",
+      "ext": ".png",
+      "size_kb": 266.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/e2e/chart-screenshots.spec.js-snapshots/Snapshot-for-landing-page-galleries-1-chromium-darwin.png",
+      "ext": ".png",
+      "size_kb": 392.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "static/print-debug.png",
+      "ext": ".png",
+      "size_kb": 383.6,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

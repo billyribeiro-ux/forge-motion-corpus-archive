@@ -1,0 +1,14 @@
+node_modules
+*.tgz
+*.log
+*.swp
+.DS_Store
+.idea
+.vscode
+
+# Vitest browser-mode screenshots (auto-generated, not baselines)
+__screenshots__
+
+# Playwright test artifacts (reports, results)
+test-results
+playwright-report

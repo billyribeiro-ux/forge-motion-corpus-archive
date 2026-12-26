@@ -1,0 +1,221 @@
+{
+  "repo": "jberg__butterchurn",
+  "stripped_binaries_count": 35,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 4,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "preview.png",
+      "ext": ".png",
+      "size_kb": 1243.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/martin---witchcraft-reloaded-54321.png",
+      "ext": ".png",
+      "size_kb": 299.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/yin---191---temporal-singularities-12345.png",
+      "ext": ".png",
+      "size_kb": 385.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/aderrasi---potion-of-spirits-12345.png",
+      "ext": ".png",
+      "size_kb": 651.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/flexi--martin---geiss---dedicated-to-the-sherwin-maxawow-12345.png",
+      "ext": ".png",
+      "size_kb": 1034.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/aderrasi---potion-of-spirits-54321_wasm.png",
+      "ext": ".png",
+      "size_kb": 544.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/martin---castle-in-the-air-54321.png",
+      "ext": ".png",
+      "size_kb": 565.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/-mig-085-12345.png",
+      "ext": ".png",
+      "size_kb": 395.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/yin---191---temporal-singularities-12345_wasm.png",
+      "ext": ".png",
+      "size_kb": 385.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/yin---191---temporal-singularities-54321_wasm.png",
+      "ext": ".png",
+      "size_kb": 387.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/unchained---rewop-12345.png",
+      "ext": ".png",
+      "size_kb": 797.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/aderrasi---potion-of-spirits-12345_wasm.png",
+      "ext": ".png",
+      "size_kb": 544.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/flexi---mindblob-mix-54321.png",
+      "ext": ".png",
+      "size_kb": 611.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/geiss---spiral-artifact-12345.png",
+      "ext": ".png",
+      "size_kb": 565.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/martin---witchcraft-reloaded-54321_wasm.png",
+      "ext": ".png",
+      "size_kb": 304.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/geiss---spiral-artifact-12345_wasm.png",
+      "ext": ".png",
+      "size_kb": 567.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/geiss---spiral-artifact-54321.png",
+      "ext": ".png",
+      "size_kb": 656.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/flexi---mindblob-mix-12345.png",
+      "ext": ".png",
+      "size_kb": 611.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/unchained---rewop-12345_wasm.png",
+      "ext": ".png",
+      "size_kb": 838.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/martin---castle-in-the-air-12345_wasm.png",
+      "ext": ".png",
+      "size_kb": 553.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/flexi--martin---geiss---dedicated-to-the-sherwin-maxawow-54321_wasm.png",
+      "ext": ".png",
+      "size_kb": 1063.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/flexi---mindblob-mix-54321_wasm.png",
+      "ext": ".png",
+      "size_kb": 611.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/-mig-085-12345_wasm.png",
+      "ext": ".png",
+      "size_kb": 395.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/unchained---rewop-54321.png",
+      "ext": ".png",
+      "size_kb": 797.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/-mig-085-54321.png",
+      "ext": ".png",
+      "size_kb": 395.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/martin---castle-in-the-air-12345.png",
+      "ext": ".png",
+      "size_kb": 560.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/flexi---mindblob-mix-12345_wasm.png",
+      "ext": ".png",
+      "size_kb": 611.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/-mig-085-54321_wasm.png",
+      "ext": ".png",
+      "size_kb": 395.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/flexi--martin---geiss---dedicated-to-the-sherwin-maxawow-54321.png",
+      "ext": ".png",
+      "size_kb": 1063.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/martin---castle-in-the-air-54321_wasm.png",
+      "ext": ".png",
+      "size_kb": 571.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/flexi--martin---geiss---dedicated-to-the-sherwin-maxawow-12345_wasm.png",
+      "ext": ".png",
+      "size_kb": 1034.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/unchained---rewop-54321_wasm.png",
+      "ext": ".png",
+      "size_kb": 838.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/aderrasi---potion-of-spirits-54321.png",
+      "ext": ".png",
+      "size_kb": 651.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/yin---191---temporal-singularities-54321.png",
+      "ext": ".png",
+      "size_kb": 387.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/visual/__image_snapshots__/geiss---spiral-artifact-54321_wasm.png",
+      "ext": ".png",
+      "size_kb": 662.9,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

@@ -1,0 +1,35 @@
+{
+  "repo": "martinlaxenaire__curtainsjs",
+  "stripped_binaries_count": 4,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 7,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "documentation/images/promo.gif",
+      "ext": ".gif",
+      "size_kb": 5303.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "documentation/images/curtains-js-mirage-festival-2019.jpg",
+      "ext": ".jpg",
+      "size_kb": 291.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/medias/plane-video-texture-2.mp4",
+      "ext": ".mp4",
+      "size_kb": 4838.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "examples/medias/plane-video-texture-1.mp4",
+      "ext": ".mp4",
+      "size_kb": 4893.6,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

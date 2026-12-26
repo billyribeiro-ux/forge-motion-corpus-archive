@@ -1,0 +1,585 @@
+{
+  "name": "Num",
+  "source": [
+    [
+      "src/Num.ts",
+      18,
+      13
+    ]
+  ],
+  "kind": "Class",
+  "comment": "Num class provides static helper functions for basic numeric operations.",
+  "constructor": [],
+  "accessors": [],
+  "methods": [
+    {
+      "name": "average",
+      "source": [
+        [
+          "src/Num.ts",
+          145,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Average a group of numeric arrays",
+          "returns": "Pt",
+          "returns_comment": "a Pt of averages",
+          "parameters": [
+            {
+              "name": "pts",
+              "comment": "a Group or an Iterable<PtLike>",
+              "type": "PtLikeIterable",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "boundValue",
+      "source": [
+        [
+          "src/Num.ts",
+          62,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Different from [`Num.clamp`](#link) in that the value out-of-bound will be \"looped back\" to the other end.\nEndpoints may be reversed. The lower endpoint is included and the upper is excluded;\nequal endpoints return that endpoint.",
+          "returns": "number",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "val",
+              "comment": "value to bound",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "min",
+              "comment": "min value",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "max",
+              "comment": "max value",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": [
+            {
+              "tag": "example",
+              "text": "`boundValue(361, 0, 360)` will return 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "clamp",
+      "source": [
+        [
+          "src/Num.ts",
+          49,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Clamp values between min and max.",
+          "returns": "number",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "val",
+              "comment": "value to clamp",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "min",
+              "comment": "min value",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "max",
+              "comment": "max value",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "cycle",
+      "source": [
+        [
+          "src/Num.ts",
+          156,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Given a value between 0 to 1, returns a value that cycles between 0 -> 1 -> 0 using the provided shaping method.",
+          "returns": "number",
+          "returns_comment": "a value between 0 to 1",
+          "parameters": [
+            {
+              "name": "t",
+              "comment": "a value between 0 to 1",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "method",
+              "comment": "a shaping method. Default to [`Shaping.sineInOut`](#link).",
+              "type": " Fn(t:number)",
+              "default": "Shaping.sineInOut"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "equals",
+      "source": [
+        [
+          "src/Num.ts",
+          27,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Check if two numbers are equal or almost equal within a threshold.",
+          "returns": "boolean",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "a",
+              "comment": "number a",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "b",
+              "comment": "number b",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "threshold",
+              "comment": "threshold value that specifies the minimum difference within which the two numbers are considered equal",
+              "type": "number",
+              "default": "0.00001"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "lerp",
+      "source": [
+        [
+          "src/Num.ts",
+          39,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Calculate linear interpolation between 2 values.",
+          "returns": "number",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "a",
+              "comment": "start value",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "b",
+              "comment": "end value",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "t",
+              "comment": "an interpolation value, usually between 0 to 1",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "mapToRange",
+      "source": [
+        [
+          "src/Num.ts",
+          172,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Map a value from one range to another.",
+          "returns": "number",
+          "returns_comment": "a remapped value in the second range",
+          "parameters": [
+            {
+              "name": "n",
+              "comment": "a value in the first range",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "currA",
+              "comment": "first endpoint of the input range",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "currB",
+              "comment": "second endpoint of the input range",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "targetA",
+              "comment": "first endpoint of the output range",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "targetB",
+              "comment": "second endpoint of the output range",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "normalizeValue",
+      "source": [
+        [
+          "src/Num.ts",
+          120,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Normalize a value within a range.\nReversed endpoints are reordered from low to high, unlike `mapToRange`, which\npreserves the direction of its source and target ranges.",
+          "returns": "number",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "n",
+              "comment": "the value to normalize",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "a",
+              "comment": "range value 1",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "b",
+              "comment": "range value 1",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "random",
+      "source": [
+        [
+          "src/Num.ts",
+          207,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Return a random number between 0 and 1. If a seed was set via [`Num.seed`](#link),\ndraws come from the seeded generator with 32-bit resolution (exact multiples of 2^-32);\notherwise it uses `Math.random`.",
+          "returns": "number",
+          "returns_comment": "a number between 0 and 1",
+          "parameters": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "randomPt",
+      "source": [
+        [
+          "src/Num.ts",
+          102,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Get a random Pt within the range defined by either 1 or 2 Pt",
+          "returns": "Pt",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "a",
+              "comment": "the range if only one Pt is used, or the start of the range if two Pt were used",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "b",
+              "comment": "optional Pt to define the end of the range",
+              "type": "PtLike",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "randomRange",
+      "source": [
+        [
+          "src/Num.ts",
+          92,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Get a random number within a range.",
+          "returns": "number",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "a",
+              "comment": "range value 1",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "b",
+              "comment": "range value 2",
+              "type": "number",
+              "default": "0"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "seed",
+      "source": [
+        [
+          "src/Num.ts",
+          197,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Seed the pseudorandom generator for reproducible [`Num.random`](#link) sequences.\nThe seed is hashed by its *effective* key: leading/trailing whitespace and embedded\ncontrol characters are stripped first, so seeds differing only in those collide.\nAn empty (or whitespace-only) seed yields a fixed default sequence. This generator\nis deterministic and statistically strong, but not cryptographically secure.",
+          "returns": "void",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "seed",
+              "comment": "seed string",
+              "type": "string",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "sum",
+      "source": [
+        [
+          "src/Num.ts",
+          131,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Sum a group of numeric arrays.",
+          "returns": "Pt",
+          "returns_comment": "a Pt of the dimensional sums",
+          "parameters": [
+            {
+              "name": "pts",
+              "comment": "a Group or an Iterable<PtLike>",
+              "type": "PtLikeIterable",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "within",
+      "source": [
+        [
+          "src/Num.ts",
+          83,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Check if a value is within two other values",
+          "returns": "boolean",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "p",
+              "comment": "value to check",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "a",
+              "comment": "first bounding value",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "b",
+              "comment": "second bounding value",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "variables": [],
+  "properties": [
+    {
+      "name": "generator",
+      "source": [
+        [
+          "src/Num.ts",
+          19,
+          9
+        ]
+      ],
+      "flags": {
+        "isStatic": true
+      },
+      "type": "any",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    }
+  ],
+  "flags": {},
+  "extends": [],
+  "implements": []
+}

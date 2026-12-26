@@ -1,0 +1,122 @@
+{
+  "repo": "pmndrs__uikit",
+  "stripped_binaries_count": 17,
+  "stripped_fonts_count": 2,
+  "stripped_bloat_items": 4,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "docs/getting-started/example-card.png",
+      "ext": ".png",
+      "size_kb": 695.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/getting-started/example-auth.png",
+      "ext": ".png",
+      "size_kb": 298.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/getting-started/banner.jpg",
+      "ext": ".jpg",
+      "size_kb": 634.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/getting-started/example-market.png",
+      "ext": ".png",
+      "size_kb": 2467.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/getting-started/default-overview.jpg",
+      "ext": ".jpg",
+      "size_kb": 274.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/getting-started/example-dashboard.png",
+      "ext": ".png",
+      "size_kb": 378.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/getting-started/basic-example.gif",
+      "ext": ".gif",
+      "size_kb": 521.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/getting-started/example-lucide.png",
+      "ext": ".png",
+      "size_kb": 438.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/uikit/public/example.glb",
+      "ext": ".glb",
+      "size_kb": 8133.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/uikit/public/video.mp4",
+      "ext": ".mp4",
+      "size_kb": 1031.0,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "examples/uikit/public/scene.glb",
+      "ext": ".glb",
+      "size_kb": 20385.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/default/public/example.mp4",
+      "ext": ".mp4",
+      "size_kb": 10252.6,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "examples/dashboard/public/mac-draco.glb",
+      "ext": ".glb",
+      "size_kb": 404.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/market/public/example.mp4",
+      "ext": ".mp4",
+      "size_kb": 10252.6,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "examples/performance/public/img.png",
+      "ext": ".png",
+      "size_kb": 660.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/vanilla/public/example.mp4",
+      "ext": ".mp4",
+      "size_kb": 10252.6,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "examples/vanilla/public/example.glb",
+      "ext": ".glb",
+      "size_kb": 8133.0,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [
+    {
+      "path": "examples/ttf-vanilla/BitcountPropSingle-Regular.ttf",
+      "size_kb": 323.3
+    },
+    {
+      "path": "examples/ttf-react/BitcountPropSingle-Regular.ttf",
+      "size_kb": 323.3
+    }
+  ],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

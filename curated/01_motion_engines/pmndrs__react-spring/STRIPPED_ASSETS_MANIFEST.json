@@ -1,0 +1,95 @@
+{
+  "repo": "pmndrs__react-spring",
+  "stripped_binaries_count": 14,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 2,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "demo/src/sandboxes/card/thumbnail.png",
+      "ext": ".png",
+      "size_kb": 266.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "demo/src/sandboxes/exit-before-enter/thumbnail.png",
+      "ext": ".png",
+      "size_kb": 3193.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "demo/src/sandboxes/image-fade/thumbnail.png",
+      "ext": ".png",
+      "size_kb": 577.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "demo/src/sandboxes/viewpager/thumbnail.png",
+      "ext": ".png",
+      "size_kb": 3348.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "demo/src/sandboxes/cards-stack/thumbnail.png",
+      "ext": ".png",
+      "size_kb": 694.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "demo/src/sandboxes/masonry/thumbnail.png",
+      "ext": ".png",
+      "size_kb": 1548.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "demo/src/sandboxes/flip-card/thumbnail.png",
+      "ext": ".png",
+      "size_kb": 577.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "demo/src/sandboxes/parallax/thumbnail.png",
+      "ext": ".png",
+      "size_kb": 539.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "demo/src/sandboxes/noise/thumbnail.png",
+      "ext": ".png",
+      "size_kb": 1751.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "demo/src/sandboxes/css-gradients/thumbnail.png",
+      "ext": ".png",
+      "size_kb": 2359.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "demo/src/sandboxes/springy-boxes/thumbnail.png",
+      "ext": ".png",
+      "size_kb": 570.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "demo/src/sandboxes/floating-button/thumbnail.png",
+      "ext": ".png",
+      "size_kb": 3141.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "demo/src/sandboxes/floating-button/public/bright-rain.png",
+      "ext": ".png",
+      "size_kb": 4843.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "demo/src/sandboxes/webgl-switch/thumbnail.png",
+      "ext": ".png",
+      "size_kb": 345.1,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

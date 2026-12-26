@@ -1,0 +1,503 @@
+{
+  "repo": "brunosimon__folio-2019",
+  "stripped_binaries_count": 82,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 2,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "resources/3d/model.blend",
+      "ext": ".blend",
+      "size_kb": 21271.7,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "resources/3d/render.blend",
+      "ext": ".blend",
+      "size_kb": 20001.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/models/crossroads/static/base.glb",
+      "ext": ".glb",
+      "size_kb": 616.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "static/sounds/bricks/brick-5.wav",
+      "ext": ".wav",
+      "size_kb": 30.8,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/bricks/brick-4.wav",
+      "ext": ".wav",
+      "size_kb": 26.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/bricks/brick-6.wav",
+      "ext": ".wav",
+      "size_kb": 54.9,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/bricks/brick-7.wav",
+      "ext": ".wav",
+      "size_kb": 76.6,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/bricks/brick-3.wav",
+      "ext": ".wav",
+      "size_kb": 28.8,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/bricks/brick-2.wav",
+      "ext": ".wav",
+      "size_kb": 32.6,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/bricks/brick-1.wav",
+      "ext": ".wav",
+      "size_kb": 41.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/bricks/brick-8.mp3",
+      "ext": ".mp3",
+      "size_kb": 8.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/bricks/brick-4.mp3",
+      "ext": ".mp3",
+      "size_kb": 3.0,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/bricks/brick-5.mp3",
+      "ext": ".mp3",
+      "size_kb": 3.4,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/bricks/brick-7.mp3",
+      "ext": ".mp3",
+      "size_kb": 7.5,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/bricks/brick-6.mp3",
+      "ext": ".mp3",
+      "size_kb": 5.7,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/bricks/brick-2.mp3",
+      "ext": ".mp3",
+      "size_kb": 3.8,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/bricks/brick-3.mp3",
+      "ext": ".mp3",
+      "size_kb": 3.4,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/bricks/brick-1.mp3",
+      "ext": ".mp3",
+      "size_kb": 4.5,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/bricks/brick-8.wav",
+      "ext": ".wav",
+      "size_kb": 86.0,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/ui/area-1.wav",
+      "ext": ".wav",
+      "size_kb": 219.4,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/ui/area-1.mp3",
+      "ext": ".mp3",
+      "size_kb": 19.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/car-hits/car-hit-4.wav",
+      "ext": ".wav",
+      "size_kb": 7.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/car-hits/car-hit-5.wav",
+      "ext": ".wav",
+      "size_kb": 4.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/car-hits/car-hit-2.wav",
+      "ext": ".wav",
+      "size_kb": 26.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/car-hits/car-hit-3.wav",
+      "ext": ".wav",
+      "size_kb": 16.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/car-hits/car-hit-1.wav",
+      "ext": ".wav",
+      "size_kb": 19.7,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/car-hits/car-hit-5.mp3",
+      "ext": ".mp3",
+      "size_kb": 1.7,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/car-hits/car-hit-4.mp3",
+      "ext": ".mp3",
+      "size_kb": 2.5,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/car-hits/car-hit-3.mp3",
+      "ext": ".mp3",
+      "size_kb": 4.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/car-hits/car-hit-2.mp3",
+      "ext": ".mp3",
+      "size_kb": 5.8,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/car-hits/car-hit-1.mp3",
+      "ext": ".mp3",
+      "size_kb": 4.5,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/reveal/reveal-1.wav",
+      "ext": ".wav",
+      "size_kb": 132.6,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/reveal/reveal-1.mp3",
+      "ext": ".mp3",
+      "size_kb": 23.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/bowling/pin-1.wav",
+      "ext": ".wav",
+      "size_kb": 12.9,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/bowling/pin-1.mp3",
+      "ext": ".mp3",
+      "size_kb": 3.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/screeches/screech-1.wav",
+      "ext": ".wav",
+      "size_kb": 27.6,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/screeches/screech-1.mp3",
+      "ext": ".mp3",
+      "size_kb": 6.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/0/idle.wav",
+      "ext": ".wav",
+      "size_kb": 185.9,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/0/maxRPM.wav",
+      "ext": ".wav",
+      "size_kb": 274.6,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/0/med_off.wav",
+      "ext": ".wav",
+      "size_kb": 387.6,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/0/med_on.wav",
+      "ext": ".wav",
+      "size_kb": 387.6,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/0/high_off.wav",
+      "ext": ".wav",
+      "size_kb": 285.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/0/high_on.wav",
+      "ext": ".wav",
+      "size_kb": 285.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/0/low_off.wav",
+      "ext": ".wav",
+      "size_kb": 129.6,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/0/startup.wav",
+      "ext": ".wav",
+      "size_kb": 226.0,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/0/low_on.wav",
+      "ext": ".wav",
+      "size_kb": 129.6,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/1/low_off.mp3",
+      "ext": ".mp3",
+      "size_kb": 9.4,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/1/idle.wav",
+      "ext": ".wav",
+      "size_kb": 325.0,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/1/high_on.mp3",
+      "ext": ".mp3",
+      "size_kb": 46.6,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/1/maxRPM.wav",
+      "ext": ".wav",
+      "size_kb": 240.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/1/med_off.wav",
+      "ext": ".wav",
+      "size_kb": 97.7,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/1/low_on.mp3",
+      "ext": ".mp3",
+      "size_kb": 9.4,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/1/med_on.wav",
+      "ext": ".wav",
+      "size_kb": 97.7,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/1/startup.mp3",
+      "ext": ".mp3",
+      "size_kb": 12.7,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/1/high_off.wav",
+      "ext": ".wav",
+      "size_kb": 250.9,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/1/high_on.wav",
+      "ext": ".wav",
+      "size_kb": 250.9,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/1/low_off.wav",
+      "ext": ".wav",
+      "size_kb": 45.8,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/1/idle.mp3",
+      "ext": ".mp3",
+      "size_kb": 60.0,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/1/maxRPM.mp3",
+      "ext": ".mp3",
+      "size_kb": 44.5,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/1/med_on.mp3",
+      "ext": ".mp3",
+      "size_kb": 18.8,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/1/startup.wav",
+      "ext": ".wav",
+      "size_kb": 63.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/1/low_on.wav",
+      "ext": ".wav",
+      "size_kb": 45.8,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/1/med_off.mp3",
+      "ext": ".mp3",
+      "size_kb": 18.8,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/1/high_off.mp3",
+      "ext": ".mp3",
+      "size_kb": 46.6,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/2/idle.wav",
+      "ext": ".wav",
+      "size_kb": 366.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/2/maxRPM.wav",
+      "ext": ".wav",
+      "size_kb": 217.4,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/2/med_off.wav",
+      "ext": ".wav",
+      "size_kb": 323.5,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/2/med_on.wav",
+      "ext": ".wav",
+      "size_kb": 328.9,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/2/high_off.wav",
+      "ext": ".wav",
+      "size_kb": 219.6,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/2/high_on.wav",
+      "ext": ".wav",
+      "size_kb": 219.6,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/2/low_off.wav",
+      "ext": ".wav",
+      "size_kb": 237.4,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/2/startup.wav",
+      "ext": ".wav",
+      "size_kb": 108.7,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/engines/2/low_on.wav",
+      "ext": ".wav",
+      "size_kb": 237.4,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/horns/horn-2.mp3",
+      "ext": ".mp3",
+      "size_kb": 1.5,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/horns/horn-3.mp3",
+      "ext": ".mp3",
+      "size_kb": 1.5,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/horns/horn-1.mp3",
+      "ext": ".mp3",
+      "size_kb": 1.5,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/car-horns/car-horn-1.mp3",
+      "ext": ".mp3",
+      "size_kb": 3.4,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/car-horns/car-horn-2.mp3",
+      "ext": ".mp3",
+      "size_kb": 23.5,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/wood-hits/wood-hit-1.wav",
+      "ext": ".wav",
+      "size_kb": 6.0,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/sounds/wood-hits/wood-hit-1.mp3",
+      "ext": ".mp3",
+      "size_kb": 1.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "static/social/share-1200x600.png",
+      "ext": ".png",
+      "size_kb": 518.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "static/social/share-1200x630.png",
+      "ext": ".png",
+      "size_kb": 541.9,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

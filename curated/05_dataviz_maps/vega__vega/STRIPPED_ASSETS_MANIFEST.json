@@ -1,0 +1,35 @@
+{
+  "repo": "vega__vega",
+  "stripped_binaries_count": 4,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 7,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "docs/examples/img/projections.png",
+      "ext": ".png",
+      "size_kb": 312.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/examples/img/parallel-coordinates-interactive.png",
+      "ext": ".png",
+      "size_kb": 539.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/examples/img/calendar-view.png",
+      "ext": ".png",
+      "size_kb": 254.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/assets/banner.png",
+      "ext": ".png",
+      "size_kb": 542.2,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

@@ -1,0 +1,225 @@
+---
+/**
+ * Example viewer page.
+ * Renders an example with its source code side-by-side (>1200px) or as tabs.
+ * Each example gets a permalink at /embed/{id}/.
+ * Also used as the iframe source in doc pages.
+ *
+ * When iframed in doc pages, examples run with the sigma setting
+ * `gestureTarget: "shared"`, unlike their displayed source.
+ * See src/scripts/sigma-embed-aware.ts to see how it's done.
+ */
+import { Code } from "astro-expressive-code/components";
+import "../../styles/base.css";
+import { MATOMO_SCRIPT } from "../../matomo";
+
+export async function getStaticPaths() {
+  const examples = import.meta.glob("../../examples/**/*.astro", { eager: true });
+  const sources = import.meta.glob("../../examples/**/*.astro", { query: "?raw", import: "default", eager: true });
+
+  return Object.keys(examples).map((key) => {
+    // Extract topic/name from path like "../../examples/core/events.astro"
+    const match = key.match(/\/examples\/(.+)\.astro$/);
+    const id = match![1];
+    return {
+      params: { id },
+      props: {
+        Component: (examples[key] as { default: any }).default,
+        source: sources[key] ?? "",
+      },
+    };
+  });
+}
+
+const { id } = Astro.params;
+const { Component, source } = Astro.props;
+---
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Examples | {id}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png" />
+    <meta name="theme-color" content="#e22653" />
+    <link rel="stylesheet" href="/embed-base.css" />
+    <script is:inline>
+      const params = new URLSearchParams(location.search);
+      if (params.has("stage-only")) document.documentElement.dataset.stageOnly = "";
+      if (params.has("controls")) document.documentElement.dataset.controls = "";
+    </script>
+    <script is:inline set:html={MATOMO_SCRIPT} />
+  </head>
+  <body>
+    <div class="viewer">
+      <nav class="tabs">
+        <button class="tab active" data-tab="result">Result</button>
+        <button class="tab" data-tab="source">Source</button>
+      </nav>
+
+      <div class="panels">
+        <div class="panel panel-result active" data-panel="result">
+          <Component />
+          <div id="controls"></div>
+        </div>
+        <div class="panel panel-source" data-panel="source">
+          <Code code={source} lang="astro" />
+        </div>
+      </div>
+    </div>
+
+    <script>
+      document.querySelectorAll<HTMLButtonElement>(".tabs .tab").forEach((tab) => {
+        tab.addEventListener("click", () => {
+          const tabName = tab.dataset.tab!;
+          document
+            .querySelectorAll<HTMLElement>(".tab")
+            .forEach((t) => t.classList.toggle("active", t.dataset.tab === tabName));
+          document
+            .querySelectorAll(".panel")
+            .forEach((p) =>
+              (p as HTMLElement).classList.toggle("active", (p as HTMLElement).dataset.panel === tabName),
+            );
+        });
+      });
+    </script>
+  </body>
+</html>
+
+<style is:global>
+  /* Viewer layout */
+  html,
+  body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  .viewer {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+  }
+
+  /* Tabs (visible only on small screens) */
+  .tabs {
+    display: flex;
+    flex-shrink: 0;
+    border-bottom: var(--border);
+    background: var(--cream);
+  }
+
+  .tabs .tab {
+    padding: 0.5rem 1rem;
+    border: none;
+    background: none;
+    font: inherit;
+    font-size: 0.85rem;
+    cursor: pointer;
+    color: var(--dark-grey);
+    border-bottom: 2px solid transparent;
+  }
+
+  .tabs .tab.active {
+    color: var(--ruby);
+    border-bottom-color: var(--ruby);
+  }
+
+  /* Panels */
+  .panels {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+  }
+
+  .panel {
+    display: none;
+    min-height: 0;
+  }
+
+  .panel.active {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+
+  .panel-result {
+    position: relative;
+  }
+
+  /* The example fills the panel; controls sit at the bottom */
+  .panel-result > :first-child {
+    flex: 1;
+    min-height: 0;
+    position: relative;
+  }
+
+  #controls {
+    flex-shrink: 0;
+  }
+
+  .panel-source {
+    overflow: auto;
+  }
+
+  /* Make Expressive Code fill the panel */
+  .panel-source .expressive-code {
+    margin: 0;
+    height: 100%;
+  }
+
+  .panel-source .expressive-code .frame {
+    border: none;
+    border-radius: 0;
+    height: 100%;
+  }
+
+  .panel-source .expressive-code pre {
+    height: 100%;
+    max-height: none;
+    align-items: flex-start;
+  }
+
+  /* Stage-only mode: hide all chrome, show only the rendered example.
+     `?controls` keeps the controls bar, for examples that are driven by it. */
+  html[data-stage-only] .tabs,
+  html[data-stage-only] .panel-source,
+  html[data-stage-only] .interaction,
+  html[data-stage-only]:not([data-controls]) #controls {
+    display: none !important;
+  }
+
+  html[data-stage-only] .panel-result {
+    display: flex !important;
+    flex-direction: column;
+    flex: 1;
+  }
+
+  /* Wide layout: side-by-side, tabs hidden */
+  @media (min-width: 1200px) {
+    .tabs {
+      display: none;
+    }
+
+    .panels {
+      flex-direction: row;
+    }
+
+    .panel {
+      display: flex !important;
+      flex-direction: column;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .panel-source {
+      border-left: var(--border);
+      flex: 0 0 45%;
+    }
+  }
+</style>

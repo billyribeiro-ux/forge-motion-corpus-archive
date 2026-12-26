@@ -1,0 +1,160 @@
+{
+  "repo": "Popmotion__popmotion",
+  "stripped_binaries_count": 22,
+  "stripped_fonts_count": 4,
+  "stripped_bloat_items": 4,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "packages/site/public/images/chat-without-hack.gif",
+      "ext": ".gif",
+      "size_kb": 390.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/site/public/images/chat-with-hack.gif",
+      "ext": ".gif",
+      "size_kb": 846.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/site/public/images/bouncingball.mp4",
+      "ext": ".mp4",
+      "size_kb": 946.0,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "packages/site/public/images/twitter-banner.png",
+      "ext": ".png",
+      "size_kb": 1770.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/site/public/images/opencollective-bg.png",
+      "ext": ".png",
+      "size_kb": 1464.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/site/public/images/sidebar-effect.gif",
+      "ext": ".gif",
+      "size_kb": 280.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/site/public/videos/native-children.mp4",
+      "ext": ".mp4",
+      "size_kb": 44.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "packages/site/public/videos/native-get-started.mp4",
+      "ext": ".mp4",
+      "size_kb": 47.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "packages/site/public/videos/native-drag.mp4",
+      "ext": ".mp4",
+      "size_kb": 160.7,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "packages/site/public/videos/native-custom-transition.mp4",
+      "ext": ".mp4",
+      "size_kb": 34.0,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "packages/site/public/videos/native-passive-color.mp4",
+      "ext": ".mp4",
+      "size_kb": 11.5,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "packages/site/public/videos/native-drag-pose.mp4",
+      "ext": ".mp4",
+      "size_kb": 127.4,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "packages/site/public/videos/native-drag-end.mp4",
+      "ext": ".mp4",
+      "size_kb": 100.7,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "packages/site/public/videos/native-custom-transition-d.mp4",
+      "ext": ".mp4",
+      "size_kb": 28.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "packages/site/public/videos/native-custom-transition-e.mp4",
+      "ext": ".mp4",
+      "size_kb": 72.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "packages/site/public/videos/native-passive-opacity.mp4",
+      "ext": ".mp4",
+      "size_kb": 245.1,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "packages/site/public/videos/native-passive-children.mp4",
+      "ext": ".mp4",
+      "size_kb": 65.7,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "packages/site/public/videos/native-custom-transition-b.mp4",
+      "ext": ".mp4",
+      "size_kb": 18.6,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "packages/site/public/videos/native-custom-transition-c.mp4",
+      "ext": ".mp4",
+      "size_kb": 28.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "packages/site/public/videos/native-drag-x.mp4",
+      "ext": ".mp4",
+      "size_kb": 58.5,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "packages/site/public/guides/framer-x-a.gif",
+      "ext": ".gif",
+      "size_kb": 1132.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/site/public/guides/amiga-demoscene.gif",
+      "ext": ".gif",
+      "size_kb": 3003.0,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [
+    {
+      "path": "packages/site/public/fonts/GT-Walsheim-Regular.woff",
+      "size_kb": 15.4
+    },
+    {
+      "path": "packages/site/public/fonts/GT-Walsheim-Bold.woff",
+      "size_kb": 15.6
+    },
+    {
+      "path": "packages/site/public/fonts/GT-Walsheim-Regular.woff2",
+      "size_kb": 11.3
+    },
+    {
+      "path": "packages/site/public/fonts/GT-Walsheim-Bold.woff2",
+      "size_kb": 11.4
+    }
+  ],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

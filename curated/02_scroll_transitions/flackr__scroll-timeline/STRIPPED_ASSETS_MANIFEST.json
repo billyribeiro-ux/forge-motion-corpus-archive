@@ -1,0 +1,35 @@
+{
+  "repo": "flackr__scroll-timeline",
+  "stripped_binaries_count": 4,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 3,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "demo/parallax/images/winter.jpg",
+      "ext": ".jpg",
+      "size_kb": 551.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "demo/parallax/images/cat.jpg",
+      "ext": ".jpg",
+      "size_kb": 518.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "demo/parallax/images/wipe1.jpg",
+      "ext": ".jpg",
+      "size_kb": 256.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "demo/parallax/images/wipe2.jpg",
+      "ext": ".jpg",
+      "size_kb": 297.4,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

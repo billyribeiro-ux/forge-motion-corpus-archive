@@ -1,0 +1,35 @@
+{
+  "repo": "owenyuwono__poseidon",
+  "stripped_binaries_count": 4,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 3,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "docs/img/wave-field.jpg",
+      "ext": ".jpg",
+      "size_kb": 312.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "docs/img/hero-golden-hour.jpg",
+      "ext": ".jpg",
+      "size_kb": 413.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "public/sky/py.png",
+      "ext": ".png",
+      "size_kb": 295.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "public/sky/sky_131_2k.png",
+      "ext": ".png",
+      "size_kb": 982.7,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

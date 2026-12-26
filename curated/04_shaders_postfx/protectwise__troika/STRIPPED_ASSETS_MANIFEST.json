@@ -1,0 +1,35 @@
+{
+  "repo": "protectwise__troika",
+  "stripped_binaries_count": 4,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 3,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "packages/troika-examples/shader-anim/lava.jpg",
+      "ext": ".jpg",
+      "size_kb": 545.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/troika-examples/globe/texture_bluemarble.jpg",
+      "ext": ".jpg",
+      "size_kb": 2506.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/troika-examples/globe/texture_day.jpg",
+      "ext": ".jpg",
+      "size_kb": 2507.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/troika-examples/globe/texture_night.jpg",
+      "ext": ".jpg",
+      "size_kb": 1190.5,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

@@ -1,0 +1,29 @@
+{
+  "repo": "darkroomengineering__satus",
+  "stripped_binaries_count": 3,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 4,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "app/opengraph-image.jpg",
+      "ext": ".jpg",
+      "size_kb": 305.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "app/twitter-image.jpg",
+      "ext": ".jpg",
+      "size_kb": 305.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "app/(site)/(examples)/webgl/_components/test-pattern/test-pattern.webp",
+      "ext": ".webp",
+      "size_kb": 274.0,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

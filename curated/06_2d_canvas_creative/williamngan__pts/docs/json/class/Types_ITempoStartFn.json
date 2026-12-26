@@ -1,0 +1,23 @@
+{
+  "name": "ITempoStartFn",
+  "source": [
+    [
+      "src/Types.ts",
+      246,
+      12
+    ]
+  ],
+  "kind": "Typealias",
+  "comment": "Typescript type: a callback function type used in `tempo.every(...).start( fn )`",
+  "constructor": [],
+  "accessors": [],
+  "methods": [],
+  "variables": [],
+  "properties": [],
+  "flags": {},
+  "extends": [],
+  "implements": [],
+  "type_alias": [
+    " Fn(count:number)"
+  ]
+}

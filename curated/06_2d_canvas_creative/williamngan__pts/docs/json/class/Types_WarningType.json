@@ -1,0 +1,25 @@
+{
+  "name": "WarningType",
+  "source": [
+    [
+      "src/Types.ts",
+      241,
+      12
+    ]
+  ],
+  "kind": "Typealias",
+  "comment": "Typescript type: WarningType specifies a level of warning for [`Util.warnLevel`](#link).",
+  "constructor": [],
+  "accessors": [],
+  "methods": [],
+  "variables": [],
+  "properties": [],
+  "flags": {},
+  "extends": [],
+  "implements": [],
+  "type_alias": [
+    "error",
+    "warn",
+    "mute"
+  ]
+}

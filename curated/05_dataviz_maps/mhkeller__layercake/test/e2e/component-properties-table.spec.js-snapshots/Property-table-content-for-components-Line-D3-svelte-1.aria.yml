@@ -1,0 +1,30 @@
+- table:
+  - rowgroup:
+    - row "Param Default Required Description":
+      - columnheader "Param"
+      - columnheader "Default"
+      - columnheader "Required"
+      - columnheader "Description"
+  - rowgroup:
+    - row "stroke string '#ab00d6' no The line's stroke color.":
+      - cell "stroke string":
+        - strong: stroke
+        - code: string
+      - cell "'#ab00d6'":
+        - code: "'#ab00d6'"
+      - cell "no"
+      - cell "The line's stroke color."
+    - row "curve CurveFactory curveLinear no A D3 curve factory such as curveCardinal, passed uncalled. See d3-shape for the options.":
+      - cell "curve CurveFactory":
+        - strong: curve
+        - code: CurveFactory
+      - cell "curveLinear":
+        - code: curveLinear
+      - cell "no"
+      - cell "A D3 curve factory such as curveCardinal, passed uncalled. See d3-shape for the options.":
+        - text: ""
+        - code: curveCardinal
+        - text: ""
+        - link "d3-shape":
+          - /url: https://github.com/d3/d3-shape#curves
+        - text: ""

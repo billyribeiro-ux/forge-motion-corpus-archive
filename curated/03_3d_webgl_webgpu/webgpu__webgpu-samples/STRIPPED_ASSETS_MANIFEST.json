@@ -1,0 +1,29 @@
+{
+  "repo": "webgpu__webgpu-samples",
+  "stripped_binaries_count": 3,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 4,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "public/assets/video/Video_360\u00b0._Timelapse._Bled_Lake_in_Slovenia..webm.720p.vp9.webm",
+      "ext": ".webm",
+      "size_kb": 2739.3,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "public/assets/video/5214261-hd_1920_1080_25fps.mp4",
+      "ext": ".mp4",
+      "size_kb": 2994.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "public/assets/img/spiral_normal.png",
+      "ext": ".png",
+      "size_kb": 374.5,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

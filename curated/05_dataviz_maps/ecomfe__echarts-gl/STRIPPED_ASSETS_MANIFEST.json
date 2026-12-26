@@ -1,0 +1,119 @@
+{
+  "repo": "ecomfe__echarts-gl",
+  "stripped_binaries_count": 18,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 6,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "test/asset/bathymetry_bw_composite_4k.jpg",
+      "ext": ".jpg",
+      "size_kb": 1245.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/asset/pisa.hdr",
+      "ext": ".hdr",
+      "size_kb": 356.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/asset/starfield.jpg",
+      "ext": ".jpg",
+      "size_kb": 901.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/asset/jupiter.jpg",
+      "ext": ".jpg",
+      "size_kb": 327.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/asset/clouds.png",
+      "ext": ".png",
+      "size_kb": 624.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/asset/canyon.hdr",
+      "ext": ".hdr",
+      "size_kb": 377.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/asset/oakfloor2_basecolor.jpg",
+      "ext": ".jpg",
+      "size_kb": 463.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/asset/earth.jpg",
+      "ext": ".jpg",
+      "size_kb": 807.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/asset/lake.hdr",
+      "ext": ".hdr",
+      "size_kb": 441.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/asset/world.topo.bathy.200401.jpg",
+      "ext": ".jpg",
+      "size_kb": 1281.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/asset/elev_bump_4k.jpg",
+      "ext": ".jpg",
+      "size_kb": 306.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/asset/night.jpg",
+      "ext": ".jpg",
+      "size_kb": 1190.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/asset/iron-rusted4/iron-rusted4-roughness.jpg",
+      "ext": ".jpg",
+      "size_kb": 664.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/asset/iron-rusted4/iron-rusted4-metalness.jpg",
+      "ext": ".jpg",
+      "size_kb": 745.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/asset/iron-rusted4/iron-rusted4-normal.jpg",
+      "ext": ".jpg",
+      "size_kb": 419.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/asset/iron-rusted4/iron-rusted4-basecolor.jpg",
+      "ext": ".jpg",
+      "size_kb": 600.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/asset/leather/leather_roughness.jpg",
+      "ext": ".jpg",
+      "size_kb": 448.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "test/img/bg.jpg",
+      "ext": ".jpg",
+      "size_kb": 438.2,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

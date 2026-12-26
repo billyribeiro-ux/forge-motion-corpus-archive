@@ -1,0 +1,35 @@
+{
+  "repo": "VictorZakharov__threejs-nanites",
+  "stripped_binaries_count": 4,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 3,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "screenshots/lucy-slope.jpg",
+      "ext": ".jpg",
+      "size_kb": 346.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "public/textures/oak_color_1k.jpg",
+      "ext": ".jpg",
+      "size_kb": 290.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "public/textures/pine_color.png",
+      "ext": ".png",
+      "size_kb": 296.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "public/audio/ambience.mp3",
+      "ext": ".mp3",
+      "size_kb": 1004.8,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

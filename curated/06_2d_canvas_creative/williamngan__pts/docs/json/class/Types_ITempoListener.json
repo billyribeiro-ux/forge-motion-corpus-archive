@@ -1,0 +1,25 @@
+{
+  "name": "ITempoListener",
+  "source": [
+    [
+      "src/Types.ts",
+      261,
+      12
+    ]
+  ],
+  "kind": "Typealias",
+  "comment": "Typescript type: ITempoListener represents a listener created by Tempo class",
+  "constructor": [],
+  "accessors": [],
+  "methods": [],
+  "variables": [],
+  "properties": [],
+  "flags": {},
+  "extends": [],
+  "implements": [],
+  "type_alias": [
+    "{ beats:`number",
+    "number[]`, continuous:`boolean`, count:`number`, duration:`number`, fn:`ITempoStartFn",
+    "ITempoProgressFn`, index:`number`, name:`string`, offset:`number`, period:`number` }"
+  ]
+}

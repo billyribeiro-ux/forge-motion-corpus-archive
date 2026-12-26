@@ -1,0 +1,161 @@
+{
+  "repo": "bramus__view-transitions-demos",
+  "stripped_binaries_count": 25,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 2,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "src/video/shared/ForBiggerJoyrides.mp4",
+      "ext": ".mp4",
+      "size_kb": 2317.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "src/my-patagonia-trip/img/entry-9.png",
+      "ext": ".png",
+      "size_kb": 2685.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/my-patagonia-trip/img/entry-8.png",
+      "ext": ".png",
+      "size_kb": 2838.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/my-patagonia-trip/img/entry-20.png",
+      "ext": ".png",
+      "size_kb": 2346.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/my-patagonia-trip/img/entry-21.png",
+      "ext": ".png",
+      "size_kb": 1837.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/my-patagonia-trip/img/entry-23.png",
+      "ext": ".png",
+      "size_kb": 2622.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/my-patagonia-trip/img/entry-22.png",
+      "ext": ".png",
+      "size_kb": 3028.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/my-patagonia-trip/img/entry-19.png",
+      "ext": ".png",
+      "size_kb": 2099.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/my-patagonia-trip/img/entry-24.png",
+      "ext": ".png",
+      "size_kb": 1726.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/my-patagonia-trip/img/entry-18.png",
+      "ext": ".png",
+      "size_kb": 2056.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/my-patagonia-trip/img/entry-15.png",
+      "ext": ".png",
+      "size_kb": 3055.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/my-patagonia-trip/img/entry-14.png",
+      "ext": ".png",
+      "size_kb": 2022.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/my-patagonia-trip/img/entry-16.png",
+      "ext": ".png",
+      "size_kb": 2985.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/my-patagonia-trip/img/entry-17.png",
+      "ext": ".png",
+      "size_kb": 2330.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/my-patagonia-trip/img/entry-13.png",
+      "ext": ".png",
+      "size_kb": 1578.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/my-patagonia-trip/img/entry-12.png",
+      "ext": ".png",
+      "size_kb": 2745.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/my-patagonia-trip/img/entry-10.png",
+      "ext": ".png",
+      "size_kb": 2716.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/my-patagonia-trip/img/entry-11.png",
+      "ext": ".png",
+      "size_kb": 3433.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/my-patagonia-trip/img/entry-1.png",
+      "ext": ".png",
+      "size_kb": 1361.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/my-patagonia-trip/img/entry-3.png",
+      "ext": ".png",
+      "size_kb": 2478.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/my-patagonia-trip/img/entry-2.png",
+      "ext": ".png",
+      "size_kb": 3041.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/my-patagonia-trip/img/entry-6.png",
+      "ext": ".png",
+      "size_kb": 1872.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/my-patagonia-trip/img/entry-7.png",
+      "ext": ".png",
+      "size_kb": 2015.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/my-patagonia-trip/img/entry-5.png",
+      "ext": ".png",
+      "size_kb": 2078.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "src/my-patagonia-trip/img/entry-4.png",
+      "ext": ".png",
+      "size_kb": 2542.1,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

@@ -1,0 +1,35 @@
+{
+  "repo": "craftedbygc__taxi",
+  "stripped_binaries_count": 0,
+  "stripped_fonts_count": 6,
+  "stripped_bloat_items": 4,
+  "redacted_files": [],
+  "stripped_binaries": [],
+  "stripped_fonts": [
+    {
+      "path": "docs/public/fonts/Inter-Regular.woff2",
+      "size_kb": 96.6
+    },
+    {
+      "path": "docs/public/fonts/Inter-Regular.woff",
+      "size_kb": 130.7
+    },
+    {
+      "path": "docs/public/fonts/NeueMontreal-Regular.woff",
+      "size_kb": 36.6
+    },
+    {
+      "path": "docs/public/fonts/Inter-Bold.woff2",
+      "size_kb": 103.7
+    },
+    {
+      "path": "docs/public/fonts/Inter-Bold.woff",
+      "size_kb": 139.9
+    },
+    {
+      "path": "docs/public/fonts/NeueMontreal-Regular.woff2",
+      "size_kb": 28.4
+    }
+  ],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

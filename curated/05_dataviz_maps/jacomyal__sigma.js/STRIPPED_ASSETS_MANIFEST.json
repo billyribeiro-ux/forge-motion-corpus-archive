@@ -1,0 +1,178 @@
+{
+  "repo": "jacomyal__sigma.js",
+  "stripped_binaries_count": 23,
+  "stripped_fonts_count": 7,
+  "stripped_bloat_items": 3,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "packages/website/public/img/thumbnail-marvel-graphs.png",
+      "ext": ".png",
+      "size_kb": 742.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/website/public/img/thumbnail-retina.png",
+      "ext": ".png",
+      "size_kb": 357.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/website/public/img/thumbnail-graphcommons.png",
+      "ext": ".png",
+      "size_kb": 316.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/website/public/img/thumbnail-bloodhound.png",
+      "ext": ".png",
+      "size_kb": 333.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/website/public/img/thumbnail-gephi-lite.png",
+      "ext": ".png",
+      "size_kb": 744.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/website/public/img/thumbnail-scovery.png",
+      "ext": ".png",
+      "size_kb": 324.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/website/public/img/thumbnail-surrealist.png",
+      "ext": ".png",
+      "size_kb": 385.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/website/public/img/thumbnail-infranodus.png",
+      "ext": ".png",
+      "size_kb": 748.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/website/public/img/thumbnail-polinode.png",
+      "ext": ".png",
+      "size_kb": 365.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/website/public/img/thumbnail-ipysigma.png",
+      "ext": ".png",
+      "size_kb": 1136.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/website/public/img/layers/sigma-layers.png",
+      "ext": ".png",
+      "size_kb": 330.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/browser-tests/examples/snapshots/styling-label-attachments.png",
+      "ext": ".png",
+      "size_kb": 393.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/browser-tests/examples/snapshots/core-events.png",
+      "ext": ".png",
+      "size_kb": 250.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/browser-tests/examples/snapshots/core-large-graph.png",
+      "ext": ".png",
+      "size_kb": 282.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/browser-tests/examples/snapshots/homepage-demo.png",
+      "ext": ".png",
+      "size_kb": 521.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/browser-tests/examples/snapshots/webgl-layers-multi-levels.png",
+      "ext": ".png",
+      "size_kb": 534.2,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/browser-tests/examples/snapshots/styling-alpha-blending.png",
+      "ext": ".png",
+      "size_kb": 542.6,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/browser-tests/examples/snapshots/webgl-layers-heatmap.png",
+      "ext": ".png",
+      "size_kb": 390.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/browser-tests/examples/snapshots/get-started-style-the-graph.png",
+      "ext": ".png",
+      "size_kb": 367.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/browser-tests/examples/snapshots/get-started-load-a-dataset.png",
+      "ext": ".png",
+      "size_kb": 369.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/browser-tests/examples/snapshots/get-started-add-interactivity.png",
+      "ext": ".png",
+      "size_kb": 367.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/browser-tests/examples/snapshots/cookbook-cluster-labels.png",
+      "ext": ".png",
+      "size_kb": 342.1,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "packages/browser-tests/examples/snapshots/core-camera-control.png",
+      "ext": ".png",
+      "size_kb": 297.9,
+      "reason": "BINARY_GT_250KB"
+    }
+  ],
+  "stripped_fonts": [
+    {
+      "path": "packages/website/public/fonts/hauora/Hauora-Bold.woff2",
+      "size_kb": 47.3
+    },
+    {
+      "path": "packages/website/public/fonts/hauora/Hauora-Medium.woff2",
+      "size_kb": 47.1
+    },
+    {
+      "path": "packages/website/public/fonts/public-sans/PublicSans-LightItalic.woff2",
+      "size_kb": 32.1
+    },
+    {
+      "path": "packages/website/public/fonts/public-sans/PublicSans-SemiBold.woff2",
+      "size_kb": 31.8
+    },
+    {
+      "path": "packages/website/public/fonts/public-sans/PublicSans-SemiBoldItalic.woff2",
+      "size_kb": 32.3
+    },
+    {
+      "path": "packages/website/public/fonts/public-sans/PublicSans-Regular.woff2",
+      "size_kb": 31.8
+    },
+    {
+      "path": "packages/website/public/fonts/cascadia/CascadiaCode.woff2",
+      "size_kb": 196.4
+    }
+  ],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

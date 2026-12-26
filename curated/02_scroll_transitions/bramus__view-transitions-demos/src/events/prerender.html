@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Events</title>
+	<script>
+		const bc = new BroadcastChannel("events_logger");
+		const page = window.location.search ? window.location.search : '?r=0.000000';
+		const color = `#${page.replace('?r=0.', '')}`;
+		document.documentElement.style.setProperty('--color', color);
+
+		const logit = (e) => {
+			const obj = {
+				page,
+				color,
+				time: (+new Date()),
+				name: e.type ?? e,
+				type: e.constructor.name,
+			};
+			bc.postMessage(obj);
+		}
+
+		window.addEventListener('pageswap', logit);
+		window.addEventListener('pagehide', logit);
+		window.addEventListener('unload', logit);
+
+		window.addEventListener('pagereveal', logit);
+		window.addEventListener('pageshow', logit);
+		window.addEventListener('load', logit);
+
+		window.addEventListener('click', logit);
+		window.addEventListener('popstate', logit);
+
+		document.addEventListener('visibilitychange', logit);
+
+		if (document.prerendering) {
+			document.addEventListener('prerenderingchange', logit);
+		}
+
+		navigation.addEventListener('navigate', logit);
+		navigation.addEventListener('currententrychange', logit);
+	</script>
+	<script type="module">
+		document.querySelector('a[href="/events/prerender.html"]').setAttribute('href', `/events/prerender.html?r=${Math.random().toFixed(6)}`)
+	</script>
+	<style>
+		@view-transition {
+			navigation: auto;
+		}
+		h1 {
+			background-color: var(--color, grey);
+			color: white;
+			padding: 0.2em 0.3em;
+			display: block;
+			width: max-content;
+		}
+	</style>
+	<script type="speculationrules">
+		{
+			"prerender": [{
+				"source": "document",
+				"where": {
+					"href_matches": "/*"
+				},
+				"eagerness": "moderate"
+			}]
+		}
+	</script>
+</head>
+<body>
+	<h1>Events Logger</h1>
+	<a href="/events/logger.html" target="_blank">open logger <em>(new window)</em></a>
+	<a href="/events/prerender.html">navigate (with prerender)</a>
+</body>
+</html>

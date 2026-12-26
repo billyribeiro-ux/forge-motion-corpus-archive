@@ -1,0 +1,107 @@
+{
+  "repo": "greggman__twgl.js",
+  "stripped_binaries_count": 16,
+  "stripped_fonts_count": 0,
+  "stripped_bloat_items": 8,
+  "redacted_files": [],
+  "stripped_binaries": [
+    {
+      "path": "resources/images/twgljs.png",
+      "ext": ".png",
+      "size_kb": 497.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/screenshots/tiny.png",
+      "ext": ".png",
+      "size_kb": 504.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/screenshots/gpgpu-particles.png",
+      "ext": ".png",
+      "size_kb": 308.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/screenshots/tunnel.png",
+      "ext": ".png",
+      "size_kb": 689.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/screenshots/kaleidoscope.png",
+      "ext": ".png",
+      "size_kb": 423.5,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/screenshots/primitives.png",
+      "ext": ".png",
+      "size_kb": 424.4,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/screenshots/2d-lines.png",
+      "ext": ".png",
+      "size_kb": 499.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/screenshots/amd.png",
+      "ext": ".png",
+      "size_kb": 360.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/screenshots/amd-compiled.png",
+      "ext": ".png",
+      "size_kb": 493.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/screenshots/zoom-around.png",
+      "ext": ".png",
+      "size_kb": 275.7,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/screenshots/text.png",
+      "ext": ".png",
+      "size_kb": 526.9,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/screenshots/textures.png",
+      "ext": ".png",
+      "size_kb": 655.3,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/images/tokufuji.jpg",
+      "ext": ".jpg",
+      "size_kb": 437.0,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/images/array/biggrub.jpg",
+      "ext": ".jpg",
+      "size_kb": 464.8,
+      "reason": "BINARY_GT_250KB"
+    },
+    {
+      "path": "examples/sounds/DOCTOR VOX - Level Up.mp3",
+      "ext": ".mp3",
+      "size_kb": 7941.8,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    },
+    {
+      "path": "examples/sounds/DOCTOR VOX - Level Up - for shitty browsers.mp3",
+      "ext": ".mp3",
+      "size_kb": 397.2,
+      "reason": "ALWAYS_STRIP_MEDIA_OR_ARTIFACT"
+    }
+  ],
+  "stripped_fonts": [],
+  "replacement_policy": "Replace stripped media/3D/font binaries with procedural WebGL/Canvas generators, system/Google open fonts, or verified CC0 assets during synthesis."
+}

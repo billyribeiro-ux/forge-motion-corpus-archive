@@ -1,0 +1,443 @@
+{
+  "name": "Const",
+  "source": [
+    [
+      "src/Util.ts",
+      11,
+      13
+    ]
+  ],
+  "kind": "Objectliteral",
+  "comment": "Various constant values for enumerations and calculations.",
+  "constructor": [],
+  "accessors": [],
+  "methods": [],
+  "variables": [
+    {
+      "name": "bottom",
+      "source": [
+        [
+          "src/Util.ts",
+          40,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "bottom",
+      "overrides": false,
+      "inherits": false,
+      "comment": "Represents bottom position or direction"
+    },
+    {
+      "name": "bottom_left",
+      "source": [
+        [
+          "src/Util.ts",
+          43,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "bottom_left",
+      "overrides": false,
+      "inherits": false,
+      "comment": "Represents bottom left position or direction"
+    },
+    {
+      "name": "bottom_right",
+      "source": [
+        [
+          "src/Util.ts",
+          37,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "bottom_right",
+      "overrides": false,
+      "inherits": false,
+      "comment": "Represents bottom right position or direction"
+    },
+    {
+      "name": "deg_to_rad",
+      "source": [
+        [
+          "src/Util.ts",
+          85,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "deg_to_rad",
+      "overrides": false,
+      "inherits": false,
+      "comment": "Multiply this constant with a degree to get a radian"
+    },
+    {
+      "name": "epsilon",
+      "source": [
+        [
+          "src/Util.ts",
+          58,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "epsilon",
+      "overrides": false,
+      "inherits": false,
+      "comment": "Represents an arbitrary very small number. It is set as 0.0001 here."
+    },
+    {
+      "name": "gaussian",
+      "source": [
+        [
+          "src/Util.ts",
+          94,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "gaussian",
+      "overrides": false,
+      "inherits": false,
+      "comment": "Gaussian constant (1 / Math.sqrt(2 * Math.PI))"
+    },
+    {
+      "name": "gravity",
+      "source": [
+        [
+          "src/Util.ts",
+          88,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "gravity",
+      "overrides": false,
+      "inherits": false,
+      "comment": "Gravity acceleration (unit: m/s^2) and gravity force (unit: Newton) on 1kg of mass."
+    },
+    {
+      "name": "half_pi",
+      "source": [
+        [
+          "src/Util.ts",
+          73,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "half_pi",
+      "overrides": false,
+      "inherits": false,
+      "comment": "Half π radian (90deg)"
+    },
+    {
+      "name": "horizontal",
+      "source": [
+        [
+          "src/Util.ts",
+          25,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "horizontal",
+      "overrides": false,
+      "inherits": false,
+      "comment": "Represents horizontal direction."
+    },
+    {
+      "name": "identical",
+      "source": [
+        [
+          "src/Util.ts",
+          31,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "identical",
+      "overrides": false,
+      "inherits": false,
+      "comment": "Represents identical point or value"
+    },
+    {
+      "name": "left",
+      "source": [
+        [
+          "src/Util.ts",
+          46,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "left",
+      "overrides": false,
+      "inherits": false,
+      "comment": "Represents left position or direction"
+    },
+    {
+      "name": "max",
+      "source": [
+        [
+          "src/Util.ts",
+          61,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "max",
+      "overrides": false,
+      "inherits": false,
+      "comment": "Represents Number.MAX_VALUE. Note: as a Float32 Pt value this overflows to Infinity."
+    },
+    {
+      "name": "min",
+      "source": [
+        [
+          "src/Util.ts",
+          64,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "min",
+      "overrides": false,
+      "inherits": false,
+      "comment": "Represents Number.MIN_VALUE, the smallest *positive* number (5e-324) — not the most negative number. Do not use it to initialize a running maximum; use -Infinity instead. As a Float32 Pt value this flushes to 0."
+    },
+    {
+      "name": "newton",
+      "source": [
+        [
+          "src/Util.ts",
+          91,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "newton",
+      "overrides": false,
+      "inherits": false,
+      "comment": "1 Newton: 0.10197 Kilogram-force"
+    },
+    {
+      "name": "one_degree",
+      "source": [
+        [
+          "src/Util.ts",
+          79,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "one_degree",
+      "overrides": false,
+      "inherits": false,
+      "comment": "π/180 or 1 degree in radian"
+    },
+    {
+      "name": "pi",
+      "source": [
+        [
+          "src/Util.ts",
+          67,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "pi",
+      "overrides": false,
+      "inherits": false,
+      "comment": "π radian (180 deg)"
+    },
+    {
+      "name": "quarter_pi",
+      "source": [
+        [
+          "src/Util.ts",
+          76,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "quarter_pi",
+      "overrides": false,
+      "inherits": false,
+      "comment": "π/4 radian (45deg)"
+    },
+    {
+      "name": "rad_to_deg",
+      "source": [
+        [
+          "src/Util.ts",
+          82,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "rad_to_deg",
+      "overrides": false,
+      "inherits": false,
+      "comment": "Multiply this constant with a radian to get a degree"
+    },
+    {
+      "name": "right",
+      "source": [
+        [
+          "src/Util.ts",
+          34,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "right",
+      "overrides": false,
+      "inherits": false,
+      "comment": "Represents right position or direction"
+    },
+    {
+      "name": "top",
+      "source": [
+        [
+          "src/Util.ts",
+          52,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "top",
+      "overrides": false,
+      "inherits": false,
+      "comment": "Represents top position or direction"
+    },
+    {
+      "name": "top_left",
+      "source": [
+        [
+          "src/Util.ts",
+          49,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "top_left",
+      "overrides": false,
+      "inherits": false,
+      "comment": "Represents top left position or direction"
+    },
+    {
+      "name": "top_right",
+      "source": [
+        [
+          "src/Util.ts",
+          55,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "top_right",
+      "overrides": false,
+      "inherits": false,
+      "comment": "Represents top right position or direction"
+    },
+    {
+      "name": "two_pi",
+      "source": [
+        [
+          "src/Util.ts",
+          70,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "two_pi",
+      "overrides": false,
+      "inherits": false,
+      "comment": "Two π radian (360deg)"
+    },
+    {
+      "name": "vertical",
+      "source": [
+        [
+          "src/Util.ts",
+          28,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "vertical",
+      "overrides": false,
+      "inherits": false,
+      "comment": "Represents vertical direction."
+    },
+    {
+      "name": "xy",
+      "source": [
+        [
+          "src/Util.ts",
+          13,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "xy",
+      "overrides": false,
+      "inherits": false,
+      "comment": "A string to indicate xy plane."
+    },
+    {
+      "name": "xyz",
+      "source": [
+        [
+          "src/Util.ts",
+          22,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "xyz",
+      "overrides": false,
+      "inherits": false,
+      "comment": "A string to indicate xyz space."
+    },
+    {
+      "name": "xz",
+      "source": [
+        [
+          "src/Util.ts",
+          19,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "xz",
+      "overrides": false,
+      "inherits": false,
+      "comment": "A string to indicate xz plane."
+    },
+    {
+      "name": "yz",
+      "source": [
+        [
+          "src/Util.ts",
+          16,
+          2
+        ]
+      ],
+      "flags": {},
+      "type": "yz",
+      "overrides": false,
+      "inherits": false,
+      "comment": "A string to indicate yz plane."
+    }
+  ],
+  "properties": [],
+  "flags": {
+    "isConst": true
+  },
+  "extends": [],
+  "implements": []
+}
